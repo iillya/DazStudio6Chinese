@@ -1,0 +1,12 @@
+{
+  "scope": "Installed DAZ 6 property paths under reviewed settings roots; excludes identifiers, source paths and asset filenames.",
+  "settings_paths_found": 109,
+  "settings_paths_translated": 106,
+  "internal_paths_preserved": [
+    "NVIDIA Iray/Iray/Resources",
+    "NVIDIA Iray/Irt/Resources",
+    "Volume/"
+  ],
+  "filament_terms_added": 83,
+  "merged_dictionary_entries": 14343
+}

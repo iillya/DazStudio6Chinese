@@ -1,0 +1,1236 @@
+{
+  "cms_titles": 2886,
+  "missing_exact": 160,
+  "candidates_with_chinese": 34,
+  "unknown_words": {
+    "duf": 34,
+    "DukeHair": 20,
+    "Col": 16,
+    "rt": 6,
+    "Cor": 4,
+    "EarringL1": 3,
+    "EarringL2": 3,
+    "g8f": 3,
+    "Archpillar": 2,
+    "Innerwall": 2,
+    "NoAi": 2,
+    "Outerwall": 2,
+    "Cflr": 2,
+    "Room": 2,
+    "get": 2,
+    "outta": 2,
+    "here": 2,
+    "lockin": 2,
+    "combo": 2,
+    "lt": 2,
+    "ps": 2,
+    "staying": 2,
+    "alive": 2,
+    "DefaultAldora": 1,
+    "West": 1,
+    "Park": 1,
+    "s": 1,
+    "Memorial": 1,
+    "Display": 1,
+    "Document": 1,
+    "Dynamic": 1,
+    "G9AnimeAllFace01": 1,
+    "G9AnimeAllFace02": 1,
+    "G9AnimeAllFace03": 1,
+    "Columnwall": 1,
+    "Fence": 1,
+    "SFSDress": 1,
+    "SFSLeftBoot": 1,
+    "SFSPanties": 1,
+    "SFSRightBoot": 1,
+    "SFSSleeves": 1,
+    "SubDragon": 1,
+    "Ws": 1,
+    "Wsc": 1,
+    "Dway": 1,
+    "Radiator": 1,
+    "Door": 1,
+    "bipedDynamics": 1,
+    "pulse": 1,
+    "strobe": 1,
+    "omVolumeCone": 1,
+    "omVolumeSphere": 1,
+    "hunch": 1,
+    "proud": 1,
+    "hold": 1,
+    "still": 1,
+    "rotateY": 1,
+    "translateX": 1,
+    "translateY": 1,
+    "translateZ": 1,
+    "visible": 1,
+    "v4": 1,
+    "v3": 1
+  },
+  "missing": {
+    "!DefaultAldora_DC": {
+      "proposal": "! DefaultAldora DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "01 Atlatl Iray.duf": {
+      "proposal": "01 投矛器 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Atlatl.duf": {
+      "proposal": "01 投矛器. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01 Dual Blade Spear Iray.duf": {
+      "proposal": "01 双重刀刃长矛 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Dual Blade Spear.duf": {
+      "proposal": "01 双重刀刃长矛. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01 Hammer Iray.duf": {
+      "proposal": "01 锤 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Hammer.duf": {
+      "proposal": "01 锤. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01 Long Blade Iray.duf": {
+      "proposal": "01 长刀刃 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Long Blade.duf": {
+      "proposal": "01 长刀刃. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01 Scythe Iray.duf": {
+      "proposal": "01 镰刀 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Scythe.duf": {
+      "proposal": "01 镰刀. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01 Small Blade Iray.duf": {
+      "proposal": "01 较小刀刃 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Small Blade.duf": {
+      "proposal": "01 较小刀刃. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01 Spear Iray.duf": {
+      "proposal": "01 长矛 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "01 Spear.duf": {
+      "proposal": "01 长矛. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "01-EarringL1_DC": {
+      "proposal": "01 - EarringL1 DC",
+      "paths": [
+        "People/Genesis/Props/Magus/Materials"
+      ],
+      "has_chinese": false
+    },
+    "01-EarringL2_DC": {
+      "proposal": "01 - EarringL2 DC",
+      "paths": [
+        "People/Genesis/Props/Magus/Materials"
+      ],
+      "has_chinese": false
+    },
+    "01_DukeHair": {
+      "proposal": "01 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "02 Atlatl Iray.duf": {
+      "proposal": "02 投矛器 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Atlatl.duf": {
+      "proposal": "02 投矛器. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02 Dual Blade Spear Iray.duf": {
+      "proposal": "02 双重刀刃长矛 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Dual Blade Spear.duf": {
+      "proposal": "02 双重刀刃长矛. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02 Hammer Iray.duf": {
+      "proposal": "02 锤 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Hammer.duf": {
+      "proposal": "02 锤. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02 Long Blade Iray.duf": {
+      "proposal": "02 长刀刃 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Long Blade.duf": {
+      "proposal": "02 长刀刃. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02 Scythe Iray.duf": {
+      "proposal": "02 镰刀 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Scythe.duf": {
+      "proposal": "02 镰刀. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02 Small Blade Iray.duf": {
+      "proposal": "02 较小刀刃 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Small Blade.duf": {
+      "proposal": "02 较小刀刃. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02 Spear Iray.duf": {
+      "proposal": "02 长矛 Iray. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/Iray"
+      ],
+      "has_chinese": true
+    },
+    "02 Spear.duf": {
+      "proposal": "02 长矛. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Materials/3Delight"
+      ],
+      "has_chinese": true
+    },
+    "02-EarringL1-DS_DC": {
+      "proposal": "02 - EarringL1 - DS DC",
+      "paths": [
+        "People/Genesis/Props/Magus/Materials"
+      ],
+      "has_chinese": false
+    },
+    "02-EarringL2-DS_DC": {
+      "proposal": "02 - EarringL2 - DS DC",
+      "paths": [
+        "People/Genesis/Props/Magus/Materials"
+      ],
+      "has_chinese": false
+    },
+    "02_DukeHair": {
+      "proposal": "02 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "03-EarringL1-DS_DC": {
+      "proposal": "03 - EarringL1 - DS DC",
+      "paths": [
+        "People/Genesis/Props/Magus/Materials"
+      ],
+      "has_chinese": false
+    },
+    "03-EarringL2-DS_DC": {
+      "proposal": "03 - EarringL2 - DS DC",
+      "paths": [
+        "People/Genesis/Props/Magus/Materials"
+      ],
+      "has_chinese": false
+    },
+    "03_DukeHair": {
+      "proposal": "03 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "04_DukeHair": {
+      "proposal": "04 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "05_DukeHair": {
+      "proposal": "05 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "06_DukeHair": {
+      "proposal": "06 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "07 a": {
+      "proposal": "07 a",
+      "paths": [
+        "Environments/Architecture/Shaded Haven/Materials/Prop MATs"
+      ],
+      "has_chinese": false
+    },
+    "07_DukeHair": {
+      "proposal": "07 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "08_DukeHair": {
+      "proposal": "08 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "09_DukeHair": {
+      "proposal": "09 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "10_DukeHair": {
+      "proposal": "10 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "11_DukeHair": {
+      "proposal": "11 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "12_DukeHair": {
+      "proposal": "12 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "13_DukeHair": {
+      "proposal": "13 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "14_DukeHair": {
+      "proposal": "14 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "15_DukeHair": {
+      "proposal": "15 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "16_DukeHair": {
+      "proposal": "16 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "17_DukeHair": {
+      "proposal": "17 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "18_DukeHair": {
+      "proposal": "18 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "19_DukeHair": {
+      "proposal": "19 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "20_DukeHair": {
+      "proposal": "20 DukeHair",
+      "paths": [
+        "People/Genesis/Hair/Duke/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Aldora01_DC": {
+      "proposal": "Aldora01 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Aldora02_DC": {
+      "proposal": "Aldora02 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Aldora03_DC": {
+      "proposal": "Aldora03 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Aldora04_DC": {
+      "proposal": "Aldora04 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Aldora05_DC": {
+      "proposal": "Aldora05 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Aldora06_DC": {
+      "proposal": "Aldora06 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Archpillar_L": {
+      "proposal": "Archpillar L",
+      "paths": [
+        "Props/Architecture/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Archpillar_R": {
+      "proposal": "Archpillar R",
+      "paths": [
+        "Props/Architecture/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Bangs01_DC": {
+      "proposal": "Bangs01 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Bangs02_DC": {
+      "proposal": "Bangs02 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Bangs03_DC": {
+      "proposal": "Bangs03 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Bangs04_DC": {
+      "proposal": "Bangs04 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Bangs05_DC": {
+      "proposal": "Bangs05 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Bangs06_DC": {
+      "proposal": "Bangs06 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Bangs07_DC": {
+      "proposal": "Bangs07 DC",
+      "paths": [
+        "People/Genesis/Hair/Aldora/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 01": {
+      "proposal": "Col 01",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 02": {
+      "proposal": "Col 02",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 03": {
+      "proposal": "Col 03",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 04": {
+      "proposal": "Col 04",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 05": {
+      "proposal": "Col 05",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 06": {
+      "proposal": "Col 06",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 07": {
+      "proposal": "Col 07",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 08": {
+      "proposal": "Col 08",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 09": {
+      "proposal": "Col 09",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 10": {
+      "proposal": "Col 10",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 11": {
+      "proposal": "Col 11",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 12": {
+      "proposal": "Col 12",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 13": {
+      "proposal": "Col 13",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 14": {
+      "proposal": "Col 14",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 15": {
+      "proposal": "Col 15",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "Col 16": {
+      "proposal": "Col 16",
+      "paths": [
+        "People/Genesis 2 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 3 Female/Hair/Toulouse Hair/Materials",
+        "People/Genesis 8 Female/Hair/Toulouse Hair/Materials"
+      ],
+      "has_chinese": false
+    },
+    "DAZ_3D_11912_West_Park": {
+      "proposal": "DAZ 3D 11912 West Park",
+      "paths": [
+        "Runtime/Support"
+      ],
+      "has_chinese": false
+    },
+    "DAZ_3D_18009_DM's_Memorial": {
+      "proposal": "DAZ 3D 18009 DM ' s Memorial",
+      "paths": [
+        "Runtime/Support"
+      ],
+      "has_chinese": false
+    },
+    "Dark Fantasy Left Hand Atlatl.duf": {
+      "proposal": "深色奇幻左侧手部投矛器. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Poses"
+      ],
+      "has_chinese": true
+    },
+    "Dark Fantasy Left Hand Grip.duf": {
+      "proposal": "深色奇幻左侧手部握持. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Poses"
+      ],
+      "has_chinese": true
+    },
+    "Dark Fantasy Left Hand Spear.duf": {
+      "proposal": "深色奇幻左侧手部长矛. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Poses"
+      ],
+      "has_chinese": true
+    },
+    "Dark Fantasy Right Hand Atlatl.duf": {
+      "proposal": "深色奇幻右侧手部投矛器. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Poses"
+      ],
+      "has_chinese": true
+    },
+    "Dark Fantasy Right Hand Grip.duf": {
+      "proposal": "深色奇幻右侧手部握持. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Poses"
+      ],
+      "has_chinese": true
+    },
+    "Dark Fantasy Right Hand Spear.duf": {
+      "proposal": "深色奇幻右侧手部长矛. duf",
+      "paths": [
+        "People/Genesis 8 Female/Props/Dark Fantasy Weapons/Poses"
+      ],
+      "has_chinese": true
+    },
+    "Display_Document_Dynamic": {
+      "proposal": "Display Document Dynamic",
+      "paths": [
+        "data/Daz 3D/Genesis 9/Base/Tools/Utilities/Developer Kit"
+      ],
+      "has_chinese": false
+    },
+    "G8_1FAddOnMaps": {
+      "proposal": "G8 1FAddOnMaps",
+      "paths": [
+        "data/DAZ 3D/Genesis 8/Female 8_1/Tools/Script Loads"
+      ],
+      "has_chinese": false
+    },
+    "G8_1MAddOnMaps": {
+      "proposal": "G8 1MAddOnMaps",
+      "paths": [
+        "data/DAZ 3D/Genesis 8/Male 8_1/Tools/Script Loads"
+      ],
+      "has_chinese": false
+    },
+    "G9AnimeAllFace01": {
+      "proposal": "G9AnimeAllFace01",
+      "paths": [
+        "data/Daz 3D/Genesis 9/Base/Tools/Script Loads/Daz Anime"
+      ],
+      "has_chinese": false
+    },
+    "G9AnimeAllFace02": {
+      "proposal": "G9AnimeAllFace02",
+      "paths": [
+        "data/Daz 3D/Genesis 9/Base/Tools/Script Loads/Daz Anime"
+      ],
+      "has_chinese": false
+    },
+    "G9AnimeAllFace03": {
+      "proposal": "G9AnimeAllFace03",
+      "paths": [
+        "data/Daz 3D/Genesis 9/Base/Tools/Script Loads/Daz Anime"
+      ],
+      "has_chinese": false
+    },
+    "Genesis": {
+      "proposal": "Genesis",
+      "paths": [
+        "People/Genesis"
+      ],
+      "has_chinese": false
+    },
+    "Innerwall_L": {
+      "proposal": "Innerwall L",
+      "paths": [
+        "Props/Architecture/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Innerwall_R": {
+      "proposal": "Innerwall R",
+      "paths": [
+        "Props/Architecture/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Ivy01": {
+      "proposal": "Ivy01",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy02": {
+      "proposal": "Ivy02",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy03": {
+      "proposal": "Ivy03",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy04": {
+      "proposal": "Ivy04",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy05": {
+      "proposal": "Ivy05",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy06": {
+      "proposal": "Ivy06",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy07": {
+      "proposal": "Ivy07",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy08": {
+      "proposal": "Ivy08",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy09": {
+      "proposal": "Ivy09",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy10": {
+      "proposal": "Ivy10",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy11": {
+      "proposal": "Ivy11",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy12": {
+      "proposal": "Ivy12",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy13": {
+      "proposal": "Ivy13",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy14": {
+      "proposal": "Ivy14",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Ivy15": {
+      "proposal": "Ivy15",
+      "paths": [
+        "Environments/Architecture/Shaded Haven"
+      ],
+      "has_chinese": false
+    },
+    "Light1": {
+      "proposal": "Light1",
+      "paths": [
+        "Light Presets/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Light2": {
+      "proposal": "Light2",
+      "paths": [
+        "Light Presets/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Light3": {
+      "proposal": "Light3",
+      "paths": [
+        "Light Presets/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "NoAi-Columnwall": {
+      "proposal": "NoAi - Columnwall",
+      "paths": [
+        "Props/Architecture/Aikanaro"
+      ],
+      "has_chinese": false
+    },
+    "NoAi-Fence": {
+      "proposal": "NoAi - Fence",
+      "paths": [
+        "Props/Architecture/Aikanaro"
+      ],
+      "has_chinese": false
+    },
+    "Outerwall_L": {
+      "proposal": "Outerwall L",
+      "paths": [
+        "Props/Architecture/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "Outerwall_R": {
+      "proposal": "Outerwall R",
+      "paths": [
+        "Props/Architecture/Alchemy Chasm"
+      ],
+      "has_chinese": false
+    },
+    "SFSDress": {
+      "proposal": "SFSDress",
+      "paths": [
+        "People/Genesis 2 Female/Clothing/Sci-Fi Siren Outfit"
+      ],
+      "has_chinese": false
+    },
+    "SFSLeftBoot": {
+      "proposal": "SFSLeftBoot",
+      "paths": [
+        "People/Genesis 2 Female/Clothing/Sci-Fi Siren Outfit"
+      ],
+      "has_chinese": false
+    },
+    "SFSPanties": {
+      "proposal": "SFSPanties",
+      "paths": [
+        "People/Genesis 2 Female/Clothing/Sci-Fi Siren Outfit"
+      ],
+      "has_chinese": false
+    },
+    "SFSRightBoot": {
+      "proposal": "SFSRightBoot",
+      "paths": [
+        "People/Genesis 2 Female/Clothing/Sci-Fi Siren Outfit"
+      ],
+      "has_chinese": false
+    },
+    "SFSSleeves": {
+      "proposal": "SFSSleeves",
+      "paths": [
+        "People/Genesis 2 Female/Clothing/Sci-Fi Siren Outfit"
+      ],
+      "has_chinese": false
+    },
+    "SubDragon LE": {
+      "proposal": "SubDragon LE",
+      "paths": [
+        "Animals/Millennium SubDragon"
+      ],
+      "has_chinese": false
+    },
+    "WP_Cor_Cflr": {
+      "proposal": "WP Cor Cflr",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Cor_Cflr_C": {
+      "proposal": "WP Cor Cflr C",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Cor_Ws": {
+      "proposal": "WP Cor Ws",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Cor_Wsc": {
+      "proposal": "WP Cor Wsc",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Dway": {
+      "proposal": "WP Dway",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Radiator": {
+      "proposal": "WP Radiator",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Room": {
+      "proposal": "WP Room",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "WP_Room_Door": {
+      "proposal": "WP Room Door",
+      "paths": [
+        "Environments/Architecture/West_Park/Materials",
+        "Environments/Architecture/West_Park/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "bipedDynamics": {
+      "proposal": "bipedDynamics",
+      "paths": [
+        "data/DAZ 3D/Genesis 8/Female 8_1/Tools/PowerPose",
+        "data/DAZ 3D/Genesis 8/Female/Tools/PowerPose",
+        "data/DAZ 3D/Genesis 8/Male 8_1/Tools/PowerPose"
+      ],
+      "has_chinese": false
+    },
+    "get_outta_here": {
+      "proposal": "get outta here",
+      "paths": [
+        "aniBlocks/aniMate/Gestures"
+      ],
+      "has_chinese": false
+    },
+    "get_outta_here-g8f": {
+      "proposal": "get outta here - g8f",
+      "paths": [
+        "aniBlocks/aniMate/Gestures"
+      ],
+      "has_chinese": false
+    },
+    "lockin_combo": {
+      "proposal": "lockin combo",
+      "paths": [
+        "aniBlocks/aniMate/Dance"
+      ],
+      "has_chinese": false
+    },
+    "lockin_combo-g8f": {
+      "proposal": "lockin combo - g8f",
+      "paths": [
+        "aniBlocks/aniMate/Dance"
+      ],
+      "has_chinese": false
+    },
+    "lt-pulse": {
+      "proposal": "lt - pulse",
+      "paths": [
+        "aniBlocks/aniMatePlus/light"
+      ],
+      "has_chinese": false
+    },
+    "lt-strobe": {
+      "proposal": "lt - strobe",
+      "paths": [
+        "aniBlocks/aniMatePlus/light"
+      ],
+      "has_chinese": false
+    },
+    "omVolumeCone": {
+      "proposal": "omVolumeCone",
+      "paths": [
+        "data/DAZ 3D/Built-in Content/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "omVolumeSphere": {
+      "proposal": "omVolumeSphere",
+      "paths": [
+        "data/DAZ 3D/Built-in Content/Scenes"
+      ],
+      "has_chinese": false
+    },
+    "ps-hunch": {
+      "proposal": "ps - hunch",
+      "paths": [
+        "aniBlocks/aniMatePlus/character"
+      ],
+      "has_chinese": false
+    },
+    "ps-proud": {
+      "proposal": "ps - proud",
+      "paths": [
+        "aniBlocks/aniMatePlus/character"
+      ],
+      "has_chinese": false
+    },
+    "rt-hold_still": {
+      "proposal": "rt - hold still",
+      "paths": [
+        "aniBlocks/aniMatePlus/object"
+      ],
+      "has_chinese": false
+    },
+    "rt-rotateY_90": {
+      "proposal": "rt - rotateY 90",
+      "paths": [
+        "aniBlocks/aniMatePlus/object"
+      ],
+      "has_chinese": false
+    },
+    "rt-translateX": {
+      "proposal": "rt - translateX",
+      "paths": [
+        "aniBlocks/aniMatePlus/object"
+      ],
+      "has_chinese": false
+    },
+    "rt-translateY": {
+      "proposal": "rt - translateY",
+      "paths": [
+        "aniBlocks/aniMatePlus/object"
+      ],
+      "has_chinese": false
+    },
+    "rt-translateZ": {
+      "proposal": "rt - translateZ",
+      "paths": [
+        "aniBlocks/aniMatePlus/object"
+      ],
+      "has_chinese": false
+    },
+    "rt-visible": {
+      "proposal": "rt - visible",
+      "paths": [
+        "aniBlocks/aniMatePlus/visibility"
+      ],
+      "has_chinese": false
+    },
+    "staying_alive": {
+      "proposal": "staying alive",
+      "paths": [
+        "aniBlocks/aniMate/Dance"
+      ],
+      "has_chinese": false
+    },
+    "staying_alive-g8f": {
+      "proposal": "staying alive - g8f",
+      "paths": [
+        "aniBlocks/aniMate/Dance"
+      ],
+      "has_chinese": false
+    },
+    "v4-v3": {
+      "proposal": "v4 - v3",
+      "paths": [
+        "aniBlocks/aniMatePlus/character"
+      ],
+      "has_chinese": false
+    }
+  },
+  "product_titles": 36,
+  "product_missing_exact": []
+}

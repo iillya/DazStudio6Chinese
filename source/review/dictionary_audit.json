@@ -1,0 +1,10 @@
+{
+  "ui_entries": 14343,
+  "qt_entries": 2099,
+  "merged_entries": 16275,
+  "rich_texts_validated": 153,
+  "extracted_resource_ui_literals": 471,
+  "uncovered_resource_ui_literals": 0,
+  "tip_page_bodies": 58,
+  "scope": "Extracted .ui/.dsx/.dsa display strings plus installed .txt tip-page bodies; excludes URLs, CSS and two product names. Not a guarantee for every runtime or plugin UI."
+}

@@ -1,0 +1,3576 @@
+{
+  "Lights - 3 Point Red Blue": [
+    "Light Presets\\Daz Originals\\Default Templates\\Lights - 3 Point Red Blue.duf"
+  ],
+  "Lights - 3 Point White Grey": [
+    "Light Presets\\Daz Originals\\Default Templates\\Lights - 3 Point White Grey.duf"
+  ],
+  "DTML! - Turn Mesh Light Invisible": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\DTML! - Turn Mesh Light Invisible.duf"
+  ],
+  "DTML2 - Light G": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\DTML2 - Light G.duf"
+  ],
+  "DTML2 - Light N": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\DTML2 - Light N.duf"
+  ],
+  "DTML2 - Light P": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\DTML2 - Light P.duf"
+  ],
+  "DTML2 - Light U": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\DTML2 - Light U.duf"
+  ],
+  "DTML2 - Light G Material": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\Light Materials\\DTML2 - Light G Material.duf"
+  ],
+  "DTML2 - Light N Material": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\Light Materials\\DTML2 - Light N Material.duf"
+  ],
+  "DTML2 - Light P Material": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\Light Materials\\DTML2 - Light P Material.duf"
+  ],
+  "DTML2 - Light U Material": [
+    "Light Presets\\Daz Originals\\iRadiance HDR Mesh Lights Volume 2 Lite\\Light Materials\\DTML2 - Light U Material.duf"
+  ],
+  "dzDistantLight": [
+    "Light Presets\\DS Defaults\\dzDistantLight.duf"
+  ],
+  "dzPointLight": [
+    "Light Presets\\DS Defaults\\dzPointLight.duf"
+  ],
+  "dzSpotLight": [
+    "Light Presets\\DS Defaults\\dzSpotLight.duf"
+  ],
+  "DTHDR-MauiA": [
+    "Light Presets\\Iray HDR Outdoor Environments\\DTHDR-MauiA.duf"
+  ],
+  "DTHDR-OutdoorA": [
+    "Light Presets\\Iray HDR Outdoor Environments\\DTHDR-OutdoorA.duf"
+  ],
+  "DTHDR-OutdoorB": [
+    "Light Presets\\Iray HDR Outdoor Environments\\DTHDR-OutdoorB.duf"
+  ],
+  "DTHDR-RuinsB": [
+    "Light Presets\\Iray HDR Outdoor Environments\\DTHDR-RuinsB.duf"
+  ],
+  "DTHDR-SunsetA": [
+    "Light Presets\\Iray HDR Outdoor Environments\\DTHDR-SunsetA.duf"
+  ],
+  "DTHDR-MauiA-Background": [
+    "Light Presets\\Iray HDR Outdoor Environments\\Backgrounds\\DTHDR-MauiA-Background.duf"
+  ],
+  "DTHDR-OutdoorA-Background": [
+    "Light Presets\\Iray HDR Outdoor Environments\\Backgrounds\\DTHDR-OutdoorA-Background.duf"
+  ],
+  "DTHDR-OutdoorB-Background": [
+    "Light Presets\\Iray HDR Outdoor Environments\\Backgrounds\\DTHDR-OutdoorB-Background.duf"
+  ],
+  "DTHDR-RuinsB-Background": [
+    "Light Presets\\Iray HDR Outdoor Environments\\Backgrounds\\DTHDR-RuinsB-Background.duf"
+  ],
+  "DTHDR-SunsetA-Background": [
+    "Light Presets\\Iray HDR Outdoor Environments\\Backgrounds\\DTHDR-SunsetA-Background.duf"
+  ],
+  "!UberAreaLight Base": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\!UberAreaLight Base.duf"
+  ],
+  "!UberAreaLight Help": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\!UberAreaLight Help.dsa"
+  ],
+  "UberAreaLight Disc": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\UberAreaLight Disc.duf"
+  ],
+  "UberAreaLight Neon": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\UberAreaLight Neon.duf"
+  ],
+  "UberAreaLight Plane": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\UberAreaLight Plane.duf"
+  ],
+  "UberAreaLight Sphere": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\UberAreaLight Sphere.duf"
+  ],
+  "UberAreaLight Tube": [
+    "Light Presets\\omnifreaker\\UberAreaLight\\UberAreaLight Tube.duf"
+  ],
+  "!UberEnvironment2 Base": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\!UberEnvironment2 Base.duf"
+  ],
+  "!UberEnvironment2 Bounce (GI)": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\!UberEnvironment2 Bounce (GI).duf"
+  ],
+  "!UberEnvironment2 Help": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\!UberEnvironment2 Help.dsa"
+  ],
+  "HDRConverter": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\HDRConverter.dse"
+  ],
+  "Set HDR Candlelight": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR Candlelight.dsa"
+  ],
+  "Set HDR CornellBox": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR CornellBox.dsa"
+  ],
+  "Set HDR Dawn": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR Dawn.dsa"
+  ],
+  "Set HDR FullMoon": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR FullMoon.dsa"
+  ],
+  "Set HDR KHPark": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR KHPark.dsa"
+  ],
+  "Set HDR Kitchen": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR Kitchen.dsa"
+  ],
+  "Set HDR SoftBox": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR SoftBox.dsa"
+  ],
+  "Set HDR Studio": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set HDR Studio.dsa"
+  ],
+  "Set Quality 0XLo": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set Quality 0XLo.dsa"
+  ],
+  "Set Quality 1Lo": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set Quality 1Lo.dsa"
+  ],
+  "Set Quality 2Med": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set Quality 2Med.dsa"
+  ],
+  "Set Quality 3Hi": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set Quality 3Hi.dsa"
+  ],
+  "Set Quality 4XHi": [
+    "Light Presets\\omnifreaker\\UberEnvironment2\\Set Quality 4XHi.dsa"
+  ],
+  "DHDRI DiveBar": [
+    "Lights\\Daz Originals\\HDRI Starter Pack\\DHDRI DiveBar.duf"
+  ],
+  "DHDRI EXO Hanger": [
+    "Lights\\Daz Originals\\HDRI Starter Pack\\DHDRI EXO Hanger.duf"
+  ],
+  "DHDRI Medieval Street": [
+    "Lights\\Daz Originals\\HDRI Starter Pack\\DHDRI Medieval Street.duf"
+  ],
+  "DHDRI Streets of the Med": [
+    "Lights\\Daz Originals\\HDRI Starter Pack\\DHDRI Streets of the Med.duf"
+  ],
+  "DHDRI Tuner Garage": [
+    "Lights\\Daz Originals\\HDRI Starter Pack\\DHDRI Tuner Garage.duf"
+  ],
+  "DHDRI Viking Village": [
+    "Lights\\Daz Originals\\HDRI Starter Pack\\DHDRI Viking Village.duf"
+  ],
+  "Bardot !FootPose": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Bardot !FootPose.duf"
+  ],
+  "Bardot !Outfit": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Bardot !Outfit.duf"
+  ],
+  "Bardot Sandals": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Bardot Sandals.duf"
+  ],
+  "Bardot Skirt": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Bardot Skirt.duf"
+  ],
+  "Bardot Top": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Bardot Top.duf"
+  ],
+  "Flower Sandals": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Materials\\3Delight\\Flower Sandals.duf",
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Materials\\Iray\\Flower Sandals.duf"
+  ],
+  "Flower Skirt": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Materials\\3Delight\\Flower Skirt.duf",
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Materials\\Iray\\Flower Skirt.duf"
+  ],
+  "Flower Top": [
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Materials\\3Delight\\Flower Top.duf",
+    "People\\Genesis 8 Female\\Clothing\\Bardot Outfit\\Materials\\Iray\\Flower Top.duf"
+  ],
+  "G8F dForce Hair Mohawk": [
+    "People\\Genesis 8 Female\\Hair\\Strand-Based Hair Samples\\G8F dForce Hair Mohawk.duf"
+  ],
+  "G8F Strand-Based Hair Mohawk": [
+    "People\\Genesis 8 Female\\Hair\\Strand-Based Hair Samples\\G8F Strand-Based Hair Mohawk.duf"
+  ],
+  "Mavick Beard": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Mavick Beard.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Mavick Beard.duf"
+  ],
+  "Mavick Hair Style": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Mavick Hair Style.duf"
+  ],
+  "Mavick Beard Black": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Beard Black.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Beard Black.duf"
+  ],
+  "Mavick Beard Blond": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Beard Blond.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Beard Blond.duf"
+  ],
+  "Mavick Beard Brown": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Beard Brown.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Beard Brown.duf"
+  ],
+  "Mavick Beard Grey": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Beard Grey.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Beard Grey.duf"
+  ],
+  "Mavick Beard Red": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Beard Red.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Beard Red.duf"
+  ],
+  "Mavick Beard White": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Beard White.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Beard White.duf"
+  ],
+  "Mavick Hair Black": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Hair Black.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Hair Black.duf"
+  ],
+  "Mavick Hair Blond": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Hair Blond.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Hair Blond.duf"
+  ],
+  "Mavick Hair Brown": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Hair Brown.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Hair Brown.duf"
+  ],
+  "Mavick Hair Grey": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Hair Grey.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Hair Grey.duf"
+  ],
+  "Mavick Hair Red": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Hair Red.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Hair Red.duf"
+  ],
+  "Mavick Hair White": [
+    "People\\Genesis 8 Male\\Hair\\Daz Originals\\Mavick HairStyle\\Iray Dual Lobe\\Mavick Hair White.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Iray Dual Lobe\\Mavick Hair White.duf"
+  ],
+  "G8M dForce Hair Mohawk": [
+    "People\\Genesis 8 Male\\Hair\\Strand-Based Hair Samples\\G8M dForce Hair Mohawk.duf"
+  ],
+  "G8M Strand-Based Hair Mohawk": [
+    "People\\Genesis 8 Male\\Hair\\Strand-Based Hair Samples\\G8M Strand-Based Hair Mohawk.duf"
+  ],
+  "G9 Eyebrows Color Black": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Black.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Black.duf"
+  ],
+  "G9 Eyebrows Color Blond": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Blond.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Blond.duf"
+  ],
+  "G9 Eyebrows Color Brown": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Brown.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Brown.duf"
+  ],
+  "G9 Eyebrows Color Dark Blue": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Dark Blue.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Dark Blue.duf"
+  ],
+  "G9 Eyebrows Color Fuchsia": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Fuchsia.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Fuchsia.duf"
+  ],
+  "G9 Eyebrows Color Grey": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Grey.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Grey.duf"
+  ],
+  "G9 Eyebrows Color Neon Blue": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Neon Blue.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Neon Blue.duf"
+  ],
+  "G9 Eyebrows Color Red": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color Red.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color Red.duf"
+  ],
+  "G9 Eyebrows Color White": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Color White.duf",
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\G9 Eyebrows Color White.duf"
+  ],
+  "G9 Eyebrows Tone Variation Thick 1": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Tone Variation Thick 1.duf"
+  ],
+  "G9 Eyebrows Tone Variation Thick 2": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Tone Variation Thick 2.duf"
+  ],
+  "G9 Eyebrows Tone Variation Thick 3": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Tone Variation Thick 3.duf"
+  ],
+  "G9 Eyebrows Tone Variation Thin 1": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Tone Variation Thin 1.duf"
+  ],
+  "G9 Eyebrows Tone Variation Thin 2": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Tone Variation Thin 2.duf"
+  ],
+  "G9 Eyebrows Tone Variation Thin 3": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Tone Variation Thin 3.duf"
+  ],
+  "G9 Eyebrows Transparency Thick": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Transparency Thick.duf"
+  ],
+  "G9 Eyebrows Transparency Thin": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Materials\\G9 Eyebrows Transparency Thin.duf"
+  ],
+  "G9 Eyebrows Card Style 01": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 01\\G9 Eyebrows Card Style 01.duf"
+  ],
+  "G9 Eyebrows Card Style 02": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 02\\G9 Eyebrows Card Style 02.duf"
+  ],
+  "G9 Eyebrows Card Style 03": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 03\\G9 Eyebrows Card Style 03.duf"
+  ],
+  "G9 Eyebrows Card Style 04": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 04\\G9 Eyebrows Card Style 04.duf"
+  ],
+  "G9 Eyebrows Card Style 05": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 05\\G9 Eyebrows Card Style 05.duf"
+  ],
+  "G9 Eyebrows Card Style 07": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 07\\G9 Eyebrows Card Style 07.duf"
+  ],
+  "G9 Eyebrows Card Style 08": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 08\\G9 Eyebrows Card Style 08.duf"
+  ],
+  "G9 Eyebrows Card Style 09": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 09\\G9 Eyebrows Card Style 09.duf"
+  ],
+  "G9 Eyebrows Card Style 10": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 10\\G9 Eyebrows Card Style 10.duf"
+  ],
+  "G9 Eyebrows Card Style 11": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 11\\G9 Eyebrows Card Style 11.duf"
+  ],
+  "G9 Eyebrows Card Style 12": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Card\\Style 12\\G9 Eyebrows Card Style 12.duf"
+  ],
+  "G9 Eyebrows OmniHair Black": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Black.duf"
+  ],
+  "G9 Eyebrows OmniHair Brown": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Brown.duf"
+  ],
+  "G9 Eyebrows OmniHair Chestnut": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Chestnut.duf"
+  ],
+  "G9 Eyebrows OmniHair Coffee": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Coffee.duf"
+  ],
+  "G9 Eyebrows OmniHair Emerald": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Emerald.duf"
+  ],
+  "G9 Eyebrows OmniHair Golden": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Golden.duf"
+  ],
+  "G9 Eyebrows OmniHair Mermaid": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Mermaid.duf"
+  ],
+  "G9 Eyebrows OmniHair Orchid": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Orchid.duf"
+  ],
+  "G9 Eyebrows OmniHair Pepper": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Pepper.duf"
+  ],
+  "G9 Eyebrows OmniHair Rosegold": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Rosegold.duf"
+  ],
+  "G9 Eyebrows OmniHair Ruby": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair Ruby.duf"
+  ],
+  "G9 Eyebrows OmniHair White": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Materials\\OmniHair\\G9 Eyebrows OmniHair White.duf"
+  ],
+  "G9 Eyebrows Fiber Style 01": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 01\\G9 Eyebrows Fiber Style 01.duf"
+  ],
+  "G9 Eyebrows Fiber Style 02": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 02\\G9 Eyebrows Fiber Style 02.duf"
+  ],
+  "G9 Eyebrows Fiber Style 03": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 03\\G9 Eyebrows Fiber Style 03.duf"
+  ],
+  "G9 Eyebrows Fiber Style 04": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 04\\G9 Eyebrows Fiber Style 04.duf"
+  ],
+  "G9 Eyebrows Fiber Style 05": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 05\\G9 Eyebrows Fiber Style 05.duf"
+  ],
+  "G9 Eyebrows Fiber Style 06": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 06\\G9 Eyebrows Fiber Style 06.duf"
+  ],
+  "G9 Eyebrows Fiber Style 07": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 07\\G9 Eyebrows Fiber Style 07.duf"
+  ],
+  "G9 Eyebrows Fiber Style 08": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 08\\G9 Eyebrows Fiber Style 08.duf"
+  ],
+  "G9 Eyebrows Fiber Style 09": [
+    "People\\Genesis 9\\Anatomy\\Daz Originals\\Base Anatomy\\Eyebrows Fiber\\Style 09\\G9 Eyebrows Fiber Style 09.duf"
+  ],
+  "Amala G9 All MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Amala G9\\Materials\\Amala G9 All MAT.duf"
+  ],
+  "Amala G9 Eyelashes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Amala G9\\Materials\\Amala G9 Eyelashes.duf"
+  ],
+  "Amala G9 Eyes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Amala G9\\Materials\\Amala G9 Eyes.duf"
+  ],
+  "Amala G9 Skin MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Amala G9\\Materials\\Amala G9 Skin MAT.duf"
+  ],
+  "Fabrice G9 All MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Fabrice G9\\Materials\\Fabrice G9 All MAT.duf"
+  ],
+  "Fabrice G9 Eyelashes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Fabrice G9\\Materials\\Fabrice G9 Eyelashes.duf"
+  ],
+  "Fabrice G9 Eyes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Fabrice G9\\Materials\\Fabrice G9 Eyes.duf"
+  ],
+  "Fabrice G9 Skin MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Fabrice G9\\Materials\\Fabrice G9 Skin MAT.duf"
+  ],
+  "Kat G9 All MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Kat G9\\Materials\\Kat G9 All MAT.duf"
+  ],
+  "Kat G9 Eyelashes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Kat G9\\Materials\\Kat G9 Eyelashes.duf"
+  ],
+  "Kat G9 Eyes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Kat G9\\Materials\\Kat G9 Eyes.duf"
+  ],
+  "Kat G9 Skin MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Kat G9\\Materials\\Kat G9 Skin MAT.duf"
+  ],
+  "Laura G9 All MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Laura G9\\Materials\\Laura G9 All MAT.duf"
+  ],
+  "Laura G9 Eyelashes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Laura G9\\Materials\\Laura G9 Eyelashes.duf"
+  ],
+  "Laura G9 Eyes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Laura G9\\Materials\\Laura G9 Eyes.duf"
+  ],
+  "Laura G9 Skin MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Laura G9\\Materials\\Laura G9 Skin MAT.duf"
+  ],
+  "Matt G9 All MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Matt G9\\Materials\\Matt G9 All MAT.duf"
+  ],
+  "Matt G9 Eyelashes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Matt G9\\Materials\\Matt G9 Eyelashes.duf"
+  ],
+  "Matt G9 Eyes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Matt G9\\Materials\\Matt G9 Eyes.duf"
+  ],
+  "Matt G9 Skin MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Matt G9\\Materials\\Matt G9 Skin MAT.duf"
+  ],
+  "Ty G9 All MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Ty G9\\Materials\\Ty G9 All MAT.duf"
+  ],
+  "Ty G9 Eyelashes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Ty G9\\Materials\\Ty G9 Eyelashes.duf"
+  ],
+  "Ty G9 Eyes": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Ty G9\\Materials\\Ty G9 Eyes.duf"
+  ],
+  "Ty G9 Skin MAT": [
+    "People\\Genesis 9\\Characters\\Daz Originals\\Ty G9\\Materials\\Ty G9 Skin MAT.duf"
+  ],
+  "G9 Base Bikini": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\G9 Base Bikini.duf"
+  ],
+  "G9 Base Bra": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\G9 Base Bra.duf"
+  ],
+  "G9 Base Shirt": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\G9 Base Shirt.duf"
+  ],
+  "G9 Base Shorts": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\G9 Base Shorts.duf"
+  ],
+  "G9 Base Bikini Black Camo": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Black Camo.duf"
+  ],
+  "G9 Base Bikini Bronze Green": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Bronze Green.duf"
+  ],
+  "G9 Base Bikini Charcoal": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Charcoal.duf"
+  ],
+  "G9 Base Bikini Clay": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Clay.duf"
+  ],
+  "G9 Base Bikini Coral Flowers": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Coral Flowers.duf"
+  ],
+  "G9 Base Bikini Forest Patch": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Forest Patch.duf"
+  ],
+  "G9 Base Bikini Heathered Grey": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Heathered Grey.duf"
+  ],
+  "G9 Base Bikini Mulled Wine": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Mulled Wine.duf"
+  ],
+  "G9 Base Bikini Navy": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Navy.duf"
+  ],
+  "G9 Base Bikini Pink Blossom": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Pink Blossom.duf"
+  ],
+  "G9 Base Bikini Seaside": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini Seaside.duf"
+  ],
+  "G9 Base Bikini White - Custom": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bikini White - Custom.duf"
+  ],
+  "G9 Base Bra Black Camo": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Black Camo.duf"
+  ],
+  "G9 Base Bra Bronze Green": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Bronze Green.duf"
+  ],
+  "G9 Base Bra Charcoal": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Charcoal.duf"
+  ],
+  "G9 Base Bra Clay": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Clay.duf"
+  ],
+  "G9 Base Bra Coral Flowers": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Coral Flowers.duf"
+  ],
+  "G9 Base Bra Forest Patch": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Forest Patch.duf"
+  ],
+  "G9 Base Bra Heathered Grey": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Heathered Grey.duf"
+  ],
+  "G9 Base Bra Mulled Wine": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Mulled Wine.duf"
+  ],
+  "G9 Base Bra Navy": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Navy.duf"
+  ],
+  "G9 Base Bra Pink Blossom": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Pink Blossom.duf"
+  ],
+  "G9 Base Bra Seaside": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra Seaside.duf"
+  ],
+  "G9 Base Bra White - Custom": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Bra White - Custom.duf"
+  ],
+  "G9 Base Shirt Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shirt Black.duf"
+  ],
+  "G9 Base Shirt Blue": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shirt Blue.duf"
+  ],
+  "G9 Base Shirt Gray": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shirt Gray.duf"
+  ],
+  "G9 Base Shirt Olive": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shirt Olive.duf"
+  ],
+  "G9 Base Shirt Red": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shirt Red.duf"
+  ],
+  "G9 Base Shirt White - Custom": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shirt White - Custom.duf"
+  ],
+  "G9 Base Shorts Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shorts Black.duf"
+  ],
+  "G9 Base Shorts Blue": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shorts Blue.duf"
+  ],
+  "G9 Base Shorts Gray": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shorts Gray.duf"
+  ],
+  "G9 Base Shorts Olive": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shorts Olive.duf"
+  ],
+  "G9 Base Shorts Red": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shorts Red.duf"
+  ],
+  "G9 Base Shorts White - Custom": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Base Clothing\\Materials\\G9 Base Shorts White - Custom.duf"
+  ],
+  "LVA !All": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA !All.duf"
+  ],
+  "LVA Arm Guard": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA Arm Guard.duf"
+  ],
+  "LVA Belt": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA Belt.duf"
+  ],
+  "LVA Boots": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA Boots.duf"
+  ],
+  "LVA Pant": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA Pant.duf"
+  ],
+  "LVA Shirt": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA Shirt.duf"
+  ],
+  "LVA Vest": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\LVA Vest.duf"
+  ],
+  "LVA Arm Guard Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Arm Guard Default.duf"
+  ],
+  "LVA Belt Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Belt Default.duf"
+  ],
+  "LVA Boots Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Boots Default.duf"
+  ],
+  "LVA Pant Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Pant Default.duf"
+  ],
+  "LVA Shirt Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Shirt Default.duf"
+  ],
+  "LVA Vest Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Vest Default.duf"
+  ],
+  "LVA Vest Straps Default": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\dForce Leather Viking Armor for Genesis 9\\Materials\\LVA Vest Straps Default.duf"
+  ],
+  "Worker Uniform 00 Outfit": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform 00 Outfit.duf"
+  ],
+  "Worker Uniform Belt": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform Belt.duf"
+  ],
+  "Worker Uniform Boots Pose": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform Boots Pose.duf"
+  ],
+  "Worker Uniform Boots": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform Boots.duf"
+  ],
+  "Worker Uniform Helmet": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform Helmet.duf"
+  ],
+  "Worker Uniform Overall": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform Overall.duf"
+  ],
+  "Worker Uniform Tshirt": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Worker Uniform Tshirt.duf"
+  ],
+  "Worker Uniform Belt Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Belt\\Worker Uniform Belt Black.duf"
+  ],
+  "Worker Uniform Belt Brown": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Belt\\Worker Uniform Belt Brown.duf"
+  ],
+  "Worker Uniform Boots Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Black.duf"
+  ],
+  "Worker Uniform Boots Brown": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Brown.duf"
+  ],
+  "Worker Uniform Boots Charcoal": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Charcoal.duf"
+  ],
+  "Worker Uniform Boots Gray": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Gray.duf"
+  ],
+  "Worker Uniform Boots Green": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Green.duf"
+  ],
+  "Worker Uniform Boots Orange": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Orange.duf"
+  ],
+  "Worker Uniform Boots Red": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Boots\\Worker Uniform Boots Red.duf"
+  ],
+  "Worker Uniform Helmet Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet Black.duf"
+  ],
+  "Worker Uniform Helmet Charcoal": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet Charcoal.duf"
+  ],
+  "Worker Uniform Helmet Gray": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet Gray.duf"
+  ],
+  "Worker Uniform Helmet Green": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet Green.duf"
+  ],
+  "Worker Uniform Helmet Red": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet Red.duf"
+  ],
+  "Worker Uniform Helmet White": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet White.duf"
+  ],
+  "Worker Uniform Helmet Yellow": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Helmet\\Worker Uniform Helmet Yellow.duf"
+  ],
+  "Worker Uniform Overall Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Black.duf"
+  ],
+  "Worker Uniform Overall Charcoal": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Charcoal.duf"
+  ],
+  "Worker Uniform Overall Gray": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Gray.duf"
+  ],
+  "Worker Uniform Overall Green": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Green.duf"
+  ],
+  "Worker Uniform Overall Orange": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Orange.duf"
+  ],
+  "Worker Uniform Overall Red": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Red.duf"
+  ],
+  "Worker Uniform Overall Yellow": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Overall\\Worker Uniform Overall Yellow.duf"
+  ],
+  "Worker Uniform Tshirt Black": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Tshirt\\Worker Uniform Tshirt Black.duf"
+  ],
+  "Worker Uniform Tshirt Charcoal": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Tshirt\\Worker Uniform Tshirt Charcoal.duf"
+  ],
+  "Worker Uniform Tshirt Gray": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Tshirt\\Worker Uniform Tshirt Gray.duf"
+  ],
+  "Worker Uniform Tshirt Green": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Tshirt\\Worker Uniform Tshirt Green.duf"
+  ],
+  "Worker Uniform Tshirt Red": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Tshirt\\Worker Uniform Tshirt Red.duf"
+  ],
+  "Worker Uniform Tshirt White": [
+    "People\\Genesis 9\\Clothing\\Daz Originals\\Worker Uniform\\Materials\\Tshirt\\Worker Uniform Tshirt White.duf"
+  ],
+  "G9 Feminine Landmarks Overlay": [
+    "People\\Genesis 9\\Developer Kit\\G9 Feminine Landmarks Overlay.duf"
+  ],
+  "G9 Feminine Landmarks": [
+    "People\\Genesis 9\\Developer Kit\\G9 Feminine Landmarks.duf"
+  ],
+  "G9 Hand Prop Sample": [
+    "People\\Genesis 9\\Developer Kit\\G9 Hand Prop Sample.duf"
+  ],
+  "G9 HeadSplit DFormer": [
+    "People\\Genesis 9\\Developer Kit\\G9 HeadSplit DFormer.duf"
+  ],
+  "G9 Masculine Landmarks Overlay": [
+    "People\\Genesis 9\\Developer Kit\\G9 Masculine Landmarks Overlay.duf"
+  ],
+  "G9 Masculine Landmarks": [
+    "People\\Genesis 9\\Developer Kit\\G9 Masculine Landmarks.duf"
+  ],
+  "G9 UV Prep Pose": [
+    "People\\Genesis 9\\Developer Kit\\G9 UV Prep Pose.duf"
+  ],
+  "G9 UVs Default": [
+    "People\\Genesis 9\\Developer Kit\\G9 UVs Default.duf"
+  ],
+  "G9 UVs On Unique UDIMs": [
+    "People\\Genesis 9\\Developer Kit\\G9 UVs On Unique UDIMs.duf"
+  ],
+  "G9 Base dForce Pixie Hair": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\G9 Base dForce Pixie Hair.duf"
+  ],
+  "G9 Base dForce Pixie Hair Auburn": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Auburn.duf"
+  ],
+  "G9 Base dForce Pixie Hair Black": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Black.duf"
+  ],
+  "G9 Base dForce Pixie Hair Blonde": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Blonde.duf"
+  ],
+  "G9 Base dForce Pixie Hair Dark Brown": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Dark Brown.duf"
+  ],
+  "G9 Base dForce Pixie Hair Grey": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Grey.duf"
+  ],
+  "G9 Base dForce Pixie Hair Light Blonde": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Light Blonde.duf"
+  ],
+  "G9 Base dForce Pixie Hair Light Brown": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Light Brown.duf"
+  ],
+  "G9 Base dForce Pixie Hair Red": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Red.duf"
+  ],
+  "G9 Base dForce Pixie Hair Salt and Pepper": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Salt and Pepper.duf"
+  ],
+  "G9 Base dForce Pixie Hair Silver": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\G9 Base dForce Pixie Hair Silver.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Ash": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Ash.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Black": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Black.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Brown": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Brown.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Chestnut": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Chestnut.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Coffee": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Coffee.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Emerald": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Emerald.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Golden": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Golden.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Orchid": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Orchid.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Rosegold": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Rosegold.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair Ruby": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair Ruby.duf"
+  ],
+  "G9 Base dForce Pixie OmniHair White": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Materials\\OmniHair\\G9 Base dForce Pixie OmniHair White.duf"
+  ],
+  "G9 Base dForce Pixie Hair Style Default": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Styles\\G9 Base dForce Pixie Hair Style Default.duf"
+  ],
+  "G9 Base dForce Pixie Hair Style Feathered": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Styles\\G9 Base dForce Pixie Hair Style Feathered.duf"
+  ],
+  "G9 Base dForce Pixie Hair Style Jaunty": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Styles\\G9 Base dForce Pixie Hair Style Jaunty.duf"
+  ],
+  "G9 Base dForce Pixie Hair Style Short": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Styles\\G9 Base dForce Pixie Hair Style Short.duf"
+  ],
+  "G9 Base dForce Pixie Hair Style Straight": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Base Hair\\Styles\\G9 Base dForce Pixie Hair Style Straight.duf"
+  ],
+  "Eirgrid !Instructions": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Eirgrid !Instructions.dsa"
+  ],
+  "Eirgrid Hair G9 with dForce": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Eirgrid Hair G9 with dForce.duf"
+  ],
+  "Eirgrid Hair G9": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Eirgrid Hair G9.duf"
+  ],
+  "Eirgrid 00 !Presets": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 00 !Presets.dsa",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 00 !Presets.dsa",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 00 !Presets.dsa"
+  ],
+  "Eirgrid 10 !Maps": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 !Maps.dsa",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 !Maps.dsa"
+  ],
+  "Eirgrid 10 M Black": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M Black.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M Black.duf"
+  ],
+  "Eirgrid 10 M BlackRed": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M BlackRed.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M BlackRed.duf"
+  ],
+  "Eirgrid 10 M BlackWhite": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M BlackWhite.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M BlackWhite.duf"
+  ],
+  "Eirgrid 10 M Blonde": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M Blonde.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M Blonde.duf"
+  ],
+  "Eirgrid 10 M BlueYellow": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M BlueYellow.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M BlueYellow.duf"
+  ],
+  "Eirgrid 10 M Brown": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M Brown.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M Brown.duf"
+  ],
+  "Eirgrid 10 M BrownBlonde": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M BrownBlonde.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M BrownBlonde.duf"
+  ],
+  "Eirgrid 10 M BrownDk": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M BrownDk.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M BrownDk.duf"
+  ],
+  "Eirgrid 10 M Grey": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M Grey.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M Grey.duf"
+  ],
+  "Eirgrid 10 M Red": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M Red.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M Red.duf"
+  ],
+  "Eirgrid 10 M White": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M White.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M White.duf"
+  ],
+  "Eirgrid 10 M WhitePink": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 10 M WhitePink.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 10 M WhitePink.duf"
+  ],
+  "Eirgrid 20 !Diffuse": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 !Diffuse.dsa",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 !Diffuse.dsa"
+  ],
+  "Eirgrid 20 !Diffused": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 !Diffused.dsa",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 !Diffused.dsa"
+  ],
+  "Eirgrid 20 D Ash": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D Ash.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D Ash.duf"
+  ],
+  "Eirgrid 20 D Blue": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D Blue.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D Blue.duf"
+  ],
+  "Eirgrid 20 D Green": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D Green.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D Green.duf"
+  ],
+  "Eirgrid 20 D Pink": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D Pink.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D Pink.duf"
+  ],
+  "Eirgrid 20 D Purple": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D Purple.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D Purple.duf"
+  ],
+  "Eirgrid 20 D Red": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D Red.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D Red.duf"
+  ],
+  "Eirgrid 20 D XBlackBlue": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D XBlackBlue.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D XBlackBlue.duf"
+  ],
+  "Eirgrid 20 D XBlackRed": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D XBlackRed.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D XBlackRed.duf"
+  ],
+  "Eirgrid 20 D XBlackWhite": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D XBlackWhite.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D XBlackWhite.duf"
+  ],
+  "Eirgrid 20 D XPurpleGreen": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 20 D XPurpleGreen.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 20 D XPurpleGreen.duf"
+  ],
+  "Eirgrid 30 !Options": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 30 !Options.dsa",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 30 !Options.dsa"
+  ],
+  "Eirgrid 34 Ties Black": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Black.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Black.duf"
+  ],
+  "Eirgrid 34 Ties Blue": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Blue.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Blue.duf"
+  ],
+  "Eirgrid 34 Ties Brown": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Brown.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Brown.duf"
+  ],
+  "Eirgrid 34 Ties Gold": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Gold.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Gold.duf"
+  ],
+  "Eirgrid 34 Ties Green": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Green.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Green.duf"
+  ],
+  "Eirgrid 34 Ties Purple": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Purple.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Purple.duf"
+  ],
+  "Eirgrid 34 Ties Red": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Red.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Red.duf"
+  ],
+  "Eirgrid 34 Ties Silver": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials 3Delight\\Eirgrid 34 Ties Silver.duf",
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 34 Ties Silver.duf"
+  ],
+  "Eirgrid 32 Shine 1High": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 32 Shine 1High.duf"
+  ],
+  "Eirgrid 32 Shine 2Mid Default": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 32 Shine 2Mid Default.duf"
+  ],
+  "Eirgrid 32 Shine 3Low": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Materials Iray\\Eirgrid 32 Shine 3Low.duf"
+  ],
+  "Eirgrid 40 Usage !Tips": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 40 Usage !Tips.dsa"
+  ],
+  "Eirgrid 41 Simulate Single Frame": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 41 Simulate Single Frame.duf"
+  ],
+  "Eirgrid 41 Simulate Timeline": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 41 Simulate Timeline.duf"
+  ],
+  "Eirgrid 50 Posing Mat": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 50 Posing Mat.duf"
+  ],
+  "Eirgrid 51 !Pose Samples": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 !Pose Samples.dsa"
+  ],
+  "Eirgrid 51 Pose 00 Reset": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 00 Reset.duf"
+  ],
+  "Eirgrid 51 Pose 01 Back": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 01 Back.duf"
+  ],
+  "Eirgrid 51 Pose 02 Forward": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 02 Forward.duf"
+  ],
+  "Eirgrid 51 Pose 03 Right": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 03 Right.duf"
+  ],
+  "Eirgrid 51 Pose 04 Left": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 04 Left.duf"
+  ],
+  "Eirgrid 51 Pose 05 Sides": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 05 Sides.duf"
+  ],
+  "Eirgrid 51 Pose 06 Right Behind": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 06 Right Behind.duf"
+  ],
+  "Eirgrid 51 Pose 07 Left Behind": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 07 Left Behind.duf"
+  ],
+  "Eirgrid 51 Pose 08 Both Behind": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 08 Both Behind.duf"
+  ],
+  "Eirgrid 51 Pose 09 Left Front": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 09 Left Front.duf"
+  ],
+  "Eirgrid 51 Pose 10 Right Front": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 10 Right Front.duf"
+  ],
+  "Eirgrid 51 Pose 11 Both Front": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 11 Both Front.duf"
+  ],
+  "Eirgrid 51 Pose 12 Twist Right": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 12 Twist Right.duf"
+  ],
+  "Eirgrid 51 Pose 13 Twist Left": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 13 Twist Left.duf"
+  ],
+  "Eirgrid 51 Pose 14 Spread": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 51 Pose 14 Spread.duf"
+  ],
+  "Eirgrid 52 Length 01 Short": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 52 Length 01 Short.duf"
+  ],
+  "Eirgrid 52 Length 02 Default": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 52 Length 02 Default.duf"
+  ],
+  "Eirgrid 52 Length 03 Long": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 52 Length 03 Long.duf"
+  ],
+  "Eirgrid 52 Length 04 Longer": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Eirgrid Hair\\Styles and Poses\\Eirgrid 52 Length 04 Longer.duf"
+  ],
+  "Mavick Hair": [
+    "People\\Genesis 9\\Hair\\Daz Originals\\Mavick Hair and Beard\\Mavick Hair.duf"
+  ],
+  "G9 Feminine Skin 01 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Feminine Skin 01 MAT.duf"
+  ],
+  "G9 Feminine Skin 02 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Feminine Skin 02 MAT.duf"
+  ],
+  "G9 Feminine Skin 03 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Feminine Skin 03 MAT.duf"
+  ],
+  "G9 Feminine Skin 04 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Feminine Skin 04 MAT.duf"
+  ],
+  "G9 Masculine Skin 01 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Masculine Skin 01 MAT.duf"
+  ],
+  "G9 Masculine Skin 02 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Masculine Skin 02 MAT.duf"
+  ],
+  "G9 Masculine Skin 03 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Masculine Skin 03 MAT.duf"
+  ],
+  "G9 Masculine Skin 04 MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Masculine Skin 04 MAT.duf"
+  ],
+  "G9 Mouth MAT 01": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Mouth MAT 01.duf"
+  ],
+  "G9 Mouth MAT 02": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Mouth MAT 02.duf"
+  ],
+  "G9 Tear MAT": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\G9 Tear MAT.duf"
+  ],
+  "G9 Eyelashes Style Dense 01": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyelashes\\G9 Eyelashes Style Dense 01.duf"
+  ],
+  "G9 Eyelashes Style Short": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyelashes\\G9 Eyelashes Style Short.duf"
+  ],
+  "G9 Eye Moisture": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\G9 Eye Moisture.duf"
+  ],
+  "G9 Iris 10 Blue": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Blue\\G9 Iris 10 Blue.duf"
+  ],
+  "G9 Iris 12 Blue Green": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Blue\\G9 Iris 12 Blue Green.duf"
+  ],
+  "G9 Iris 13 Old Denim": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Blue\\G9 Iris 13 Old Denim.duf"
+  ],
+  "G9 Iris 01 Brown": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Brown\\G9 Iris 01 Brown.duf"
+  ],
+  "G9 Iris 02 Hazel": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Brown\\G9 Iris 02 Hazel.duf"
+  ],
+  "G9 Iris 04 Chocolate": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Brown\\G9 Iris 04 Chocolate.duf"
+  ],
+  "G9 Iris 05 Deep Brown": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Brown\\G9 Iris 05 Deep Brown.duf"
+  ],
+  "G9 Iris 16 Amber": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Brown\\G9 Iris 16 Amber.duf"
+  ],
+  "G9 Iris 03 Sage": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Green\\G9 Iris 03 Sage.duf"
+  ],
+  "G9 Iris 08 Lichen": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Green\\G9 Iris 08 Lichen.duf"
+  ],
+  "G9 Iris 09 Forest": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Green\\G9 Iris 09 Forest.duf"
+  ],
+  "G9 Iris 15 Green Brown": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Green\\G9 Iris 15 Green Brown.duf"
+  ],
+  "G9 Iris 07 Grey": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Grey\\G9 Iris 07 Grey.duf"
+  ],
+  "G9 Iris 14 Freckled Grey": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Grey\\G9 Iris 14 Freckled Grey.duf"
+  ],
+  "G9 Iris 06 Lupine": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Special FX\\G9 Iris 06 Lupine.duf"
+  ],
+  "G9 Iris 11 Alien": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Iris Special FX\\G9 Iris 11 Alien.duf"
+  ],
+  "G9 Sclera 01 Dark": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 01 Dark.duf"
+  ],
+  "G9 Sclera 01 Light": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 01 Light.duf"
+  ],
+  "G9 Sclera 01 Medium": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 01 Medium.duf"
+  ],
+  "G9 Sclera 02 Dark": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 02 Dark.duf"
+  ],
+  "G9 Sclera 02 Light": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 02 Light.duf"
+  ],
+  "G9 Sclera 02 Medium": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 02 Medium.duf"
+  ],
+  "G9 Sclera 03 Dark": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 03 Dark.duf"
+  ],
+  "G9 Sclera 03 Light": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 03 Light.duf"
+  ],
+  "G9 Sclera 03 Medium": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 03 Medium.duf"
+  ],
+  "G9 Sclera 04 Dark": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 04 Dark.duf"
+  ],
+  "G9 Sclera 04 Light": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 04 Light.duf"
+  ],
+  "G9 Sclera 04 Medium": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Base Materials\\Eyes\\Sclera\\G9 Sclera 04 Medium.duf"
+  ],
+  "Amelia 9 Makeup !Apply 01 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup !Apply 01 All.dse"
+  ],
+  "Amelia 9 Makeup !Apply 02 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup !Apply 02 All.dse"
+  ],
+  "Amelia 9 Makeup !Apply 03 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup !Apply 03 All.dse"
+  ],
+  "Amelia 9 Makeup !Apply 04 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup !Apply 04 All.dse"
+  ],
+  "Amelia 9 Makeup !Apply 05 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup !Apply 05 All.dse"
+  ],
+  "Amelia 9 Makeup Apply 01 !Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 01 !Foundation.dse"
+  ],
+  "Amelia 9 Makeup Apply 01 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 01 Blush.dse"
+  ],
+  "Amelia 9 Makeup Apply 01 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 01 Eyeshadow.dse"
+  ],
+  "Amelia 9 Makeup Apply 01 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 01 Lips.dse"
+  ],
+  "Amelia 9 Makeup Apply 02 !Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 02 !Foundation.dse"
+  ],
+  "Amelia 9 Makeup Apply 02 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 02 Blush.dse"
+  ],
+  "Amelia 9 Makeup Apply 02 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 02 Eyeshadow.dse"
+  ],
+  "Amelia 9 Makeup Apply 02 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 02 Lips.dse"
+  ],
+  "Amelia 9 Makeup Apply 03 !Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 03 !Foundation.dse"
+  ],
+  "Amelia 9 Makeup Apply 03 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 03 Blush.dse"
+  ],
+  "Amelia 9 Makeup Apply 03 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 03 Eyeshadow.dse"
+  ],
+  "Amelia 9 Makeup Apply 03 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 03 Lips.dse"
+  ],
+  "Amelia 9 Makeup Apply 04 !Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 04 !Foundation.dse"
+  ],
+  "Amelia 9 Makeup Apply 04 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 04 Blush.dse"
+  ],
+  "Amelia 9 Makeup Apply 04 Eyeliner": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 04 Eyeliner.dse"
+  ],
+  "Amelia 9 Makeup Apply 04 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 04 Lips.dse"
+  ],
+  "Amelia 9 Makeup Apply 05 !Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 05 !Foundation.dse"
+  ],
+  "Amelia 9 Makeup Apply 05 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 05 Blush.dse"
+  ],
+  "Amelia 9 Makeup Apply 05 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 05 Eyeshadow.dse"
+  ],
+  "Amelia 9 Makeup Apply 05 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Apply 05 Lips.dse"
+  ],
+  "Amelia 9 Makeup Remove All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove All.duf"
+  ],
+  "Amelia 9 Makeup Remove Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove Blush.duf"
+  ],
+  "Amelia 9 Makeup Remove Eyeliner": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove Eyeliner.duf"
+  ],
+  "Amelia 9 Makeup Remove Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove Eyeshadow.duf"
+  ],
+  "Amelia 9 Makeup Remove Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove Foundation.duf"
+  ],
+  "Amelia 9 Makeup Remove Lips-Glossy": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove Lips-Glossy.duf"
+  ],
+  "Amelia 9 Makeup Remove Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Amelia 9 Makeup\\Amelia 9 Makeup Remove Lips.duf"
+  ],
+  "Basic Foundation Apply 01 Fair Porcelain": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 01 Fair Porcelain.dse"
+  ],
+  "Basic Foundation Apply 02 Fair Ivory": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 02 Fair Ivory.dse"
+  ],
+  "Basic Foundation Apply 03 Porcelain": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 03 Porcelain.dse"
+  ],
+  "Basic Foundation Apply 04 Natural Ivory": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 04 Natural Ivory.dse"
+  ],
+  "Basic Foundation Apply 05 Ivory": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 05 Ivory.dse"
+  ],
+  "Basic Foundation Apply 06 Light Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 06 Light Beige.dse"
+  ],
+  "Basic Foundation Apply 07 Classic Ivory": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 07 Classic Ivory.dse"
+  ],
+  "Basic Foundation Apply 08 Creamy Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 08 Creamy Beige.dse"
+  ],
+  "Basic Foundation Apply 09 Soft Sand": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 09 Soft Sand.dse"
+  ],
+  "Basic Foundation Apply 10 Nude Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 10 Nude Beige.dse"
+  ],
+  "Basic Foundation Apply 11 Warm Nude": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 11 Warm Nude.dse"
+  ],
+  "Basic Foundation Apply 12 Buff Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 12 Buff Beige.dse"
+  ],
+  "Basic Foundation Apply 13 Natural Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 13 Natural Beige.dse"
+  ],
+  "Basic Foundation Apply 14 True Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 14 True Beige.dse"
+  ],
+  "Basic Foundation Apply 15 Soft Tan": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 15 Soft Tan.dse"
+  ],
+  "Basic Foundation Apply 16 Natural Buff": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 16 Natural Buff.dse"
+  ],
+  "Basic Foundation Apply 17 Pure Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 17 Pure Beige.dse"
+  ],
+  "Basic Foundation Apply 18 Rich Tan": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 18 Rich Tan.dse"
+  ],
+  "Basic Foundation Apply 19 Light Honey": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 19 Light Honey.dse"
+  ],
+  "Basic Foundation Apply 20 Classic Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 20 Classic Beige.dse"
+  ],
+  "Basic Foundation Apply 21 Sun Beige": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 21 Sun Beige.dse"
+  ],
+  "Basic Foundation Apply 22 Golden": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 22 Golden.dse"
+  ],
+  "Basic Foundation Apply 23 Natural Tan": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 23 Natural Tan.dse"
+  ],
+  "Basic Foundation Apply 24 Warm Honey": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 24 Warm Honey.dse"
+  ],
+  "Basic Foundation Apply 25 Toffee": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 25 Toffee.dse"
+  ],
+  "Basic Foundation Apply 26 Golden Caramel": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 26 Golden Caramel.dse"
+  ],
+  "Basic Foundation Apply 27 Warm Sun": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 27 Warm Sun.dse"
+  ],
+  "Basic Foundation Apply 28 Classic Tan": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 28 Classic Tan.dse"
+  ],
+  "Basic Foundation Apply 29 Spicy Brown": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 29 Spicy Brown.dse"
+  ],
+  "Basic Foundation Apply 30 Cappuccino": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 30 Cappuccino.dse"
+  ],
+  "Basic Foundation Apply 31 Coconut": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 31 Coconut.dse"
+  ],
+  "Basic Foundation Apply 32 Warm Coconut": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 32 Warm Coconut.dse"
+  ],
+  "Basic Foundation Apply 33 Latte": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 33 Latte.dse"
+  ],
+  "Basic Foundation Apply 34 Mocha": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 34 Mocha.dse"
+  ],
+  "Basic Foundation Apply 35 Truffle": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 35 Truffle.dse"
+  ],
+  "Basic Foundation Apply 36 Nutmeg": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 36 Nutmeg.dse"
+  ],
+  "Basic Foundation Apply 37 Deep Golden": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 37 Deep Golden.dse"
+  ],
+  "Basic Foundation Apply 38 Deep Bronze": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 38 Deep Bronze.dse"
+  ],
+  "Basic Foundation Apply 39 Java": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 39 Java.dse"
+  ],
+  "Basic Foundation Apply 40 Espresso": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Apply 40 Espresso.dse"
+  ],
+  "Basic Foundation Remove Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Basic Foundation Remove Foundation.duf"
+  ],
+  "Basic Foundation Makeup Coverage 01 Lips Blend": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Coverage\\Basic Foundation Makeup Coverage 01 Lips Blend.duf"
+  ],
+  "Basic Foundation Makeup Coverage 01 Lips Clear": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Coverage\\Basic Foundation Makeup Coverage 01 Lips Clear.duf"
+  ],
+  "Basic Foundation Makeup Coverage 02 Lips Blend": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Coverage\\Basic Foundation Makeup Coverage 02 Lips Blend.duf"
+  ],
+  "Basic Foundation Makeup Coverage 02 Lips Clear": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Coverage\\Basic Foundation Makeup Coverage 02 Lips Clear.duf"
+  ],
+  "Basic Foundation Makeup Weight 02 Light": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 02 Light.dse"
+  ],
+  "Basic Foundation Makeup Weight 03": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 03.dse"
+  ],
+  "Basic Foundation Makeup Weight 04": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 04.dse"
+  ],
+  "Basic Foundation Makeup Weight 05": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 05.dse"
+  ],
+  "Basic Foundation Makeup Weight 06 Default": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 06 Default.dse"
+  ],
+  "Basic Foundation Makeup Weight 07": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 07.dse"
+  ],
+  "Basic Foundation Makeup Weight 08": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 08.dse"
+  ],
+  "Basic Foundation Makeup Weight 09": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 09.dse"
+  ],
+  "Basic Foundation Makeup Weight 10 Heavy": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Basic Foundations\\Adjust Weight\\Basic Foundation Makeup Weight 10 Heavy.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 01 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 01 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 02 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 02 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 03 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 03 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 04 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 04 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 06 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 06 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 07 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 07 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 08 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 08 All.dse"
+  ],
+  "Snow Queen 9 Makeup !Apply 09 All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup !Apply 09 All.dse"
+  ],
+  "Snow Queen 9 Makeup Apply !01 - 05 Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply !01 - 05 Foundation.dse"
+  ],
+  "Snow Queen 9 Makeup Apply !06 - 10 Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply !06 - 10 Foundation.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 01 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 01 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 01 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 01 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 01 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 01 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 02 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 02 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 02 Eyeliner": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 02 Eyeliner.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 02 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 02 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 02 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 02 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 03 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 03 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 03 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 03 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 03 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 03 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 04 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 04 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 04 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 04 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 04 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 04 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 05 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 05 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 06 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 06 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 06 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 06 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 06 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 06 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 07 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 07 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 07 Eyeliner": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 07 Eyeliner.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 07 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 07 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 07 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 07 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 08 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 08 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 08 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 08 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 08 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 08 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 09 Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 09 Blush.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 09 Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 09 Eyeshadow.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 09 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 09 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Apply 10 Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Apply 10 Lips.dse"
+  ],
+  "Snow Queen 9 Makeup Remove All": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Remove All.duf"
+  ],
+  "Snow Queen 9 Makeup Remove Blush": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Remove Blush.duf"
+  ],
+  "Snow Queen 9 Makeup Remove Eyeliner": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Remove Eyeliner.duf"
+  ],
+  "Snow Queen 9 Makeup Remove Eyeshadow": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Remove Eyeshadow.duf"
+  ],
+  "Snow Queen 9 Makeup Remove Foundation": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Remove Foundation.duf"
+  ],
+  "Snow Queen 9 Makeup Remove Lips": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Makeup System\\Snow Queen Makeup\\Snow Queen 9 Makeup Remove Lips.duf"
+  ],
+  "G9 Feminine Detail Normal Maps": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Skin Details\\G9 Feminine Detail Normal Maps.duf"
+  ],
+  "G9 Masculine Detail Normal Maps": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Skin Details\\G9 Masculine Detail Normal Maps.duf"
+  ],
+  "G9 Neutral Detail Normal Maps": [
+    "People\\Genesis 9\\Materials\\Daz Originals\\Skin Details\\G9 Neutral Detail Normal Maps.duf"
+  ],
+  "G9 Base Pose 01 Running G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 01 Running G9B.duf"
+  ],
+  "G9 Base Pose 02 Stretching G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 02 Stretching G9B.duf"
+  ],
+  "G9 Base Pose 03 Laying Back G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 03 Laying Back G9B.duf"
+  ],
+  "G9 Base Pose 04 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 04 Seated G9B.duf"
+  ],
+  "G9 Base Pose 05 Stretching G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 05 Stretching G9B.duf"
+  ],
+  "G9 Base Pose 06 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 06 Seated G9B.duf"
+  ],
+  "G9 Base Pose 07 Flying G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 07 Flying G9B.duf"
+  ],
+  "G9 Base Pose 08 Flying G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 08 Flying G9B.duf"
+  ],
+  "G9 Base Pose 09 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 09 Seated G9B.duf"
+  ],
+  "G9 Base Pose 10 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 10 Seated G9B.duf"
+  ],
+  "G9 Base Pose 11 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 11 Seated G9B.duf"
+  ],
+  "G9 Base Pose 12 Standing G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 12 Standing G9B.duf"
+  ],
+  "G9 Base Pose 13 Walking G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 13 Walking G9B.duf"
+  ],
+  "G9 Base Pose 14 Flexing G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 14 Flexing G9B.duf"
+  ],
+  "G9 Base Pose 15 Standing G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 15 Standing G9B.duf"
+  ],
+  "G9 Base Pose 16 Walking G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 16 Walking G9B.duf"
+  ],
+  "G9 Base Pose 17 Standing G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 17 Standing G9B.duf"
+  ],
+  "G9 Base Pose 18 Defending G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 18 Defending G9B.duf"
+  ],
+  "G9 Base Pose 19 Standing G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 19 Standing G9B.duf"
+  ],
+  "G9 Base Pose 20 Standing G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 20 Standing G9B.duf"
+  ],
+  "G9 Base Pose 21 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 21 Seated G9B.duf"
+  ],
+  "G9 Base Pose 22 Running G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 22 Running G9B.duf"
+  ],
+  "G9 Base Pose 23 Kneeling G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 23 Kneeling G9B.duf"
+  ],
+  "G9 Base Pose 24 Jumping G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 24 Jumping G9B.duf"
+  ],
+  "G9 Base Pose 25 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 25 Seated G9B.duf"
+  ],
+  "G9 Base Pose 26 Seated G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 26 Seated G9B.duf"
+  ],
+  "G9 Base Pose 27 Running G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 27 Running G9B.duf"
+  ],
+  "G9 Base Pose 28 Crouching G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 28 Crouching G9B.duf"
+  ],
+  "G9 Base Pose 29 Casting Spell G9B": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base\\G9 Base Pose 29 Casting Spell G9B.duf"
+  ],
+  "G9 Base Pose 01 Running G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 01 Running G9F.duf"
+  ],
+  "G9 Base Pose 02 Stretching G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 02 Stretching G9F.duf"
+  ],
+  "G9 Base Pose 03 Laying Back G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 03 Laying Back G9F.duf"
+  ],
+  "G9 Base Pose 04 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 04 Seated G9F.duf"
+  ],
+  "G9 Base Pose 05 Stretching G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 05 Stretching G9F.duf"
+  ],
+  "G9 Base Pose 06 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 06 Seated G9F.duf"
+  ],
+  "G9 Base Pose 07 Flying G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 07 Flying G9F.duf"
+  ],
+  "G9 Base Pose 08 Flying G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 08 Flying G9F.duf"
+  ],
+  "G9 Base Pose 09 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 09 Seated G9F.duf"
+  ],
+  "G9 Base Pose 10 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 10 Seated G9F.duf"
+  ],
+  "G9 Base Pose 11 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 11 Seated G9F.duf"
+  ],
+  "G9 Base Pose 12 Standing G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 12 Standing G9F.duf"
+  ],
+  "G9 Base Pose 13 Walking G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 13 Walking G9F.duf"
+  ],
+  "G9 Base Pose 14 Flexing G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 14 Flexing G9F.duf"
+  ],
+  "G9 Base Pose 15 Standing G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 15 Standing G9F.duf"
+  ],
+  "G9 Base Pose 16 Walking G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 16 Walking G9F.duf"
+  ],
+  "G9 Base Pose 17 Standing G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 17 Standing G9F.duf"
+  ],
+  "G9 Base Pose 18 Defending G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 18 Defending G9F.duf"
+  ],
+  "G9 Base Pose 19 Standing G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 19 Standing G9F.duf"
+  ],
+  "G9 Base Pose 20 Standing G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 20 Standing G9F.duf"
+  ],
+  "G9 Base Pose 21 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 21 Seated G9F.duf"
+  ],
+  "G9 Base Pose 22 Running G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 22 Running G9F.duf"
+  ],
+  "G9 Base Pose 23 Kneeling G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 23 Kneeling G9F.duf"
+  ],
+  "G9 Base Pose 24 Jumping G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 24 Jumping G9F.duf"
+  ],
+  "G9 Base Pose 25 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 25 Seated G9F.duf"
+  ],
+  "G9 Base Pose 26 Seated G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 26 Seated G9F.duf"
+  ],
+  "G9 Base Pose 27 Running G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 27 Running G9F.duf"
+  ],
+  "G9 Base Pose 28 Crouching G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 28 Crouching G9F.duf"
+  ],
+  "G9 Base Pose 29 Casting Spell G9F": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Feminine\\G9 Base Pose 29 Casting Spell G9F.duf"
+  ],
+  "G9 Base Pose 01 Running G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 01 Running G9M.duf"
+  ],
+  "G9 Base Pose 02 Stretching G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 02 Stretching G9M.duf"
+  ],
+  "G9 Base Pose 03 Laying Back G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 03 Laying Back G9M.duf"
+  ],
+  "G9 Base Pose 04 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 04 Seated G9M.duf"
+  ],
+  "G9 Base Pose 05 Stretching G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 05 Stretching G9M.duf"
+  ],
+  "G9 Base Pose 06 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 06 Seated G9M.duf"
+  ],
+  "G9 Base Pose 07 Flying G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 07 Flying G9M.duf"
+  ],
+  "G9 Base Pose 08 Flying G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 08 Flying G9M.duf"
+  ],
+  "G9 Base Pose 09 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 09 Seated G9M.duf"
+  ],
+  "G9 Base Pose 10 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 10 Seated G9M.duf"
+  ],
+  "G9 Base Pose 11 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 11 Seated G9M.duf"
+  ],
+  "G9 Base Pose 12 Standing G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 12 Standing G9M.duf"
+  ],
+  "G9 Base Pose 13 Walking G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 13 Walking G9M.duf"
+  ],
+  "G9 Base Pose 14 Flexing G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 14 Flexing G9M.duf"
+  ],
+  "G9 Base Pose 15 Standing G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 15 Standing G9M.duf"
+  ],
+  "G9 Base Pose 16 Walking G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 16 Walking G9M.duf"
+  ],
+  "G9 Base Pose 17 Standing G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 17 Standing G9M.duf"
+  ],
+  "G9 Base Pose 18 Defending G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 18 Defending G9M.duf"
+  ],
+  "G9 Base Pose 19 Standing G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 19 Standing G9M.duf"
+  ],
+  "G9 Base Pose 20 Standing G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 20 Standing G9M.duf"
+  ],
+  "G9 Base Pose 21 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 21 Seated G9M.duf"
+  ],
+  "G9 Base Pose 22 Running G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 22 Running G9M.duf"
+  ],
+  "G9 Base Pose 23 Kneeling G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 23 Kneeling G9M.duf"
+  ],
+  "G9 Base Pose 24 Jumping G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 24 Jumping G9M.duf"
+  ],
+  "G9 Base Pose 25 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 25 Seated G9M.duf"
+  ],
+  "G9 Base Pose 26 Seated G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 26 Seated G9M.duf"
+  ],
+  "G9 Base Pose 27 Running G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 27 Running G9M.duf"
+  ],
+  "G9 Base Pose 28 Crouching G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 28 Crouching G9M.duf"
+  ],
+  "G9 Base Pose 29 Casting Spell G9M": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Base Poses\\Base Masculine\\G9 Base Pose 29 Casting Spell G9M.duf"
+  ],
+  "CDI SVP G9B SitA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\CDI SVP G9B SitA.duf"
+  ],
+  "CDI SVP G9B SitB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\CDI SVP G9B SitB.duf"
+  ],
+  "CDI SVP G9B StandA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\CDI SVP G9B StandA.duf"
+  ],
+  "CDI SVP G9B CrouchA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B CrouchA.duf"
+  ],
+  "CDI SVP G9B FlightA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B FlightA.duf"
+  ],
+  "CDI SVP G9B FlightB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B FlightB.duf"
+  ],
+  "CDI SVP G9B JumpA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B JumpA.duf"
+  ],
+  "CDI SVP G9B JumpB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B JumpB.duf"
+  ],
+  "CDI SVP G9B JumpC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B JumpC.duf"
+  ],
+  "CDI SVP G9B KneelA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B KneelA.duf"
+  ],
+  "CDI SVP G9B LeanA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B LeanA.duf"
+  ],
+  "CDI SVP G9B LeanB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B LeanB.duf"
+  ],
+  "CDI SVP G9B RunA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B RunA.duf"
+  ],
+  "CDI SVP G9B RunB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B RunB.duf"
+  ],
+  "CDI SVP G9B RunC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B RunC.duf"
+  ],
+  "CDI SVP G9B RunD": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B RunD.duf"
+  ],
+  "CDI SVP G9B StandB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B StandB.duf"
+  ],
+  "CDI SVP G9B StandC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B StandC.duf"
+  ],
+  "CDI SVP G9B StandD": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B StandD.duf"
+  ],
+  "CDI SVP G9B WalkA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base\\Battle Blade Poses\\CDI SVP G9B WalkA.duf"
+  ],
+  "CDI SVP G9F SitA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\CDI SVP G9F SitA.duf"
+  ],
+  "CDI SVP G9F SitB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\CDI SVP G9F SitB.duf"
+  ],
+  "CDI SVP G9F StandA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\CDI SVP G9F StandA.duf"
+  ],
+  "CDI SVP G9F CrouchA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F CrouchA.duf"
+  ],
+  "CDI SVP G9F FlightA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F FlightA.duf"
+  ],
+  "CDI SVP G9F FlightB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F FlightB.duf"
+  ],
+  "CDI SVP G9F JumpA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F JumpA.duf"
+  ],
+  "CDI SVP G9F JumpB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F JumpB.duf"
+  ],
+  "CDI SVP G9F JumpC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F JumpC.duf"
+  ],
+  "CDI SVP G9F KneelA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F KneelA.duf"
+  ],
+  "CDI SVP G9F LeanA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F LeanA.duf"
+  ],
+  "CDI SVP G9F LeanB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F LeanB.duf"
+  ],
+  "CDI SVP G9F RunA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F RunA.duf"
+  ],
+  "CDI SVP G9F RunB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F RunB.duf"
+  ],
+  "CDI SVP G9F RunC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F RunC.duf"
+  ],
+  "CDI SVP G9F RunD": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F RunD.duf"
+  ],
+  "CDI SVP G9F StandB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F StandB.duf"
+  ],
+  "CDI SVP G9F StandC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F StandC.duf"
+  ],
+  "CDI SVP G9F StandD": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F StandD.duf"
+  ],
+  "CDI SVP G9F WalkA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Base Feminine\\Battle Blade Poses\\CDI SVP G9F WalkA.duf"
+  ],
+  "CDI SVE !Reset": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Expressions\\CDI SVE !Reset.duf"
+  ],
+  "CDI SVE G9F Breathy Fear": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Expressions\\CDI SVE G9F Breathy Fear.duf"
+  ],
+  "CDI SVE G9F Mad": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Expressions\\CDI SVE G9F Mad.duf"
+  ],
+  "CDI SVE G9F Scream": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Expressions\\CDI SVE G9F Scream.duf"
+  ],
+  "CDI SVE G9F Smile MouthClosed": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Expressions\\CDI SVE G9F Smile MouthClosed.duf"
+  ],
+  "CDI SVE G9F Stern": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Expressions\\CDI SVE G9F Stern.duf"
+  ],
+  "CDI SVP Freja9 SitA Bulk": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\CDI SVP Freja9 SitA Bulk.duf"
+  ],
+  "CDI SVP Freja9 SitA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\CDI SVP Freja9 SitA.duf"
+  ],
+  "CDI SVP Freja9 SitB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\CDI SVP Freja9 SitB.duf"
+  ],
+  "CDI SVP Freja9 StandA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\CDI SVP Freja9 StandA.duf"
+  ],
+  "CDI SVP Freja9 CrouchA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 CrouchA.duf"
+  ],
+  "CDI SVP Freja9 FlightA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 FlightA.duf"
+  ],
+  "CDI SVP Freja9 FlightB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 FlightB.duf"
+  ],
+  "CDI SVP Freja9 JumpA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 JumpA.duf"
+  ],
+  "CDI SVP Freja9 JumpB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 JumpB.duf"
+  ],
+  "CDI SVP Freja9 JumpC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 JumpC.duf"
+  ],
+  "CDI SVP Freja9 KneelA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 KneelA.duf"
+  ],
+  "CDI SVP Freja9 LeanA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 LeanA.duf"
+  ],
+  "CDI SVP Freja9 LeanB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 LeanB.duf"
+  ],
+  "CDI SVP Freja9 RunA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 RunA.duf"
+  ],
+  "CDI SVP Freja9 RunB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 RunB.duf"
+  ],
+  "CDI SVP Freja9 RunC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 RunC.duf"
+  ],
+  "CDI SVP Freja9 RunD": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 RunD.duf"
+  ],
+  "CDI SVP Freja9 StandB Bulk": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 StandB Bulk.duf"
+  ],
+  "CDI SVP Freja9 StandB": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 StandB.duf"
+  ],
+  "CDI SVP Freja9 StandC Bulk": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 StandC Bulk.duf"
+  ],
+  "CDI SVP Freja9 StandC": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 StandC.duf"
+  ],
+  "CDI SVP Freja9 StandD": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 StandD.duf"
+  ],
+  "CDI SVP Freja9 WalkA": [
+    "People\\Genesis 9\\Poses\\Daz Originals\\Space Valkyrie Poses\\Freja 9\\Battle Blade Poses\\CDI SVP Freja9 WalkA.duf"
+  ],
+  "Tubal Dagger Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Tubal Dagger Base LT.duf"
+  ],
+  "Tubal Dagger Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Tubal Dagger Base RT.duf"
+  ],
+  "Tubal Dagger Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Tubal Dagger Feminine LT.duf"
+  ],
+  "Tubal Dagger Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Tubal Dagger Feminine RT.duf"
+  ],
+  "Tubal Dagger Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Tubal Dagger Masculine LT.duf"
+  ],
+  "Tubal Dagger Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Tubal Dagger Masculine RT.duf"
+  ],
+  "Tubal Dagger Gold": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Materials\\Tubal Dagger Gold.duf"
+  ],
+  "Tubal Dagger Grip Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Poses\\Tubal Dagger Grip Base LT.duf"
+  ],
+  "Tubal Dagger Grip Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Poses\\Tubal Dagger Grip Base RT.duf"
+  ],
+  "Tubal Dagger Grip Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Poses\\Tubal Dagger Grip Feminine LT.duf"
+  ],
+  "Tubal Dagger Grip Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Poses\\Tubal Dagger Grip Feminine RT.duf"
+  ],
+  "Tubal Dagger Grip Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Poses\\Tubal Dagger Grip Masculine LT.duf"
+  ],
+  "Tubal Dagger Grip Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Dagger\\Poses\\Tubal Dagger Grip Masculine RT.duf"
+  ],
+  "Tubal Shield Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Tubal Shield Base LT.duf"
+  ],
+  "Tubal Shield Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Tubal Shield Base RT.duf"
+  ],
+  "Tubal Shield Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Tubal Shield Feminine LT.duf"
+  ],
+  "Tubal Shield Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Tubal Shield Feminine RT.duf"
+  ],
+  "Tubal Shield Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Tubal Shield Masculine LT.duf"
+  ],
+  "Tubal Shield Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Tubal Shield Masculine RT.duf"
+  ],
+  "Tubal Shield Gold": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Materials\\Tubal Shield Gold.duf"
+  ],
+  "Tubal Shield Grip Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Poses\\Tubal Shield Grip Base LT.duf"
+  ],
+  "Tubal Shield Grip Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Poses\\Tubal Shield Grip Base RT.duf"
+  ],
+  "Tubal Shield Grip Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Poses\\Tubal Shield Grip Feminine LT.duf"
+  ],
+  "Tubal Shield Grip Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Poses\\Tubal Shield Grip Feminine RT.duf"
+  ],
+  "Tubal Shield Grip Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Poses\\Tubal Shield Grip Masculine LT.duf"
+  ],
+  "Tubal Shield Grip Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Shield\\Poses\\Tubal Shield Grip Masculine RT.duf"
+  ],
+  "Tubal Spear Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Tubal Spear Base LT.duf"
+  ],
+  "Tubal Spear Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Tubal Spear Base RT.duf"
+  ],
+  "Tubal Spear Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Tubal Spear Feminine LT.duf"
+  ],
+  "Tubal Spear Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Tubal Spear Feminine RT.duf"
+  ],
+  "Tubal Spear Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Tubal Spear Masculine LT.duf"
+  ],
+  "Tubal Spear Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Tubal Spear Masculine RT.duf"
+  ],
+  "Tubal Spear Gold": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Materials\\Tubal Spear Gold.duf"
+  ],
+  "Tubal Spear Grip Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Poses\\Tubal Spear Grip Base LT.duf"
+  ],
+  "Tubal Spear Grip Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Poses\\Tubal Spear Grip Base RT.duf"
+  ],
+  "Tubal Spear Grip Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Poses\\Tubal Spear Grip Feminine LT.duf"
+  ],
+  "Tubal Spear Grip Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Poses\\Tubal Spear Grip Feminine RT.duf"
+  ],
+  "Tubal Spear Grip Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Poses\\Tubal Spear Grip Masculine LT.duf"
+  ],
+  "Tubal Spear Grip Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Spear\\Poses\\Tubal Spear Grip Masculine RT.duf"
+  ],
+  "Tubal Sword Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Tubal Sword Base LT.duf"
+  ],
+  "Tubal Sword Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Tubal Sword Base RT.duf"
+  ],
+  "Tubal Sword Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Tubal Sword Feminine LT.duf"
+  ],
+  "Tubal Sword Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Tubal Sword Feminine RT.duf"
+  ],
+  "Tubal Sword Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Tubal Sword Masculine LT.duf"
+  ],
+  "Tubal Sword Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Tubal Sword Masculine RT.duf"
+  ],
+  "Tubal Sword Gold": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Materials\\Tubal Sword Gold.duf"
+  ],
+  "Tubal Sword Grip Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Poses\\Tubal Sword Grip Base LT.duf"
+  ],
+  "Tubal Sword Grip Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Poses\\Tubal Sword Grip Base RT.duf"
+  ],
+  "Tubal Sword Grip Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Poses\\Tubal Sword Grip Feminine LT.duf"
+  ],
+  "Tubal Sword Grip Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Poses\\Tubal Sword Grip Feminine RT.duf"
+  ],
+  "Tubal Sword Grip Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Poses\\Tubal Sword Grip Masculine LT.duf"
+  ],
+  "Tubal Sword Grip Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal Sword\\Poses\\Tubal Sword Grip Masculine RT.duf"
+  ],
+  "Tubal War Hammer Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Tubal War Hammer Base LT.duf"
+  ],
+  "Tubal War Hammer Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Tubal War Hammer Base RT.duf"
+  ],
+  "Tubal War Hammer Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Tubal War Hammer Feminine LT.duf"
+  ],
+  "Tubal War Hammer Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Tubal War Hammer Feminine RT.duf"
+  ],
+  "Tubal War Hammer Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Tubal War Hammer Masculine LT.duf"
+  ],
+  "Tubal War Hammer Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Tubal War Hammer Masculine RT.duf"
+  ],
+  "Tubal War Hammer Gold": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Materials\\Tubal War Hammer Gold.duf"
+  ],
+  "Tubal War Hammer Grip Base LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Poses\\Tubal War Hammer Grip Base LT.duf"
+  ],
+  "Tubal War Hammer Grip Base RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Poses\\Tubal War Hammer Grip Base RT.duf"
+  ],
+  "Tubal War Hammer Grip Feminine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Poses\\Tubal War Hammer Grip Feminine LT.duf"
+  ],
+  "Tubal War Hammer Grip Feminine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Poses\\Tubal War Hammer Grip Feminine RT.duf"
+  ],
+  "Tubal War Hammer Grip Masculine LT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Poses\\Tubal War Hammer Grip Masculine LT.duf"
+  ],
+  "Tubal War Hammer Grip Masculine RT": [
+    "People\\Genesis 9\\Props\\Daz Originals\\Tubal Weapons Collection\\Tubal War Hammer\\Poses\\Tubal War Hammer Grip Masculine RT.duf"
+  ],
+  "Basic FilaToon Environment": [
+    "People\\Genesis 9 Toon\\Basic FilaToon Environment.duf"
+  ],
+  "Genesis 9 Toon Brows Paint": [
+    "People\\Genesis 9 Toon\\Anatomy\\Daz Originals\\Toon Anatomy\\Genesis 9 Toon Brows Paint.duf"
+  ],
+  "Genesis 9 Toon Eye Socket": [
+    "People\\Genesis 9 Toon\\Anatomy\\Daz Originals\\Toon Anatomy\\Genesis 9 Toon Eye Socket.duf"
+  ],
+  "Genesis 9 Toon Eyelashes": [
+    "People\\Genesis 9 Toon\\Anatomy\\Daz Originals\\Toon Anatomy\\Genesis 9 Toon Eyelashes.duf"
+  ],
+  "Genesis 9 Toon Floating Iris": [
+    "People\\Genesis 9 Toon\\Anatomy\\Daz Originals\\Toon Anatomy\\Genesis 9 Toon Floating Iris.duf"
+  ],
+  "Genesis 9 Toon Mouth": [
+    "People\\Genesis 9 Toon\\Anatomy\\Daz Originals\\Toon Anatomy\\Genesis 9 Toon Mouth.duf"
+  ],
+  "Genesis 9 Toon Shadow Plane": [
+    "People\\Genesis 9 Toon\\Anatomy\\Daz Originals\\Toon Anatomy\\Genesis 9 Toon Shadow Plane.duf"
+  ],
+  "Toon Base Bikini !Load All": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Toon Base Bikini !Load All.duf"
+  ],
+  "Toon Base Female Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Toon Base Female Bra.duf"
+  ],
+  "Toon Base Female Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Toon Base Female Panty.duf"
+  ],
+  "Toon Base Male Set !Load All": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Toon Base Male Set !Load All.duf"
+  ],
+  "Toon Base Shorts": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Toon Base Shorts.duf"
+  ],
+  "Toon Base T-Shirt": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Toon Base T-Shirt.duf"
+  ],
+  "Toon Base 1 Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 1 Bra.duf"
+  ],
+  "Toon Base 1 Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 1 Panty.duf"
+  ],
+  "Toon Base 2 Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 2 Bra.duf"
+  ],
+  "Toon Base 2 Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 2 Panty.duf"
+  ],
+  "Toon Base 3 Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 3 Bra.duf"
+  ],
+  "Toon Base 3 Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 3 Panty.duf"
+  ],
+  "Toon Base 4 Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 4 Bra.duf"
+  ],
+  "Toon Base 4 Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 4 Panty.duf"
+  ],
+  "Toon Base 5 Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 5 Bra.duf"
+  ],
+  "Toon Base 5 Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base 5 Panty.duf"
+  ],
+  "Toon Base No Stripes Bra - Custom": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base No Stripes Bra - Custom.duf"
+  ],
+  "Toon Base No Stripes Panty - Custom": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base No Stripes Panty - Custom.duf"
+  ],
+  "Toon Base Stripes Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base Stripes Bra.duf"
+  ],
+  "Toon Base Stripes Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Toon Base Stripes Panty.duf"
+  ],
+  "Toon Base Green Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Base + Diffuse\\Toon Base Green Bra.duf"
+  ],
+  "Toon Base Green Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Base + Diffuse\\Toon Base Green Panty.duf"
+  ],
+  "Toon Base Red Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Base + Diffuse\\Toon Base Red Bra.duf"
+  ],
+  "Toon Base Red Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Base + Diffuse\\Toon Base Red Panty.duf"
+  ],
+  "Toon Base Yellow Bra": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Base + Diffuse\\Toon Base Yellow Bra.duf"
+  ],
+  "Toon Base Yellow Panty": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Female\\Base + Diffuse\\Toon Base Yellow Panty.duf"
+  ],
+  "Toon Base 1 Black Shirt Stripes": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 1 Black Shirt Stripes.duf"
+  ],
+  "Toon Base 1 Black Shirt": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 1 Black Shirt.duf"
+  ],
+  "Toon Base 1 Black Shorts": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 1 Black Shorts.duf"
+  ],
+  "Toon Base 2 Blue Shirt Stripes": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 2 Blue Shirt Stripes.duf"
+  ],
+  "Toon Base 2 Blue Shirt": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 2 Blue Shirt.duf"
+  ],
+  "Toon Base 2 White Shorts": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 2 White Shorts.duf"
+  ],
+  "Toon Base 3 Green Shorts": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 3 Green Shorts.duf"
+  ],
+  "Toon Base 3 Orange Shirt Stripes": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 3 Orange Shirt Stripes.duf"
+  ],
+  "Toon Base 3 Orange Shirt": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 3 Orange Shirt.duf"
+  ],
+  "Toon Base 4 Purple Shirt Stripes": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 4 Purple Shirt Stripes.duf"
+  ],
+  "Toon Base 4 Purple Shirt": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 4 Purple Shirt.duf"
+  ],
+  "Toon Base 4 Purple Shorts": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 4 Purple Shorts.duf"
+  ],
+  "Toon Base 5 Tan Shorts": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 5 Tan Shorts.duf"
+  ],
+  "Toon Base 5 Yellow Shirt Stripes": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 5 Yellow Shirt Stripes.duf"
+  ],
+  "Toon Base 5 Yellow Shirt": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 5 Yellow Shirt.duf"
+  ],
+  "Toon Base 6 Shirt - Custom": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 6 Shirt - Custom.duf"
+  ],
+  "Toon Base 6 Shirt Stripes - Custom": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 6 Shirt Stripes - Custom.duf"
+  ],
+  "Toon Base 6 Shorts - Custom": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Toon Base 6 Shorts - Custom.duf"
+  ],
+  "Toon Base 7 Shirt Dark Blue": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Base + Diffuse\\Toon Base 7 Shirt Dark Blue.duf"
+  ],
+  "Toon Base 7 Shorts Dark Blue": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Base + Diffuse\\Toon Base 7 Shorts Dark Blue.duf"
+  ],
+  "Toon Base 8 Shirt Dark Green": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Base + Diffuse\\Toon Base 8 Shirt Dark Green.duf"
+  ],
+  "Toon Base 8 Shorts Dark Green": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Base + Diffuse\\Toon Base 8 Shorts Dark Green.duf"
+  ],
+  "Toon Base 9 Shirt Khaki": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Base + Diffuse\\Toon Base 9 Shirt Khaki.duf"
+  ],
+  "Toon Base 9 Shorts Khaki": [
+    "People\\Genesis 9 Toon\\Clothing\\Daz Originals\\Base Clothing\\Materials\\Underwear Male\\Base + Diffuse\\Toon Base 9 Shorts Khaki.duf"
+  ],
+  "G9 Anime Base No Texture HMAT": [
+    "People\\Genesis 9 Toon\\Developer Kit\\G9 Anime Base No Texture HMAT.duf"
+  ],
+  "Genesis 9 Toon Base Anime Hair": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Genesis 9 Toon Base Anime Hair.duf"
+  ],
+  "G9 Anime Hair 01 Blue": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 01 Blue.duf"
+  ],
+  "G9 Anime Hair 02 Aqua": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 02 Aqua.duf"
+  ],
+  "G9 Anime Hair 03 Pale Blonde": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 03 Pale Blonde.duf"
+  ],
+  "G9 Anime Hair 04 Brown": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 04 Brown.duf"
+  ],
+  "G9 Anime Hair 05 Bright Orange": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 05 Bright Orange.duf"
+  ],
+  "G9 Anime Hair 06 White": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 06 White.duf"
+  ],
+  "G9 Anime Hair 07 Black": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 07 Black.duf"
+  ],
+  "G9 Anime Hair 08 Grey": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 08 Grey.duf"
+  ],
+  "G9 Anime Hair 09 Dark Grey": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 09 Dark Grey.duf"
+  ],
+  "G9 Anime Hair 10 Lilac": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 10 Lilac.duf"
+  ],
+  "G9 Anime Hair 11 Pink": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 11 Pink.duf"
+  ],
+  "G9 Anime Hair 12 Dusky Pink": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 12 Dusky Pink.duf"
+  ],
+  "G9 Anime Hair 13 Burgundy": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 13 Burgundy.duf"
+  ],
+  "G9 Anime Hair 14 Indigo": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 14 Indigo.duf"
+  ],
+  "G9 Anime Hair 15 Purple": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 15 Purple.duf"
+  ],
+  "G9 Anime Hair 16 Green": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 16 Green.duf"
+  ],
+  "G9 Anime Hair 17 Grass Green": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 17 Grass Green.duf"
+  ],
+  "G9 Anime Hair 18 Warm Blonde": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 18 Warm Blonde.duf"
+  ],
+  "G9 Anime Hair 19 Dark Blonde": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 19 Dark Blonde.duf"
+  ],
+  "G9 Anime Hair 20 Soft Red": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 20 Soft Red.duf"
+  ],
+  "G9 Anime Hair 21 Red": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 21 Red.duf"
+  ],
+  "G9 Anime Hair 22 Cerise": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 22 Cerise.duf"
+  ],
+  "G9 Anime Hair 23 Orange": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 23 Orange.duf"
+  ],
+  "G9 Anime Hair 24 Copper": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 24 Copper.duf"
+  ],
+  "G9 Anime Hair 25 Mid Brown": [
+    "People\\Genesis 9 Toon\\Hair\\Daz Originals\\Base Anime Hair\\Materials\\G9 Anime Hair 25 Mid Brown.duf"
+  ],
+  "G9 Anime All MAT Feminine": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime All MAT Feminine.duf"
+  ],
+  "G9 Anime All MAT Masculine": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime All MAT Masculine.duf"
+  ],
+  "G9 Anime Mouth Specular On": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime Mouth Specular On.duf"
+  ],
+  "G9 Anime Mouth": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime Mouth.duf"
+  ],
+  "G9 Anime Skin Feminine": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime Skin Feminine.duf"
+  ],
+  "G9 Anime Skin Masculine": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime Skin Masculine.duf"
+  ],
+  "G9 Anime Skin Neutral": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\G9 Anime Skin Neutral.duf"
+  ],
+  "G9 Anime Navel 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Body Details\\Navel\\G9 Anime Navel 00.duf"
+  ],
+  "G9 Anime Navel 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Body Details\\Navel\\G9 Anime Navel 01.duf"
+  ],
+  "G9 Anime Navel 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Body Details\\Navel\\G9 Anime Navel 02.duf"
+  ],
+  "G9 Anime Nipples 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Body Details\\Nipples\\G9 Anime Nipples 00.duf"
+  ],
+  "G9 Anime Nipples Feminine 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Body Details\\Nipples\\G9 Anime Nipples Feminine 01.duf"
+  ],
+  "G9 Anime Nipples Masculine 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Body Details\\Nipples\\G9 Anime Nipples Masculine 01.duf"
+  ],
+  "G9 Anime Eyebrows 01 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 01 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 01 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 01 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 01 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 01 - Solid.duf"
+  ],
+  "G9 Anime Eyebrows 02 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 02 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 02 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 02 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 02 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 02 - Solid.duf"
+  ],
+  "G9 Anime Eyebrows 03 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 03 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 03 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 03 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 03 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 03 - Solid.duf"
+  ],
+  "G9 Anime Eyebrows 04 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 04 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 04 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 04 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 04 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 04 - Solid.duf"
+  ],
+  "G9 Anime Eyebrows 05 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 05 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 05 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 05 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 05 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 05 - Solid.duf"
+  ],
+  "G9 Anime Eyebrows 06 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 06 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 06 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 06 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 06 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 06 - Solid.duf"
+  ],
+  "G9 Anime Eyebrows 07 - Outline Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 07 - Outline Black.duf"
+  ],
+  "G9 Anime Eyebrows 07 - Outline Tinted": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 07 - Outline Tinted.duf"
+  ],
+  "G9 Anime Eyebrows 07 - Solid": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\G9 Anime Eyebrows 07 - Solid.duf"
+  ],
+  "G9 Anime Eyebrow Color Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\Colors\\G9 Anime Eyebrow Color Black.duf"
+  ],
+  "G9 Anime Eyebrow Color Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\Colors\\G9 Anime Eyebrow Color Brown.duf"
+  ],
+  "G9 Anime Eyebrow Color Gold": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\Colors\\G9 Anime Eyebrow Color Gold.duf"
+  ],
+  "G9 Anime Eyebrow Color Grey": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\Colors\\G9 Anime Eyebrow Color Grey.duf"
+  ],
+  "G9 Anime Eyebrow Color Red": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\Colors\\G9 Anime Eyebrow Color Red.duf"
+  ],
+  "G9 Anime Eyebrow Color White": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyebrows\\Colors\\G9 Anime Eyebrow Color White.duf"
+  ],
+  "G9 Anime Eyelashes Style 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 01.duf"
+  ],
+  "G9 Anime Eyelashes Style 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 02.duf"
+  ],
+  "G9 Anime Eyelashes Style 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 03.duf"
+  ],
+  "G9 Anime Eyelashes Style 04": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 04.duf"
+  ],
+  "G9 Anime Eyelashes Style 05": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 05.duf"
+  ],
+  "G9 Anime Eyelashes Style 06": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 06.duf"
+  ],
+  "G9 Anime Eyelashes Style 07": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\G9 Anime Eyelashes Style 07.duf"
+  ],
+  "G9 Anime Eyelashes Color Black": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\Colors\\G9 Anime Eyelashes Color Black.duf"
+  ],
+  "G9 Anime Eyelashes Color Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\Colors\\G9 Anime Eyelashes Color Brown.duf"
+  ],
+  "G9 Anime Eyelashes Color Gold": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\Colors\\G9 Anime Eyelashes Color Gold.duf"
+  ],
+  "G9 Anime Eyelashes Color Grey": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\Colors\\G9 Anime Eyelashes Color Grey.duf"
+  ],
+  "G9 Anime Eyelashes Color Red": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\Colors\\G9 Anime Eyelashes Color Red.duf"
+  ],
+  "G9 Anime Eyelashes Color White": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyelashes\\Colors\\G9 Anime Eyelashes Color White.duf"
+  ],
+  "G9 Anime Eye Socket !Default": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Eye Socket\\G9 Anime Eye Socket !Default.duf"
+  ],
+  "G9 Anime Highlights Round Lower": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\!Highlights\\G9 Anime Highlights Round Lower.duf"
+  ],
+  "G9 Anime Highlights Round Upper": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\!Highlights\\G9 Anime Highlights Round Upper.duf"
+  ],
+  "G9 Anime Float Iris 01 Blue": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Blue\\G9 Anime Float Iris 01 Blue.duf"
+  ],
+  "G9 Anime Float Iris 02 Blue": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Blue\\G9 Anime Float Iris 02 Blue.duf"
+  ],
+  "G9 Anime Float Iris 03 Blue": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Blue\\G9 Anime Float Iris 03 Blue.duf"
+  ],
+  "G9 Anime Float Iris 04 Blue": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Blue\\G9 Anime Float Iris 04 Blue.duf"
+  ],
+  "G9 Anime Float Iris 05 Blue": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Blue\\G9 Anime Float Iris 05 Blue.duf"
+  ],
+  "G9 Anime Float Iris 01 Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Brown\\G9 Anime Float Iris 01 Brown.duf"
+  ],
+  "G9 Anime Float Iris 02 Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Brown\\G9 Anime Float Iris 02 Brown.duf"
+  ],
+  "G9 Anime Float Iris 03 Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Brown\\G9 Anime Float Iris 03 Brown.duf"
+  ],
+  "G9 Anime Float Iris 04 Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Brown\\G9 Anime Float Iris 04 Brown.duf"
+  ],
+  "G9 Anime Float Iris 05 Brown": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Brown\\G9 Anime Float Iris 05 Brown.duf"
+  ],
+  "G9 Anime Float Iris 01 Green": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Green\\G9 Anime Float Iris 01 Green.duf"
+  ],
+  "G9 Anime Float Iris 02 Green": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Green\\G9 Anime Float Iris 02 Green.duf"
+  ],
+  "G9 Anime Float Iris 03 Green": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Green\\G9 Anime Float Iris 03 Green.duf"
+  ],
+  "G9 Anime Float Iris 04 Green": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Green\\G9 Anime Float Iris 04 Green.duf"
+  ],
+  "G9 Anime Float Iris 05 Green": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Green\\G9 Anime Float Iris 05 Green.duf"
+  ],
+  "G9 Anime Float Iris 01 Pink": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Pink\\G9 Anime Float Iris 01 Pink.duf"
+  ],
+  "G9 Anime Float Iris 02 Pink": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Pink\\G9 Anime Float Iris 02 Pink.duf"
+  ],
+  "G9 Anime Float Iris 03 Pink": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Pink\\G9 Anime Float Iris 03 Pink.duf"
+  ],
+  "G9 Anime Float Iris 04 Pink": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Pink\\G9 Anime Float Iris 04 Pink.duf"
+  ],
+  "G9 Anime Float Iris 05 Pink": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Pink\\G9 Anime Float Iris 05 Pink.duf"
+  ],
+  "G9 Anime Float Iris 01 Purple": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Purple\\G9 Anime Float Iris 01 Purple.duf"
+  ],
+  "G9 Anime Float Iris 02 Purple": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Purple\\G9 Anime Float Iris 02 Purple.duf"
+  ],
+  "G9 Anime Float Iris 03 Purple": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Purple\\G9 Anime Float Iris 03 Purple.duf"
+  ],
+  "G9 Anime Float Iris 04 Purple": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Purple\\G9 Anime Float Iris 04 Purple.duf"
+  ],
+  "G9 Anime Float Iris 05 Purple": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Floating Iris\\Purple\\G9 Anime Float Iris 05 Purple.duf"
+  ],
+  "G9 Anime Eye Shadow - Intensity 1": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Shadow Plane\\G9 Anime Eye Shadow - Intensity 1.duf"
+  ],
+  "G9 Anime Eye Shadow - Intensity 2": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Shadow Plane\\G9 Anime Eye Shadow - Intensity 2.duf"
+  ],
+  "G9 Anime Eye Shadow - Intensity 3": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Shadow Plane\\G9 Anime Eye Shadow - Intensity 3.duf"
+  ],
+  "G9 Anime Eye Shadow - Intensity 4": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Shadow Plane\\G9 Anime Eye Shadow - Intensity 4.duf"
+  ],
+  "G9 Anime Eye Shadow": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Eyes\\Shadow Plane\\G9 Anime Eye Shadow.duf"
+  ],
+  "G9 Anime All Face 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\G9 Anime All Face 01.dsa"
+  ],
+  "G9 Anime All Face 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\G9 Anime All Face 02.dsa"
+  ],
+  "G9 Anime All Face 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\G9 Anime All Face 03.dsa"
+  ],
+  "G9 Anime Blush 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Blush\\G9 Anime Blush 00.duf"
+  ],
+  "G9 Anime Blush 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Blush\\G9 Anime Blush 01.duf"
+  ],
+  "G9 Anime Blush 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Blush\\G9 Anime Blush 02.duf"
+  ],
+  "G9 Anime Blush 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Blush\\G9 Anime Blush 03.duf"
+  ],
+  "G9 Anime Blush 04": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Blush\\G9 Anime Blush 04.duf"
+  ],
+  "G9 Anime Cheeks 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Cheeks\\G9 Anime Cheeks 00.duf"
+  ],
+  "G9 Anime Cheeks 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Cheeks\\G9 Anime Cheeks 01.duf"
+  ],
+  "G9 Anime Cheeks 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Cheeks\\G9 Anime Cheeks 02.duf"
+  ],
+  "G9 Anime Eyelid Detail 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Eyelid Detail\\G9 Anime Eyelid Detail 00.duf"
+  ],
+  "G9 Anime Eyelid Detail 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Eyelid Detail\\G9 Anime Eyelid Detail 01.duf"
+  ],
+  "G9 Anime Eyelid Detail 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Eyelid Detail\\G9 Anime Eyelid Detail 02.duf"
+  ],
+  "G9 Anime Eyelid Detail 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Eyelid Detail\\G9 Anime Eyelid Detail 03.duf"
+  ],
+  "G9 Anime Lips 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Lips\\G9 Anime Lips 00.duf"
+  ],
+  "G9 Anime Lips 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Lips\\G9 Anime Lips 01.duf"
+  ],
+  "G9 Anime Lips 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Lips\\G9 Anime Lips 02.duf"
+  ],
+  "G9 Anime Lips 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Lips\\G9 Anime Lips 03.duf"
+  ],
+  "G9 Anime Nose 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Nose\\G9 Anime Nose 00.duf"
+  ],
+  "G9 Anime Nose 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Nose\\G9 Anime Nose 01.duf"
+  ],
+  "G9 Anime Nose 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Nose\\G9 Anime Nose 02.duf"
+  ],
+  "G9 Anime Nose 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Nose\\G9 Anime Nose 03.duf"
+  ],
+  "G9 Anime Nose Extra 00": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Nose\\G9 Anime Nose Extra 00.duf"
+  ],
+  "G9 Anime Nose Extra 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Face Details\\Nose\\G9 Anime Nose Extra 01.duf"
+  ],
+  "G9 Anime Skin Tone 01": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 01.duf"
+  ],
+  "G9 Anime Skin Tone 02": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 02.duf"
+  ],
+  "G9 Anime Skin Tone 03": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 03.duf"
+  ],
+  "G9 Anime Skin Tone 04": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 04.duf"
+  ],
+  "G9 Anime Skin Tone 05": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 05.duf"
+  ],
+  "G9 Anime Skin Tone 06": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 06.duf"
+  ],
+  "G9 Anime Skin Tone 07": [
+    "People\\Genesis 9 Toon\\Materials\\Daz Originals\\Anime Materials\\Skin Tones\\G9 Anime Skin Tone 07.duf"
+  ],
+  "G9 Anime Base !Reset Eyes": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base !Reset Eyes.duf"
+  ],
+  "G9 Anime Base !Reset Figure": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base !Reset Figure.duf"
+  ],
+  "G9 Anime Base 01 Standing": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 01 Standing.duf"
+  ],
+  "G9 Anime Base 02 Standing": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 02 Standing.duf"
+  ],
+  "G9 Anime Base 03 Standing": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 03 Standing.duf"
+  ],
+  "G9 Anime Base 04 Standing": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 04 Standing.duf"
+  ],
+  "G9 Anime Base 05 Wassup": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 05 Wassup.duf"
+  ],
+  "G9 Anime Base 06 Casting": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 06 Casting.duf"
+  ],
+  "G9 Anime Base 07 Casting": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 07 Casting.duf"
+  ],
+  "G9 Anime Base 08 Casting": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 08 Casting.duf"
+  ],
+  "G9 Anime Base 09 Casting": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 09 Casting.duf"
+  ],
+  "G9 Anime Base 10 C'mon Man": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 10 C'mon Man.duf"
+  ],
+  "G9 Anime Base 11 Fight": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 11 Fight.duf"
+  ],
+  "G9 Anime Base 12 Fight": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 12 Fight.duf"
+  ],
+  "G9 Anime Base 13 Float": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 13 Float.duf"
+  ],
+  "G9 Anime Base 14 Superhero": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 14 Superhero.duf"
+  ],
+  "G9 Anime Base 15 Run": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 15 Run.duf"
+  ],
+  "G9 Anime Base 16 Run": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 16 Run.duf"
+  ],
+  "G9 Anime Base 17 Sword": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 17 Sword.duf"
+  ],
+  "G9 Anime Base 18 Sword": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 18 Sword.duf"
+  ],
+  "G9 Anime Base 19 Sword": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 19 Sword.duf"
+  ],
+  "G9 Anime Base 20 Jump": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 20 Jump.duf"
+  ],
+  "G9 Anime Base 21 Jump": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 21 Jump.duf"
+  ],
+  "G9 Anime Base 22 Jump": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 22 Jump.duf"
+  ],
+  "G9 Anime Base 23 Jump": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 23 Jump.duf"
+  ],
+  "G9 Anime Base 24 Sit Feminine": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 24 Sit Feminine.duf"
+  ],
+  "G9 Anime Base 24 Sit Masculine": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 24 Sit Masculine.duf"
+  ],
+  "G9 Anime Base 25 Relax": [
+    "People\\Genesis 9 Toon\\Poses\\Daz Originals\\G9 Anime Base Poses\\G9 Anime Base 25 Relax.duf"
+  ],
+  "Environment Sphere": [
+    "Props\\Built-in\\Environment Sphere.duf"
+  ],
+  "Light Disc": [
+    "Props\\Built-in\\Light Disc.duf"
+  ],
+  "Light Neon": [
+    "Props\\Built-in\\Light Neon.duf"
+  ],
+  "Light Plane": [
+    "Props\\Built-in\\Light Plane.duf"
+  ],
+  "Light Sphere": [
+    "Props\\Built-in\\Light Sphere.duf"
+  ],
+  "Light Tube": [
+    "Props\\Built-in\\Light Tube.duf"
+  ],
+  "Material Ball Scene": [
+    "Props\\DAZ Material Ball\\Material Ball Scene.duf"
+  ],
+  "Sun Dial Set": [
+    "Render Presets\\Iray\\Sun Dial Set.duf"
+  ],
+  "Background - Black": [
+    "Render Settings\\Daz Originals\\Default Templates\\Background - Black.duf"
+  ],
+  "Background - Transparent": [
+    "Render Settings\\Daz Originals\\Default Templates\\Background - Transparent.duf"
+  ],
+  "Dimensions - 2K": [
+    "Render Settings\\Daz Originals\\Default Templates\\Dimensions - 2K.duf"
+  ],
+  "Dimensions - 4K": [
+    "Render Settings\\Daz Originals\\Default Templates\\Dimensions - 4K.duf"
+  ],
+  "Dimensions - HD": [
+    "Render Settings\\Daz Originals\\Default Templates\\Dimensions - HD.duf"
+  ],
+  "Dimensions - UHD": [
+    "Render Settings\\Daz Originals\\Default Templates\\Dimensions - UHD.duf"
+  ],
+  "Ground Reflection - High": [
+    "Render Settings\\Daz Originals\\Default Templates\\Ground Reflection - High.duf"
+  ],
+  "Ground Reflection - Low": [
+    "Render Settings\\Daz Originals\\Default Templates\\Ground Reflection - Low.duf"
+  ],
+  "Quality - High": [
+    "Render Settings\\Daz Originals\\Default Templates\\Quality - High.duf"
+  ],
+  "Quality - Low": [
+    "Render Settings\\Daz Originals\\Default Templates\\Quality - Low.duf"
+  ],
+  "DAZ_3D_104102_HDRI_Starter_Pack": [
+    "Runtime\\Support\\DAZ_3D_104102_HDRI_Starter_Pack.dsa",
+    "Runtime\\Support\\DAZ_3D_104102_HDRI_Starter_Pack.dsx"
+  ],
+  "DAZ_3D_13176_Default_Resources_for_DAZ_Studio": [
+    "Runtime\\Support\\DAZ_3D_13176_Default_Resources_for_DAZ_Studio.dsa",
+    "Runtime\\Support\\DAZ_3D_13176_Default_Resources_for_DAZ_Studio.dsx"
+  ],
+  "DAZ_3D_21848_DAZ_Studio_Iray_HDR_Outdoor_Environments": [
+    "Runtime\\Support\\DAZ_3D_21848_DAZ_Studio_Iray_HDR_Outdoor_Environments.dsa",
+    "Runtime\\Support\\DAZ_3D_21848_DAZ_Studio_Iray_HDR_Outdoor_Environments.dsx"
+  ],
+  "DAZ_3D_47939_dForce_Starter_Essentials": [
+    "Runtime\\Support\\DAZ_3D_47939_dForce_Starter_Essentials.dsa",
+    "Runtime\\Support\\DAZ_3D_47939_dForce_Starter_Essentials.dsx"
+  ],
+  "DAZ_3D_86958_Genesis_9_Starter_Essentials": [
+    "Runtime\\Support\\DAZ_3D_86958_Genesis_9_Starter_Essentials.dsa",
+    "Runtime\\Support\\DAZ_3D_86958_Genesis_9_Starter_Essentials.dsx"
+  ],
+  "DAZ_3D_87397_Mavick_Hair_and_Beard_for_Genesis_8_Males_and_Genesis_9": [
+    "Runtime\\Support\\DAZ_3D_87397_Mavick_Hair_and_Beard_for_Genesis_8_Males_and_Genesis_9.dsa",
+    "Runtime\\Support\\DAZ_3D_87397_Mavick_Hair_and_Beard_for_Genesis_8_Males_and_Genesis_9.dsx"
+  ],
+  "DAZ_3D_88597_CDI_Space_Valkyrie_Poses_for_Genesis_9": [
+    "Runtime\\Support\\DAZ_3D_88597_CDI_Space_Valkyrie_Poses_for_Genesis_9.dsa",
+    "Runtime\\Support\\DAZ_3D_88597_CDI_Space_Valkyrie_Poses_for_Genesis_9.dsx"
+  ],
+  "DAZ_3D_88643_dForce_Leather_Viking_Armor_for_Genesis_9": [
+    "Runtime\\Support\\DAZ_3D_88643_dForce_Leather_Viking_Armor_for_Genesis_9.dsa",
+    "Runtime\\Support\\DAZ_3D_88643_dForce_Leather_Viking_Armor_for_Genesis_9.dsx"
+  ],
+  "DAZ_3D_88648_Eirgrid_Hair_for_Genesis_9": [
+    "Runtime\\Support\\DAZ_3D_88648_Eirgrid_Hair_for_Genesis_9.dsa",
+    "Runtime\\Support\\DAZ_3D_88648_Eirgrid_Hair_for_Genesis_9.dsx"
+  ],
+  "DAZ_3D_88916_Worker_Uniform_Outfit_for_Genesis_9": [
+    "Runtime\\Support\\DAZ_3D_88916_Worker_Uniform_Outfit_for_Genesis_9.dsa",
+    "Runtime\\Support\\DAZ_3D_88916_Worker_Uniform_Outfit_for_Genesis_9.dsx"
+  ],
+  "DAZ_3D_89016_Worker_Uniform_Outfit_for_Genesis_9_Texture_Add-On": [
+    "Runtime\\Support\\DAZ_3D_89016_Worker_Uniform_Outfit_for_Genesis_9_Texture_Add-On.dsa",
+    "Runtime\\Support\\DAZ_3D_89016_Worker_Uniform_Outfit_for_Genesis_9_Texture_Add-On.dsx"
+  ],
+  "DAZ_3D_91232_iRadiance_-_HDR_Mesh_Lights_Volume_2_for_Iray_Lite": [
+    "Runtime\\Support\\DAZ_3D_91232_iRadiance_-_HDR_Mesh_Lights_Volume_2_for_Iray_Lite.dsa",
+    "Runtime\\Support\\DAZ_3D_91232_iRadiance_-_HDR_Mesh_Lights_Volume_2_for_Iray_Lite.dsx"
+  ],
+  "DAZ_3D_91304_Tubal_Weapons_Collection": [
+    "Runtime\\Support\\DAZ_3D_91304_Tubal_Weapons_Collection.dsa",
+    "Runtime\\Support\\DAZ_3D_91304_Tubal_Weapons_Collection.dsx"
+  ],
+  "DAZ_3D_91738_Amelia_9_HD_Makeup_Collection": [
+    "Runtime\\Support\\DAZ_3D_91738_Amelia_9_HD_Makeup_Collection.dsa",
+    "Runtime\\Support\\DAZ_3D_91738_Amelia_9_HD_Makeup_Collection.dsx"
+  ],
+  "DAZ_3D_92841_Snow_Queen_LIE_Makeup_Collection_for_Genesis_9": [
+    "Runtime\\Support\\DAZ_3D_92841_Snow_Queen_LIE_Makeup_Collection_for_Genesis_9.dsa",
+    "Runtime\\Support\\DAZ_3D_92841_Snow_Queen_LIE_Makeup_Collection_for_Genesis_9.dsx"
+  ],
+  "DOF - Full Body": [
+    "Scenes\\Daz Originals\\Default Templates\\Depth of Field\\DOF - Full Body.duf"
+  ],
+  "DOF - Portrait": [
+    "Scenes\\Daz Originals\\Default Templates\\Depth of Field\\DOF - Portrait.duf"
+  ],
+  "Motion - Dance Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Dance Animation.duf"
+  ],
+  "Motion - Idle Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Idle Animation.duf"
+  ],
+  "Motion - Jump Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Jump Animation.duf"
+  ],
+  "Motion - Punch Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Punch Animation.duf"
+  ],
+  "Motion - Slide Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Slide Animation.duf"
+  ],
+  "Motion - Swing Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Swing Animation.duf"
+  ],
+  "Motion - Walking  Animation": [
+    "Scenes\\Daz Originals\\Default Templates\\Motion\\Motion - Walking  Animation.duf"
+  ],
+  "Static - Action Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Action Pose.duf"
+  ],
+  "Static - Flying Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Flying Pose.duf"
+  ],
+  "Static - Kneeling Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Kneeling Pose.duf"
+  ],
+  "Static - Lounging Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Lounging Pose.duf"
+  ],
+  "Static - Running Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Running Pose.duf"
+  ],
+  "Static - Sitting Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Sitting Pose.duf"
+  ],
+  "Static - Spell Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Spell Pose.duf"
+  ],
+  "Static - Stretching Pose": [
+    "Scenes\\Daz Originals\\Default Templates\\Static\\Static - Stretching Pose.duf"
+  ],
+  "dForce Blocking Fan Scene": [
+    "Scenes\\dForce Starter Essentials\\dForce Blocking Fan Scene.duf"
+  ],
+  "dForce Primitive Flag Test": [
+    "Scenes\\dForce Starter Essentials\\dForce Primitive Flag Test.duf"
+  ],
+  "dForce Simple Sheet Drop": [
+    "Scenes\\dForce Starter Essentials\\dForce Simple Sheet Drop.duf"
+  ],
+  "Add Levels of Detail": [
+    "Scripts\\Utilities\\Add Levels of Detail.dse"
+  ],
+  "Create Advanced Iray Node Properties": [
+    "Scripts\\Utilities\\Create Advanced Iray Node Properties.dse"
+  ],
+  "Morphforms to Transforms": [
+    "Scripts\\Utilities\\Morphforms to Transforms.dse"
+  ],
+  "PowerLoader Developer": [
+    "Scripts\\Utilities\\PowerLoader Developer.dse"
+  ],
+  "Purge Memory": [
+    "Scripts\\Utilities\\Purge Memory.dsa"
+  ],
+  "SnapParent": [
+    "Scripts\\Utilities\\SnapParent.dsb"
+  ],
+  "Next Sibling": [
+    "Scripts\\Utilities\\MoveScripts\\Next Sibling.dsa"
+  ],
+  "Previous Sibling": [
+    "Scripts\\Utilities\\MoveScripts\\Previous Sibling.dsa"
+  ],
+  "Start Scene Builder": [
+    "Scripts\\Utilities\\Scene Builder\\Start Scene Builder.dsa"
+  ],
+  "Choose an Environment": [
+    "Scripts\\Utilities\\Scene Builder\\Next Steps\\Choose an Environment.dsa"
+  ],
+  "!! User Guide Online": [
+    "Shader Presets\\Age of Armour\\Subsurface\\!! User Guide Online.ds"
+  ],
+  "!Subsurface Base Shader": [
+    "Shader Presets\\Age of Armour\\Subsurface\\!Subsurface Base Shader.duf"
+  ],
+  "dzDefault": [
+    "Shader Presets\\DS Defaults\\dzDefault.duf"
+  ],
+  "dzGlossy": [
+    "Shader Presets\\DS Defaults\\dzGlossy.duf"
+  ],
+  "dzGlossyMetal": [
+    "Shader Presets\\DS Defaults\\dzGlossyMetal.duf"
+  ],
+  "dzMatte": [
+    "Shader Presets\\DS Defaults\\dzMatte.duf"
+  ],
+  "dzMetal": [
+    "Shader Presets\\DS Defaults\\dzMetal.duf"
+  ],
+  "dzPlastic": [
+    "Shader Presets\\DS Defaults\\dzPlastic.duf"
+  ],
+  "dzSkin": [
+    "Shader Presets\\DS Defaults\\dzSkin.duf"
+  ],
+  "dzToonGlossy": [
+    "Shader Presets\\DS Defaults\\dzToonGlossy.duf"
+  ],
+  "dzToonGlossyMetal": [
+    "Shader Presets\\DS Defaults\\dzToonGlossyMetal.duf"
+  ],
+  "dzToonMatte": [
+    "Shader Presets\\DS Defaults\\dzToonMatte.duf"
+  ],
+  "dzToonMetal": [
+    "Shader Presets\\DS Defaults\\dzToonMetal.duf"
+  ],
+  "dzToonPlastic": [
+    "Shader Presets\\DS Defaults\\dzToonPlastic.duf"
+  ],
+  "dzToonSkin": [
+    "Shader Presets\\DS Defaults\\dzToonSkin.duf"
+  ],
+  "FilaToon - Base": [
+    "Shader Presets\\FilaToon\\FilaToon - Base.duf"
+  ],
+  "FilaToon - Outline": [
+    "Shader Presets\\FilaToon\\FilaToon - Outline.duf"
+  ],
+  "FilaToon - Constant": [
+    "Shader Presets\\FilaToon\\Presets\\FilaToon - Constant.duf"
+  ],
+  "FilaToon - General": [
+    "Shader Presets\\FilaToon\\Presets\\FilaToon - General.duf"
+  ],
+  "FilaToon - Hair": [
+    "Shader Presets\\FilaToon\\Presets\\FilaToon - Hair.duf"
+  ],
+  "FilaToon - Metallic": [
+    "Shader Presets\\FilaToon\\Presets\\FilaToon - Metallic.duf"
+  ],
+  "FilaToon - Skin": [
+    "Shader Presets\\FilaToon\\Presets\\FilaToon - Skin.duf"
+  ],
+  "FilaToon - LUT 01": [
+    "Shader Presets\\FilaToon\\Presets\\LUT\\FilaToon - LUT 01.duf"
+  ],
+  "FilaToon - LUT 02": [
+    "Shader Presets\\FilaToon\\Presets\\LUT\\FilaToon - LUT 02.duf"
+  ],
+  "FilaToon - LUT 03": [
+    "Shader Presets\\FilaToon\\Presets\\LUT\\FilaToon - LUT 03.duf"
+  ],
+  "FilaToon - LUT 04": [
+    "Shader Presets\\FilaToon\\Presets\\LUT\\FilaToon - LUT 04.duf"
+  ],
+  "FilaToon - MatCap - Rectangle": [
+    "Shader Presets\\FilaToon\\Presets\\MatCap\\FilaToon - MatCap - Rectangle.duf"
+  ],
+  "FilaToon - MatCap - Round": [
+    "Shader Presets\\FilaToon\\Presets\\MatCap\\FilaToon - MatCap - Round.duf"
+  ],
+  "FilaToon - Outline - Add": [
+    "Shader Presets\\FilaToon\\Presets\\Outline\\FilaToon - Outline - Add.duf"
+  ],
+  "FilaToon - Outline - Remove": [
+    "Shader Presets\\FilaToon\\Presets\\Outline\\FilaToon - Outline - Remove.duf"
+  ],
+  "Daz Iray PBRSkin": [
+    "Shader Presets\\Iray\\Daz PBRSkin\\Daz Iray PBRSkin.duf"
+  ],
+  "!Iray Uber Base": [
+    "Shader Presets\\Iray\\DAZ Uber\\!Iray Uber Base.duf"
+  ],
+  "4-Layer Uber PBR MDL": [
+    "Shader Presets\\Iray\\DAZ Uber\\4-Layer Uber PBR MDL.duf"
+  ],
+  "Car Paint - Chameleon": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Chameleon.duf"
+  ],
+  "Car Paint - Cranberry": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Cranberry.duf"
+  ],
+  "Car Paint - Midnight Blue": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Midnight Blue.duf"
+  ],
+  "Car Paint - Pearl White": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Pearl White.duf"
+  ],
+  "Car Paint - Red - Large Flakes": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Red - Large Flakes.duf"
+  ],
+  "Car Paint - Red - Small Flakes": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Red - Small Flakes.duf"
+  ],
+  "Car Paint - Sunburst": [
+    "Shader Presets\\Iray\\DAZ Uber\\Car Paint - Sunburst.duf"
+  ],
+  "Diamond": [
+    "Shader Presets\\Iray\\DAZ Uber\\Diamond.duf"
+  ],
+  "Fabric - Silk - Blue": [
+    "Shader Presets\\Iray\\DAZ Uber\\Fabric - Silk - Blue.duf"
+  ],
+  "Fabric - Velvet - Red": [
+    "Shader Presets\\Iray\\DAZ Uber\\Fabric - Velvet - Red.duf"
+  ],
+  "Glass - Solid - Clear - Dispersive (rainbow)": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Clear - Dispersive (rainbow).duf"
+  ],
+  "Glass - Solid - Clear": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Clear.duf"
+  ],
+  "Glass - Solid - Frosted - Clear": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Frosted - Clear.duf"
+  ],
+  "Glass - Solid - Frosted - Light green": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Frosted - Light green.duf"
+  ],
+  "Glass - Solid - Light green - Dispersive (rainbow)": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Light green - Dispersive (rainbow).duf"
+  ],
+  "Glass - Solid - Light green": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Light green.duf"
+  ],
+  "Glass - Solid - Lightly Frosted - Light Green": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Lightly Frosted - Light Green.duf"
+  ],
+  "Glass - Solid - Lightly Frosted": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Solid - Lightly Frosted.duf"
+  ],
+  "Glass - Thin - Clear": [
+    "Shader Presets\\Iray\\DAZ Uber\\Glass - Thin - Clear.duf"
+  ],
+  "Jade": [
+    "Shader Presets\\Iray\\DAZ Uber\\Jade.duf"
+  ],
+  "Metal - Aluminum - Brushed": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Aluminum - Brushed.duf"
+  ],
+  "Metal - Aluminum - Polished - Coated": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Aluminum - Polished - Coated.duf"
+  ],
+  "Metal - Aluminum - Polished": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Aluminum - Polished.duf"
+  ],
+  "Metal - Aluminum - Satin - Coated": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Aluminum - Satin - Coated.duf"
+  ],
+  "Metal - Aluminum - Satin": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Aluminum - Satin.duf"
+  ],
+  "Metal - Cobalt": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Cobalt.duf"
+  ],
+  "Metal - Copper": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Copper.duf"
+  ],
+  "Metal - Gold": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Gold.duf"
+  ],
+  "Metal - Iron": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Iron.duf"
+  ],
+  "Metal - Magnesium Alloy": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Magnesium Alloy.duf"
+  ],
+  "Metal - Nickel": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Nickel.duf"
+  ],
+  "Metal - Platinum": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Platinum.duf"
+  ],
+  "Metal - Silver": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Silver.duf"
+  ],
+  "Metal - Steel - Galvanized": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Steel - Galvanized.duf"
+  ],
+  "Metal - Titanium": [
+    "Shader Presets\\Iray\\DAZ Uber\\Metal - Titanium.duf"
+  ],
+  "Plastic - Glossy": [
+    "Shader Presets\\Iray\\DAZ Uber\\Plastic - Glossy.duf"
+  ],
+  "Plastic - Smooth": [
+    "Shader Presets\\Iray\\DAZ Uber\\Plastic - Smooth.duf"
+  ],
+  "Rubber - Matte": [
+    "Shader Presets\\Iray\\DAZ Uber\\Rubber - Matte.duf"
+  ],
+  "Rubber - Shiny": [
+    "Shader Presets\\Iray\\DAZ Uber\\Rubber - Shiny.duf"
+  ],
+  "Water - Dispersive": [
+    "Shader Presets\\Iray\\DAZ Uber\\Water - Dispersive.duf"
+  ],
+  "Water - Thin": [
+    "Shader Presets\\Iray\\DAZ Uber\\Water - Thin.duf"
+  ],
+  "Simple OpenVDB MDL Volume": [
+    "Shader Presets\\Iray\\Daz Volume\\Simple OpenVDB MDL Volume.duf"
+  ],
+  "Architectural": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Architectural.duf"
+  ],
+  "Car Paint - Blue": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Car Paint - Blue.duf"
+  ],
+  "Car Paint - Green": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Car Paint - Green.duf"
+  ],
+  "Car Paint - Orange Peel 2 Layer": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Car Paint - Orange Peel 2 Layer.duf"
+  ],
+  "Car Paint - Orange Peel 3 Layer": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Car Paint - Orange Peel 3 Layer.duf"
+  ],
+  "Car Paint - Red": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Car Paint - Red.duf"
+  ],
+  "Carbon Composite": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Carbon Composite.duf"
+  ],
+  "Carpet Berber White": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Carpet Berber White.duf"
+  ],
+  "Carpet Measured": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Carpet Measured.duf"
+  ],
+  "Cast Iron": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Cast Iron.duf"
+  ],
+  "Ceramic Tiles Small": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Ceramic Tiles Small.duf"
+  ],
+  "Coated Flip-Flop Paint": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Coated Flip-Flop Paint.duf"
+  ],
+  "Colored Flint Glass": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Colored Flint Glass.duf"
+  ],
+  "Colored Wax": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Colored Wax.duf"
+  ],
+  "Concrete Measured": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Concrete Measured.duf"
+  ],
+  "Concrete Polished": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Concrete Polished.duf"
+  ],
+  "Granite Black": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Granite Black.duf"
+  ],
+  "Mahogany Floorboards": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Mahogany Floorboards.duf"
+  ],
+  "Marble White": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Marble White.duf"
+  ],
+  "Metal Brushed": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Metal Brushed.duf"
+  ],
+  "Noise Flow Glossy": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Noise Flow Glossy.duf"
+  ],
+  "Noise Perlin Glossy": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Noise Perlin Glossy.duf"
+  ],
+  "Noise Worley Glossy": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Noise Worley Glossy.duf"
+  ],
+  "Pattern Blended": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Pattern Blended.duf"
+  ],
+  "Pattern Checker Glossy": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Pattern Checker Glossy.duf"
+  ],
+  "Porcelain": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Porcelain.duf"
+  ],
+  "Resin Polyurethane Matte": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Resin Polyurethane Matte.duf"
+  ],
+  "Rubber - Studded Black": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Rubber - Studded Black.duf"
+  ],
+  "Walnut Semi-Gloss": [
+    "Shader Presets\\Iray\\NVIDIA MDL Examples\\Walnut Semi-Gloss.duf"
+  ],
+  "OmniHair Root-Tip Blend": [
+    "Shader Presets\\Iray\\OmniSurface\\OmniHair Root-Tip Blend.duf"
+  ],
+  "!HumanSurface Base": [
+    "Shader Presets\\omnifreaker\\HumanSurface\\!HumanSurface Base.duf"
+  ],
+  "HDR KHPark": [
+    "Shader Presets\\omnifreaker\\HumanSurface\\HDR KHPark.ds"
+  ],
+  "HDR Kitchen": [
+    "Shader Presets\\omnifreaker\\HumanSurface\\HDR Kitchen.ds"
+  ],
+  "!SimpleSurface Base": [
+    "Shader Presets\\omnifreaker\\SimpleSurface\\!SimpleSurface Base.duf"
+  ],
+  "!UberSurface Base": [
+    "Shader Presets\\omnifreaker\\UberSurface\\!UberSurface Base.duf"
+  ],
+  "!UberSurface Help": [
+    "Shader Presets\\omnifreaker\\UberSurface\\!UberSurface Help.dsa"
+  ],
+  "!UberVolume Base": [
+    "Shader Presets\\omnifreaker\\UberVolume\\!UberVolume Base.duf"
+  ],
+  "!UberVolume Cloud": [
+    "Shader Presets\\omnifreaker\\UberVolume\\!UberVolume Cloud.duf"
+  ],
+  "!UberVolume Dust": [
+    "Shader Presets\\omnifreaker\\UberVolume\\!UberVolume Dust.duf"
+  ],
+  "!UberVolume Smoke": [
+    "Shader Presets\\omnifreaker\\UberVolume\\!UberVolume Smoke.duf"
+  ],
+  "Parent Cone To Light": [
+    "Shader Presets\\omnifreaker\\UberVolume\\Parent Cone To Light.dsa"
+  ],
+  "Parent Sphere To Light": [
+    "Shader Presets\\omnifreaker\\UberVolume\\Parent Sphere To Light.dsa"
+  ],
+  "UberVolume Cone": [
+    "Shader Presets\\omnifreaker\\UberVolume\\UberVolume Cone.duf"
+  ],
+  "UberVolume Help": [
+    "Shader Presets\\omnifreaker\\UberVolume\\UberVolume Help.dsa"
+  ],
+  "UberVolume Sphere": [
+    "Shader Presets\\omnifreaker\\UberVolume\\UberVolume Sphere.duf"
+  ],
+  "BlueMarble": [
+    "Shader Presets\\Shader Mixer\\BlueMarble.duf"
+  ],
+  "Chrome": [
+    "Shader Presets\\Shader Mixer\\Chrome.duf"
+  ],
+  "Flagstone": [
+    "Shader Presets\\Shader Mixer\\Flagstone.duf"
+  ],
+  "FractalSum": [
+    "Shader Presets\\Shader Mixer\\FractalSum.duf"
+  ],
+  "MarbleGraniteTile": [
+    "Shader Presets\\Shader Mixer\\MarbleGraniteTile.duf"
+  ],
+  "Orange Toon": [
+    "Shader Presets\\Shader Mixer\\Orange Toon.duf"
+  ],
+  "Simple Skin": [
+    "Shader Presets\\Shader Mixer\\Simple Skin.duf"
+  ],
+  "Subsurface Stone": [
+    "Shader Presets\\Shader Mixer\\Subsurface Stone.duf"
+  ],
+  "TiledTextureSetup": [
+    "Shader Presets\\Shader Mixer\\TiledTextureSetup.duf"
+  ],
+  "WeaveDisplacement": [
+    "Shader Presets\\Shader Mixer\\WeaveDisplacement.duf"
+  ],
+  "Iray Blended Dual Lobe Hair Shader": [
+    "Shader Presets\\Strand-Based Hair\\Iray Blended Dual Lobe Hair Shader.duf"
+  ],
+  "RSL Strand-Based Hair Shader": [
+    "Shader Presets\\Strand-Based Hair\\RSL Strand-Based Hair Shader.duf"
+  ]
+}

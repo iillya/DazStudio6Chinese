@@ -1,0 +1,3589 @@
+{
+  "Amala": [
+    "Daz 3D\\Base Characters 9\\Amala_figure_ctrl_Character.dsf"
+  ],
+  "Amala Head": [
+    "Daz 3D\\Base Characters 9\\Amala_head_bs_Head.dsf"
+  ],
+  "Arms Front-Back": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ArmsFrntBck.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsFrntBck.dsf"
+  ],
+  "Arms Front-Back Left": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ArmsFrntBckLeft.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsFrntBckLeft.dsf"
+  ],
+  "Arms Front-Back Right": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ArmsFrntBckRight.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsFrntBckRight.dsf"
+  ],
+  "Arms Up-Down": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ArmsUpDwn.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsUpDwn.dsf"
+  ],
+  "Arms Up-Down Left": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ArmsUpDwnLeft.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsUpDwnLeft.dsf"
+  ],
+  "Arms Up-Down Right": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ArmsUpDwnRight.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsUpDwnRight.dsf"
+  ],
+  "Asymmetry Brow Height Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryBrowHeightLeft.dsf"
+  ],
+  "Asymmetry Brow Height Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryBrowHeightRight.dsf"
+  ],
+  "Asymmetry Brow Size Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryBrowSizeLeft.dsf"
+  ],
+  "Asymmetry Brow Size Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryBrowSizeRight.dsf"
+  ],
+  "Asymmetry Cheek Size Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryCheekSizeLeft.dsf"
+  ],
+  "Asymmetry Cheek Size Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryCheekSizeRight.dsf"
+  ],
+  "Asymmetry Ears 01 Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEars01Left.dsf"
+  ],
+  "Asymmetry Ears 01 Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEars01Right.dsf"
+  ],
+  "Asymmetry Ears 02 Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEars02Left.dsf"
+  ],
+  "Asymmetry Ears 02 Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEars02Right.dsf"
+  ],
+  "Asymmetry Ears 03 Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEars03Left.dsf"
+  ],
+  "Asymmetry Ears 03 Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEars03Right.dsf"
+  ],
+  "Asymmetry Ears Position Height Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEarsPositionHeightLeft.dsf"
+  ],
+  "Asymmetry Ears Position Height Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEarsPositionHeightRight.dsf"
+  ],
+  "Asymmetry Eyelids Crease Height Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyelidsCreaseHeightLeft.dsf"
+  ],
+  "Asymmetry Eyelids Crease Height Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyelidsCreaseHeightRight.dsf"
+  ],
+  "Asymmetry Eyelids Lower Relax Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyelidsLowerRelaxLeft.dsf"
+  ],
+  "Asymmetry Eyelids Lower Relax Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyelidsLowerRelaxRight.dsf"
+  ],
+  "Asymmetry Eyelids Upper Relax Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyelidsUpperRelaxLeft.dsf"
+  ],
+  "Asymmetry Eyelids Upper Relax Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyelidsUpperRelaxRight.dsf"
+  ],
+  "Asymmetry Eyes Angle Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesAngleLeft.dsf"
+  ],
+  "Asymmetry Eyes Angle Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesAngleRight.dsf"
+  ],
+  "Asymmetry Eyes Position Depth Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesPositionDepthLeft.dsf"
+  ],
+  "Asymmetry Eyes Position Depth Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesPositionDepthRight.dsf"
+  ],
+  "Asymmetry Eyes Position Height Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesPositionHeightLeft.dsf"
+  ],
+  "Asymmetry Eyes Position Height Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesPositionHeightRight.dsf"
+  ],
+  "Asymmetry Eyes Position Width Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesPositionWidthLeft.dsf"
+  ],
+  "Asymmetry Eyes Position Width Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryEyesPositionWidthRight.dsf"
+  ],
+  "Asymmetry Face Heart Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryFaceHeartLeft.dsf"
+  ],
+  "Asymmetry Face Heart Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryFaceHeartRight.dsf"
+  ],
+  "Asymmetry Face Round Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryFaceRoundLeft.dsf"
+  ],
+  "Asymmetry Face Round Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryFaceRoundRight.dsf"
+  ],
+  "Asymmetry Face Square Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryFaceSquareLeft.dsf"
+  ],
+  "Asymmetry Face Square Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryFaceSquareRight.dsf"
+  ],
+  "Asymmetry Jaw Horizontal Balance": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryJawHorizontalBalance.dsf"
+  ],
+  "Asymmetry Lip Lower Thickness Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryLipLowerThicknessLeft.dsf"
+  ],
+  "Asymmetry Lip Lower Thickness Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryLipLowerThicknessRight.dsf"
+  ],
+  "Asymmetry Lip Upper Thickness Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryLipUpperThicknessLeft.dsf"
+  ],
+  "Asymmetry Lip Upper Thickness Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryLipUpperThicknessRight.dsf"
+  ],
+  "Asymmetry Mouth Angle Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryMouthAngleLeft.dsf"
+  ],
+  "Asymmetry Mouth Angle Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryMouthAngleRight.dsf"
+  ],
+  "Asymmetry Mouth Mid Curve Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryMouthMidCurveLeft.dsf"
+  ],
+  "Asymmetry Mouth Mid Curve Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryMouthMidCurveRight.dsf"
+  ],
+  "Asymmetry Nose Base Horizontal": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseBaseHorizontal.dsf"
+  ],
+  "Asymmetry Nose Base Twist": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseBaseTwist.dsf"
+  ],
+  "Asymmetry Nose Bridge Horizontal": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseBridgeHorizontal.dsf"
+  ],
+  "Asymmetry Nose Bridge Upper Horizontal": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseBridgeUpperHoriz.dsf"
+  ],
+  "Asymmetry Nose Rotate Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseRotateLeft.dsf"
+  ],
+  "Asymmetry Nose Rotate Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseRotateRight.dsf"
+  ],
+  "Asymmetry Nose Tip Balance Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseTipBalanceLeft.dsf"
+  ],
+  "Asymmetry Nose Tip Balance Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseTipBalanceRight.dsf"
+  ],
+  "Asymmetry Nose Wing Height Position Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseWingHeightPosLeft.dsf"
+  ],
+  "Asymmetry Nose Wing Height Position Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseWingHeightPosRight.dsf"
+  ],
+  "Asymmetry Nose Wing Size Left": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseWingSizeLeft.dsf"
+  ],
+  "Asymmetry Nose Wing Size Right": [
+    "Daz 3D\\Head Asymmetry\\head_bs_AsymmetryNoseWingSizeRight.dsf"
+  ],
+  "Base Anime Eye Blink Crescent": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_EyeBlinkCrescent.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_EyeBlinkCrescent.dsf"
+  ],
+  "Base Anime Eye Blink Crescent Left": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_EyeBlinkCrescentLeft.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_EyeBlinkCrescentLeft.dsf"
+  ],
+  "Base Anime Eye Blink Crescent Right": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_EyeBlinkCrescentRight.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_EyeBlinkCrescentRight.dsf"
+  ],
+  "Base Anime Eye Blink Crescent Strength": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_EyeBlinkCrescentStrength.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_EyeBlinkCrescentStrength.dsf"
+  ],
+  "Base Anime Head": [
+    "Daz 3D\\Base Anime\\BaseAnime_head_bs_Head.dsf"
+  ],
+  "Base Feminine Head": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_head_bs_Head.dsf"
+  ],
+  "Base Joint Correctives": [
+    "Daz 3D\\Base Correctives\\body_ctrl_basejointcorrectives.dsf"
+  ],
+  "Base Masculine Head": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_head_bs_Head.dsf"
+  ],
+  "BaseAnimeF_body_cbs_BreastsGone": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_BreastsGone.dsf"
+  ],
+  "BaseAnimeF_body_cbs_BreastsSmall": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_BreastsSmall.dsf"
+  ],
+  "BaseAnimeF_body_cbs_Navel_HD3": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_Navel_HD3.dsf"
+  ],
+  "BaseAnimeF_body_cbs_foot_x45n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_foot_x45n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_foot_x45n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_foot_x45n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_foot_x65p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_foot_x65p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_foot_x65p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_foot_x65p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_forearm_y135n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_forearm_y135n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_forearm_y135p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_forearm_y135p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_forearm_y75n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_forearm_y75n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_forearm_y75p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_forearm_y75p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_head_x25p": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_head_x25p.dsf"
+  ],
+  "BaseAnimeF_body_cbs_neck1_x40p": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_neck1_x40p.dsf"
+  ],
+  "BaseAnimeF_body_cbs_shin_x115p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_shin_x115p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_shin_x115p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_shin_x115p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_shin_x90p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_shin_x90p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_shin_x90p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_shin_x90p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_shoulder_z55n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_shoulder_z55n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_shoulder_z55p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_shoulder_z55p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_spine1_x35p": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_spine1_x35p.dsf"
+  ],
+  "BaseAnimeF_body_cbs_spine2_x40p": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_spine2_x40p.dsf"
+  ],
+  "BaseAnimeF_body_cbs_spine3_x35p": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_spine3_x35p.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_x115n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_x115n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_x115n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_x115n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_x115n_z90n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_x115n_z90n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_x115n_z90p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_x115n_z90p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_x90n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_x90n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_x90n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_x90n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_z90n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_z90n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_thigh_z90p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_thigh_z90p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_x95n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_x95n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_x95p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_x95p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_y110n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_y110n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_y110n_z40n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_y110n_z40n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_y110n_z90p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_y110n_z90p_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_y110p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_y110p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_y110p_z40p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_y110p_z40p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_y110p_z90n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_y110p_z90n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_z40n_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_z40n_l.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_z40p_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_z40p_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_z90n_r": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_z90n_r.dsf"
+  ],
+  "BaseAnimeF_body_cbs_upperarm_z90p_l": [
+    "Daz 3D\\Base Anime F\\BaseAnimeF_body_cbs_upperarm_z90p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_Navel_HD3": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_Navel_HD3.dsf"
+  ],
+  "BaseAnimeM_body_cbs_foot_x45n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_foot_x45n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_foot_x45n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_foot_x45n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_foot_x65p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_foot_x65p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_foot_x65p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_foot_x65p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_forearm_y135n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_forearm_y135n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_forearm_y135p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_forearm_y135p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_forearm_y75n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_forearm_y75n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_forearm_y75p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_forearm_y75p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_neck1_x40p": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_neck1_x40p.dsf"
+  ],
+  "BaseAnimeM_body_cbs_shin_x155p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_shin_x155p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_shin_x155p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_shin_x155p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_shin_x90p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_shin_x90p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_shin_x90p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_shin_x90p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_shoulder_z55n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_shoulder_z55n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_shoulder_z55p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_shoulder_z55p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine1_x35p": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine1_x35p.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine1_z15n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine1_z15n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine1_z15p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine1_z15p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine2_x40p": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine2_x40p.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine2_z24n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine2_z24n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine2_z24p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine2_z24p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine3_x35p": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine3_x35p.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine3_z20n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine3_z20n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_spine3_z20p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_spine3_z20p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_thigh_x115n_z90n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_thigh_x115n_z90n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_thigh_x115n_z90p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_thigh_x115n_z90p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_thigh_x90n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_thigh_x90n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_thigh_x90n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_thigh_x90n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_thigh_z90n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_thigh_z90n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_thigh_z90p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_thigh_z90p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_y110n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_y110n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_y110n_z40n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_y110n_z40n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_y110n_z90p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_y110n_z90p_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_y110p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_y110p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_y110p_z40p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_y110p_z40p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_y110p_z90n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_y110p_z90n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_z40n_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_z40n_l.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_z40p_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_z40p_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_z90n_r": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_z90n_r.dsf"
+  ],
+  "BaseAnimeM_body_cbs_upperarm_z90p_l": [
+    "Daz 3D\\Base Anime M\\BaseAnimeM_body_cbs_upperarm_z90p_l.dsf"
+  ],
+  "BaseAnime_body_cbs_NipplesFeminine_HD3": [
+    "Daz 3D\\Base Anime\\BaseAnime_body_cbs_NipplesFeminine_HD3.dsf"
+  ],
+  "BaseAnime_body_cbs_NipplesMasculine_HD3": [
+    "Daz 3D\\Base Anime\\BaseAnime_body_cbs_NipplesMasculine_HD3.dsf"
+  ],
+  "BaseAnime_facs_bs_MouthWidenLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_bs_MouthWidenLeft.dsf"
+  ],
+  "BaseAnime_facs_bs_MouthWidenRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_bs_MouthWidenRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_BrowDownLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_BrowDownLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_BrowDownRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_BrowDownRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_BrowOuterUpLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_BrowOuterUpLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_BrowOuterUpRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_BrowOuterUpRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_BrowSqueezeLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_BrowSqueezeLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_BrowSqueezeRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_BrowSqueezeRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekHollowLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekHollowLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekHollowRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekHollowRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekInflateCounterLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekInflateCounterLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekInflateCounterRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekInflateCounterRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekInflateLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekInflateLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekInflateRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekInflateRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekPuffLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekPuffLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekPuffRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekPuffRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekSquintLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekSquintLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_CheekSquintRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_CheekSquintRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBL_CSL": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBL_CSL.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBL_ELIL": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBL_ELIL.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBL_ELOL": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBL_ELOL.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBL_ESL": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBL_ESL.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBL_NSL": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBL_NSL.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBR_CSR": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBR_CSR.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBR_ELIR": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBR_ELIR.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBR_ELOR": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBR_ELOR.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBR_ESR": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBR_ESR.dsf"
+  ],
+  "BaseAnime_facs_cbs_EBR_NSR": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EBR_NSR.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeBlinkCrescentLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeBlinkCrescentLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeBlinkCrescentRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeBlinkCrescentRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeBlinkLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeBlinkLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeBlinkRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeBlinkRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeFullCompressionLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeFullCompressionLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeFullCompressionRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeFullCompressionRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookDownLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookDownLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookDownRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookDownRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookInLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookInLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookInRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookInRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookOutLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookOutLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookOutRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookOutRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookUpLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookUpLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeLookUpRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeLookUpRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeSquintLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeSquintLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyeSquintRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyeSquintRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidCloseLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidCloseLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidCloseLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidCloseLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidCloseUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidCloseUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidCloseUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidCloseUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidOpenLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidOpenLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidOpenLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidOpenLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidOpenUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidOpenUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_EyelidOpenUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_EyelidOpenUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_JO_MF": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JO_MF.dsf"
+  ],
+  "BaseAnime_facs_cbs_JO_MF_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JO_MF_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_JO_ML": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JO_ML.dsf"
+  ],
+  "BaseAnime_facs_cbs_JO_ML_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JO_ML_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_JO_MR": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JO_MR.dsf"
+  ],
+  "BaseAnime_facs_cbs_JO_MR_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JO_MR_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_JawChinCompression": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JawChinCompression.dsf"
+  ],
+  "BaseAnime_facs_cbs_JawOpen": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JawOpen.dsf"
+  ],
+  "BaseAnime_facs_cbs_JawOpenWide": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JawOpenWide.dsf"
+  ],
+  "BaseAnime_facs_cbs_JawOpen_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_JawOpen_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MP_MC": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MP_MC.dsf"
+  ],
+  "BaseAnime_facs_cbs_MP_MF": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MP_MF.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseLowerLeft_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseLowerLeft_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseLowerRight_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseLowerRight_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseUpperLeft_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseUpperLeft_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCloseUpperRight_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCloseUpperRight_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCompressLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCompressLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCompressLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCompressLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCompressUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCompressUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthCompressUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthCompressUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthDimpleLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthDimpleLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthDimpleRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthDimpleRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthForwardUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthForwardUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthForwardUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthForwardUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthFrownLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthFrownLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthFrownRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthFrownRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthFunnelLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthFunnelLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthFunnelLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthFunnelLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthFunnelUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthFunnelUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthFunnelUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthFunnelUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthLipsSide-SideUpper": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthLipsSide-SideUpper.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthLowerDownLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthLowerDownLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthLowerDownRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthLowerDownRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPressLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPressLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPressLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPressLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPressUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPressUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPressUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPressUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPurseLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPurseLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPurseLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPurseLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPurseUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPurseUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthPurseUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthPurseUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRollLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRollLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRollLowerLeft_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRollLowerLeft_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRollLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRollLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRollLowerRight_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRollLowerRight_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRollUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRollUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthRollUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthRollUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthShrugLowerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthShrugLowerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthShrugLowerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthShrugLowerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthShrugUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthShrugUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthShrugUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthShrugUpperRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthSmileLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthSmileLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthSmileLeft_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthSmileLeft_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthSmileRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthSmileRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthSmileRight_NoJaw": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthSmileRight_NoJaw.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthSmileWidenLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthSmileWidenLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthSmileWidenRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthSmileWidenRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthStretchLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthStretchLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthStretchRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthStretchRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthUp-Down": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthUp-Down.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthUpperUpLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthUpperUpLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_MouthUpperUpRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_MouthUpperUpRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalCompressLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalCompressLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalCompressRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalCompressRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalCreaseFlexLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalCreaseFlexLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalCreaseFlexRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalCreaseFlexRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalFlareLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalFlareLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalFlareRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalFlareRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalStretchLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalStretchLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_NasalStretchRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NasalStretchRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_NoseSneerLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NoseSneerLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_NoseSneerRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NoseSneerRight.dsf"
+  ],
+  "BaseAnime_facs_cbs_NoseSneerUpperLeft": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NoseSneerUpperLeft.dsf"
+  ],
+  "BaseAnime_facs_cbs_NoseSneerUpperRight": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_cbs_NoseSneerUpperRight.dsf"
+  ],
+  "BaseFeminine_body_cbs_head_x25p": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_head_x25p.dsf"
+  ],
+  "BaseFeminine_body_cbs_shoulder_z55n_r": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_shoulder_z55n_r.dsf"
+  ],
+  "BaseFeminine_body_cbs_shoulder_z55p_l": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_shoulder_z55p_l.dsf"
+  ],
+  "BaseFeminine_body_cbs_thigh_z90n_r": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_thigh_z90n_r.dsf"
+  ],
+  "BaseFeminine_body_cbs_thigh_z90p_l": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_thigh_z90p_l.dsf"
+  ],
+  "BaseFeminine_body_cbs_upperarm_y110n_l": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_upperarm_y110n_l.dsf"
+  ],
+  "BaseFeminine_body_cbs_upperarm_y110p_r": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_upperarm_y110p_r.dsf"
+  ],
+  "BaseFeminine_body_cbs_upperarm_z90n_r": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_upperarm_z90n_r.dsf"
+  ],
+  "BaseFeminine_body_cbs_upperarm_z90p_l": [
+    "Daz 3D\\Base Feminine 9\\BaseFeminine_body_cbs_upperarm_z90p_l.dsf"
+  ],
+  "BaseMasculine_body_cbs_foot_x45n_l": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_foot_x45n_l.dsf"
+  ],
+  "BaseMasculine_body_cbs_foot_x45n_r": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_foot_x45n_r.dsf"
+  ],
+  "BaseMasculine_body_cbs_head_x25p": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_head_x25p.dsf"
+  ],
+  "BaseMasculine_body_cbs_neck1_z40n_l": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_neck1_z40n_l.dsf"
+  ],
+  "BaseMasculine_body_cbs_neck1_z40p_r": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_neck1_z40p_r.dsf"
+  ],
+  "BaseMasculine_body_cbs_shin_x155p_l": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_shin_x155p_l.dsf"
+  ],
+  "BaseMasculine_body_cbs_shin_x155p_r": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_shin_x155p_r.dsf"
+  ],
+  "BaseMasculine_body_cbs_shoulder_z55n_r": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_shoulder_z55n_r.dsf"
+  ],
+  "BaseMasculine_body_cbs_shoulder_z55p_l": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_shoulder_z55p_l.dsf"
+  ],
+  "BaseMasculine_body_cbs_upperarm_z90n_r": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_upperarm_z90n_r.dsf"
+  ],
+  "BaseMasculine_body_cbs_upperarm_z90p_l": [
+    "Daz 3D\\Base Masculine 9\\BaseMasculine_body_cbs_upperarm_z90p_l.dsf"
+  ],
+  "Body Hunched": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_BodyHunched.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_BodyHunched.dsf"
+  ],
+  "Body Pose Detail Strength": [
+    "Daz 3D\\Base Pose Details\\facs_ctrl_BodyPoseDetailStrength.dsf"
+  ],
+  "Breasts Flatten": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_BreastsFlatten.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_BreastsFlatten.dsf"
+  ],
+  "Breasts Flatten Left": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_bs_BreastsFlattenLeft.dsf",
+    "Daz 3D\\Base Pose\\body_bs_BreastsFlattenLeft.dsf"
+  ],
+  "Breasts Flatten Right": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_bs_BreastsFlattenRight.dsf",
+    "Daz 3D\\Base Pose\\body_bs_BreastsFlattenRight.dsf"
+  ],
+  "Breasts Hang Forward": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_BreastsHangForward.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_BreastsHangForward.dsf"
+  ],
+  "Breasts Hang Forward Left": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_bs_BreastsHangForwardLeft.dsf",
+    "Daz 3D\\Base Pose\\body_bs_BreastsHangForwardLeft.dsf"
+  ],
+  "Breasts Hang Forward Right": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_bs_BreastsHangForwardRight.dsf",
+    "Daz 3D\\Base Pose\\body_bs_BreastsHangForwardRight.dsf"
+  ],
+  "Breasts In-Out": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_BreastsIn-Out.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_BreastsIn-Out.dsf"
+  ],
+  "Breasts Side-Side": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_BreastsSide-Side.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_BreastsSide-Side.dsf"
+  ],
+  "Breasts Side-Side Left": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_lBreastSide-Side.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lBreastSide-Side.dsf"
+  ],
+  "Breasts Side-Side Right": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_rBreastSide-Side.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rBreastSide-Side.dsf"
+  ],
+  "Breasts Up-Down": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_BreastsUp-Down.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_BreastsUp-Down.dsf"
+  ],
+  "Breasts Up-Down Left": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_lBreastUp-Down.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lBreastUp-Down.dsf"
+  ],
+  "Breasts Up-Down Right": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_rBreastUp-Down.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rBreastUp-Down.dsf"
+  ],
+  "Brow Down": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_BrowDown.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_BrowDown.dsf"
+  ],
+  "Brow Down Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowDownLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowDownLeft.dsf"
+  ],
+  "Brow Down Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowDownRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowDownRight.dsf"
+  ],
+  "Brow Inner Up": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_BrowInnerUp.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_BrowInnerUp.dsf"
+  ],
+  "Brow Inner Up Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowInnerUpLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowInnerUpLeft.dsf"
+  ],
+  "Brow Inner Up Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowInnerUpRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowInnerUpRight.dsf"
+  ],
+  "Brow Outer Up Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowOuterUpLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowOuterUpLeft.dsf"
+  ],
+  "Brow Outer Up Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowOuterUpRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowOuterUpRight.dsf"
+  ],
+  "Brow Squeeze": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_BrowSqueeze.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_BrowSqueeze.dsf"
+  ],
+  "Brow Squeeze Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowSqueezeLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowSqueezeLeft.dsf"
+  ],
+  "Brow Squeeze Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_BrowSqueezeRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_BrowSqueezeRight.dsf"
+  ],
+  "Brow Up": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_BrowUp.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_BrowUp.dsf"
+  ],
+  "CTRLMD_N_XRotate_n115": [
+    "Daz 3D\\Base Correctives\\l_thigh_CTRLMD_N_XRotate_n115.dsf",
+    "Daz 3D\\Base Correctives\\r_thigh_CTRLMD_N_XRotate_n115.dsf"
+  ],
+  "CTRLMD_N_YRotate_110": [
+    "Daz 3D\\Base Correctives\\r_upperarm_CTRLMD_N_YRotate_110.dsf"
+  ],
+  "CTRLMD_N_YRotate_n110": [
+    "Daz 3D\\Base Correctives\\l_upperarm_CTRLMD_N_YRotate_n110.dsf"
+  ],
+  "CTRLMD_N_ZRotate_40": [
+    "Daz 3D\\Base Correctives\\r_upperarm_CTRLMD_N_ZRotate_40.dsf"
+  ],
+  "CTRLMD_N_ZRotate_90": [
+    "Daz 3D\\Base Correctives\\l_thigh_CTRLMD_N_ZRotate_90.dsf",
+    "Daz 3D\\Base Correctives\\l_upperarm_CTRLMD_N_ZRotate_90.dsf"
+  ],
+  "CTRLMD_N_ZRotate_n40": [
+    "Daz 3D\\Base Correctives\\l_upperarm_CTRLMD_N_ZRotate_n40.dsf"
+  ],
+  "CTRLMD_N_ZRotate_n90": [
+    "Daz 3D\\Base Correctives\\r_thigh_CTRLMD_N_ZRotate_n90.dsf",
+    "Daz 3D\\Base Correctives\\r_upperarm_CTRLMD_N_ZRotate_n90.dsf"
+  ],
+  "Cheek Hollow": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_CheekHollow.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_CheekHollow.dsf"
+  ],
+  "Cheek Hollow Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekHollowLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekHollowLeft.dsf"
+  ],
+  "Cheek Hollow Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekHollowRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekHollowRight.dsf"
+  ],
+  "Cheek Inflate Counter Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekInflateCounterLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekInflateCounterLeft.dsf"
+  ],
+  "Cheek Inflate Counter Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekInflateCounterRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekInflateCounterRight.dsf"
+  ],
+  "Cheek Inflate Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekInflateLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekInflateLeft.dsf"
+  ],
+  "Cheek Inflate Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekInflateRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekInflateRight.dsf"
+  ],
+  "Cheek Inner Depth Fix Left": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_CheekInnerDepthFixLeft.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_CheekInnerDepthFixLeft.dsf"
+  ],
+  "Cheek Inner Depth Fix Right": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_CheekInnerDepthFixRight.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_CheekInnerDepthFixRight.dsf"
+  ],
+  "Cheek Puff": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_CheekPuff.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_CheekPuff.dsf"
+  ],
+  "Cheek Puff Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekPuffLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekPuffLeft.dsf"
+  ],
+  "Cheek Puff Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekPuffRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekPuffRight.dsf"
+  ],
+  "Cheek Squint": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_CheekSquint.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_CheekSquint.dsf"
+  ],
+  "Cheek Squint Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekSquintLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekSquintLeft.dsf"
+  ],
+  "Cheek Squint Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_CheekSquintRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_CheekSquintRight.dsf"
+  ],
+  "Chest Volume Fix Left": [
+    "Daz 3D\\Tools\\facs_bs_ChestVolumeFixLeft.dsf"
+  ],
+  "Chest Volume Fix Right": [
+    "Daz 3D\\Tools\\facs_bs_ChestVolumeFixRight.dsf"
+  ],
+  "Developer Tools": [
+    "Daz 3D\\Utilities\\Developer Tools.dsf"
+  ],
+  "Ear Pull Back": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EarPullBack.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EarPullBack.dsf"
+  ],
+  "Ear Pull Back Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EarPullBackLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EarPullBackLeft.dsf"
+  ],
+  "Ear Pull Back Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EarPullBackRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EarPullBackRight.dsf"
+  ],
+  "Eye Blink": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeBlink.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeBlink.dsf"
+  ],
+  "Eye Blink Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeBlinkLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeBlinkLeft.dsf"
+  ],
+  "Eye Blink Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeBlinkRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeBlinkRight.dsf"
+  ],
+  "Eye Corner Tightness Inner Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeCornerTightnessInnerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeCornerTightnessInnerLeft.dsf"
+  ],
+  "Eye Corner Tightness Inner Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeCornerTightnessInnerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeCornerTightnessInnerRight.dsf"
+  ],
+  "Eye Corner Tightness Outer Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeCornerTightnessOuterLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeCornerTightnessOuterLeft.dsf"
+  ],
+  "Eye Corner Tightness Outer Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeCornerTightnessOuterRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeCornerTightnessOuterRight.dsf"
+  ],
+  "Eye Crossed": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeCrossed.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeCrossed.dsf"
+  ],
+  "Eye Full Compression Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeFullCompressionLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeFullCompressionLeft.dsf"
+  ],
+  "Eye Full Compression Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeFullCompressionRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeFullCompressionRight.dsf"
+  ],
+  "Eye Look Automatic": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookAuto.dsf"
+  ],
+  "Eye Look Down Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookDownLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookDownLeft.dsf"
+  ],
+  "Eye Look Down Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookDownRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookDownRight.dsf"
+  ],
+  "Eye Look In Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookInLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookInLeft.dsf"
+  ],
+  "Eye Look In Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookInRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookInRight.dsf"
+  ],
+  "Eye Look Out Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookOutLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookOutLeft.dsf"
+  ],
+  "Eye Look Out Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookOutRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookOutRight.dsf"
+  ],
+  "Eye Look Side-Side": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeLookSide-Side.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookSide-Side.dsf"
+  ],
+  "Eye Look Side-Side Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeLookSide-SideLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookSide-SideLeft.dsf"
+  ],
+  "Eye Look Side-Side Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeLookSide-SideRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookSide-SideRight.dsf"
+  ],
+  "Eye Look Up Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookUpLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookUpLeft.dsf"
+  ],
+  "Eye Look Up Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLookUpRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLookUpRight.dsf"
+  ],
+  "Eye Look Up-Down": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeLookUp-Down.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookUp-Down.dsf"
+  ],
+  "Eye Look Up-Down Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeLookUp-DownLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookUp-DownLeft.dsf"
+  ],
+  "Eye Look Up-Down Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeLookUp-DownRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookUp-DownRight.dsf"
+  ],
+  "Eye Pupils Dilate": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyePupilsDilate.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyePupilsDilate.dsf"
+  ],
+  "Eye Resting Focal Point": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeRestingFocalPoint.dsf"
+  ],
+  "Eye Squint": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeSquint.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeSquint.dsf"
+  ],
+  "Eye Squint Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeSquintLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeSquintLeft.dsf"
+  ],
+  "Eye Squint Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeSquintRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeSquintRight.dsf"
+  ],
+  "Eye Wide": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeWide.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeWide.dsf"
+  ],
+  "Eye Wide Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeWideLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeWideLeft.dsf"
+  ],
+  "Eye Wide Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyeWideRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyeWideRight.dsf"
+  ],
+  "Eyelashes Curl Irregular Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurlIrregularLower.dsf"
+  ],
+  "Eyelashes Curl Irregular Lower Point": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurlIrregularLowerPoint.dsf"
+  ],
+  "Eyelashes Curl Irregular Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurlIrregularUpper.dsf"
+  ],
+  "Eyelashes Curl Irregular Upper Point": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurlIrregularUpperPoint.dsf"
+  ],
+  "Eyelashes Curl Uniform Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurlUniformLower.dsf"
+  ],
+  "Eyelashes Curl Uniform Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurlUniformUpper.dsf"
+  ],
+  "Eyelashes Curvature": [
+    "Daz 3D\\Base\\head_bs_EyelashesCurvature.dsf"
+  ],
+  "Eyelashes Gone Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesGoneLower.dsf"
+  ],
+  "Eyelashes Gone Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesGoneUpper.dsf"
+  ],
+  "Eyelashes Height Uniform Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesHeightUniformLower.dsf"
+  ],
+  "Eyelashes Height Uniform Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesHeightUniformUpper.dsf"
+  ],
+  "Eyelashes Irregular Twist": [
+    "Daz 3D\\Base\\head_bs_EyelashesIrregularTwist.dsf"
+  ],
+  "Eyelashes Large Uniform Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesLargeUniformLower.dsf"
+  ],
+  "Eyelashes Large Uniform Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesLargeUniformUpper.dsf"
+  ],
+  "Eyelashes Layer Seperation Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesLayerSeperationUpper.dsf"
+  ],
+  "Eyelashes Length Irregular Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesLengthIrregularLower.dsf"
+  ],
+  "Eyelashes Length Irregular Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesLengthIrregularUpper.dsf"
+  ],
+  "Eyelashes Length Uniform Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesLengthUniformLower.dsf"
+  ],
+  "Eyelashes Length Uniform Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesLengthUniformUpper.dsf"
+  ],
+  "Eyelashes Natural": [
+    "Daz 3D\\Base\\head_ctrl_EyelashesNatural.dsf"
+  ],
+  "Eyelashes Outer Height Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesOuterHeightUpper.dsf"
+  ],
+  "Eyelashes Root Skew Irregular": [
+    "Daz 3D\\Base\\head_bs_EyelashesRootSkewIrregular.dsf"
+  ],
+  "Eyelashes Root Spread Irregular Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesRootSpreadIrregularLower.dsf"
+  ],
+  "Eyelashes Root Spread Irregular Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesRootSpreadIrregularUpper.dsf"
+  ],
+  "Eyelashes Root Zag": [
+    "Daz 3D\\Base\\head_bs_EyelashesRootZag.dsf"
+  ],
+  "Eyelashes Skew Irregular Lower": [
+    "Daz 3D\\Base\\head_bs_EyelashesSkewIrregularLower.dsf"
+  ],
+  "Eyelashes Skew Irregular Upper": [
+    "Daz 3D\\Base\\head_bs_EyelashesSkewIrregularUpper.dsf"
+  ],
+  "Eyelid Close Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidCloseLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidCloseLowerLeft.dsf"
+  ],
+  "Eyelid Close Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidCloseLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidCloseLowerRight.dsf"
+  ],
+  "Eyelid Close Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyeLidCloseUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyeLidCloseUpperLeft.dsf"
+  ],
+  "Eyelid Close Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidCloseUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidCloseUpperRight.dsf"
+  ],
+  "Eyelid Open Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidOpenLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidOpenLowerLeft.dsf"
+  ],
+  "Eyelid Open Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidOpenLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidOpenLowerRight.dsf"
+  ],
+  "Eyelid Open Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidOpenUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidOpenUpperLeft.dsf"
+  ],
+  "Eyelid Open Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_EyelidOpenUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_EyelidOpenUpperRight.dsf"
+  ],
+  "Eyelid Open-Close Lower": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyelidOpen-CloseLower.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyelidOpen-CloseLower.dsf"
+  ],
+  "Eyelid Open-Close Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyelidOpen-CloseLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyelidOpen-CloseLowerLeft.dsf"
+  ],
+  "Eyelid Open-Close Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyelidOpenCloseLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyelidOpenCloseLowerRight.dsf"
+  ],
+  "Eyelid Open-Close Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyelidOpen-CloseUpper.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyelidOpen-CloseUpper.dsf"
+  ],
+  "Eyelid Open-Close Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyelidOpen-CloseUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyelidOpen-CloseUpperLeft.dsf"
+  ],
+  "Eyelid Open-Close Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_EyelidOpen-CloseUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_EyelidOpen-CloseUpperRight.dsf"
+  ],
+  "FACS Detail Strength": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_ctrl_FACStrength.dsf"
+  ],
+  "FACSDetails_facs_bs_BIU_BOULeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BIU_BOULeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BIU_BOURight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BIU_BOURight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowDownLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowDownLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowDownRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowDownRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowInnerUpLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowInnerUpLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowInnerUpRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowInnerUpRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowOuterUpLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowOuterUpLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowOuterUpRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowOuterUpRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowSqueezeLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowSqueezeLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_BrowSqueezeRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_BrowSqueezeRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_CheekSquintLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_CheekSquintLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_CheekSquintRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_CheekSquintRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_EyeSquintLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_EyeSquintLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_EyeSquintRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_EyeSquintRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_JawChinCompression_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_JawChinCompression_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthFrownLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthFrownLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthFrownRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthFrownRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthPurseLowerLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthPurseLowerLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthPurseLowerRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthPurseLowerRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthPurseUpperLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthPurseUpperLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthPurseUpperRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthPurseUpperRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthShrugLowerLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthShrugLowerLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_MouthShrugLowerRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_MouthShrugLowerRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_NoseSneerLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_NoseSneerLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_NoseSneerRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_NoseSneerRight_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_NoseSneerUpperLeft_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_NoseSneerUpperLeft_HD2.dsf"
+  ],
+  "FACSDetails_facs_bs_NoseSneerUpperRight_HD2": [
+    "Daz 3D\\FACS Details\\FACSDetails_facs_bs_NoseSneerUpperRight_HD2.dsf"
+  ],
+  "Fabrice": [
+    "Daz 3D\\Base Characters 9\\Fabrice_figure_ctrl_Character.dsf"
+  ],
+  "Fabrice Head": [
+    "Daz 3D\\Base Characters 9\\Fabrice_head_bs_head.dsf"
+  ],
+  "Flex Biceps Left": [
+    "Daz 3D\\Base Flexions\\alias_spine4_body_bs_FlexBicepsL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexBicepsL.dsf"
+  ],
+  "Flex Biceps Right": [
+    "Daz 3D\\Base Flexions\\alias_spine4_body_bs_FlexBicepsR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexBicepsR.dsf"
+  ],
+  "Flex Calf Left": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexCalfL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexCalfL.dsf"
+  ],
+  "Flex Calf Right": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexCalfR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexCalfR.dsf"
+  ],
+  "Flex Glute Clench Left": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexGluteClenchL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexGluteClenchL.dsf"
+  ],
+  "Flex Glute Clench Right": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexGluteClenchR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexGluteClenchR.dsf"
+  ],
+  "Flex Hamstring Left": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexHamstringL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexHamstringL.dsf"
+  ],
+  "Flex Hamstring Right": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexHamstringR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexHamstringR.dsf"
+  ],
+  "Flex Quad Left": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexQuadL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexQuadL.dsf"
+  ],
+  "Flex Quad Right": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexQuadR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexQuadR.dsf"
+  ],
+  "Flex Shoulder Upper Back Left": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexShoulderUpperBackL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexShoulderUpperBackL.dsf"
+  ],
+  "Flex Shoulder Upper Back Right": [
+    "Daz 3D\\Base Flexions\\alias_pelvis_body_bs_FlexShoulderUpperBackR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexShoulderUpperBackR.dsf"
+  ],
+  "Flex Triceps Left": [
+    "Daz 3D\\Base Flexions\\alias_spine4_body_bs_FlexTricepsL.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexTricepsL.dsf"
+  ],
+  "Flex Triceps Right": [
+    "Daz 3D\\Base Flexions\\alias_spine4_body_bs_FlexTricepsR.dsf",
+    "Daz 3D\\Base Flexions\\body_bs_FlexTricepsR.dsf"
+  ],
+  "Flexion Automatic Strength": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexionAutoStrength.dsf"
+  ],
+  "Genesis": [
+    "Daz 3D\\Clones\\CloneGenesis.dsf"
+  ],
+  "Hip Bend": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_HipBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_HipBend.dsf"
+  ],
+  "Hip Bend Back": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_HipBendBck.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_HipBendBck.dsf"
+  ],
+  "Hip Bend Forward": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_HipBendFwd.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_HipBendFwd.dsf"
+  ],
+  "Jaw Chin Compression": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawChinCompression.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawChinCompression.dsf"
+  ],
+  "Jaw Clench": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_JawClench.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_JawClench.dsf"
+  ],
+  "Jaw Clench Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawClenchLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawClenchLeft.dsf"
+  ],
+  "Jaw Clench Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawClenchRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawClenchRight.dsf"
+  ],
+  "Jaw Forward": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawForward.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawForward.dsf"
+  ],
+  "Jaw Forward-Recess": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_JawForward-Recess.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_JawForward-Recess.dsf"
+  ],
+  "Jaw Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawLeft.dsf"
+  ],
+  "Jaw Left-Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_JawLeft-Right.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_JawLeft-Right.dsf"
+  ],
+  "Jaw Open": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawOpen.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawOpen.dsf"
+  ],
+  "Jaw Open No Jaw Strength": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_JawOpenStrength_NoJaw.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_JawOpenStrength_NoJaw.dsf"
+  ],
+  "Jaw Open Wide": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawOpenWide.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawOpenWide.dsf"
+  ],
+  "Jaw Recess": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawRecess.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawRecess.dsf"
+  ],
+  "Jaw Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_JawRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_JawRight.dsf"
+  ],
+  "Kat": [
+    "Daz 3D\\Base Characters 9\\Kat_figure_ctrl_Character.dsf"
+  ],
+  "Kat Head": [
+    "Daz 3D\\Base Characters 9\\Kat_head_bs_Head.dsf"
+  ],
+  "Knees Up": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_KneesUp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_KneesUp.dsf"
+  ],
+  "Knees Up Left": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_KneesUpLeft.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_KneesUpLeft.dsf"
+  ],
+  "Knees Up Right": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_KneesUpRight.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_KneesUpRight.dsf"
+  ],
+  "Laura": [
+    "Daz 3D\\Base Characters 9\\Laura_figure_ctrl_Character.dsf"
+  ],
+  "Laura Head": [
+    "Daz 3D\\Base Characters 9\\Laura_head_bs_Head.dsf"
+  ],
+  "Left Big Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lBigToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lBigToeBend.dsf"
+  ],
+  "Left Fingers Fist": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lFingersFist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFingersFist.dsf"
+  ],
+  "Left Fingers Grasp": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lFingersGrasp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFingersGrasp.dsf"
+  ],
+  "Left Fingers In-Out": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lFingersInOut.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFingersInOut.dsf"
+  ],
+  "Left Foot Heeled Shoe": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lFootHeeledShoe.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFootHeeledShoe.dsf"
+  ],
+  "Left Foot Roll": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lFootRoll.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFootRoll.dsf"
+  ],
+  "Left Foot Tip Toes": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lFootTipToes.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFootTipToes.dsf"
+  ],
+  "Left Foot Twist": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lFootTwist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lFootTwist.dsf"
+  ],
+  "Left Hand Chop": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lHandChop.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lHandChop.dsf"
+  ],
+  "Left Hand Fist": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lHandFist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lHandFist.dsf"
+  ],
+  "Left Hand Grasp": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lHandGrasp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lHandGrasp.dsf"
+  ],
+  "Left Hand Relax": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lHandRelax.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lHandRelax.dsf"
+  ],
+  "Left Hand Spread": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lHandSpread.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lHandSpread.dsf"
+  ],
+  "Left Index Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lIndexBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lIndexBend.dsf"
+  ],
+  "Left Index Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lIndexToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lIndexToeBend.dsf"
+  ],
+  "Left Mid Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lMidBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lMidBend.dsf"
+  ],
+  "Left Mid Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lMidToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lMidToeBend.dsf"
+  ],
+  "Left Pinky Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lPinkyBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lPinkyBend.dsf"
+  ],
+  "Left Pinky Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lPinkyToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lPinkyToeBend.dsf"
+  ],
+  "Left Ring Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lRingBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lRingBend.dsf"
+  ],
+  "Left Ring Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lRingToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lRingToeBend.dsf"
+  ],
+  "Left Thumb Bend": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lThumbBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lThumbBend.dsf"
+  ],
+  "Left Thumb Fist": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lThumbFist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lThumbFist.dsf"
+  ],
+  "Left Thumb Grasp": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lThumbGrasp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lThumbGrasp.dsf"
+  ],
+  "Left Thumb In-Out": [
+    "Daz 3D\\Base Pose\\alias_l_hand_body_ctrl_lThumbInOut.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lThumbInOut.dsf"
+  ],
+  "Left Toes Fan Down": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lToesFanDown.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lToesFanDown.dsf"
+  ],
+  "Left Toes Small Curl": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lToesSmallCurl.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lToesSmallCurl.dsf"
+  ],
+  "Left Toes Spread": [
+    "Daz 3D\\Base Pose\\alias_l_foot_body_ctrl_lToesSpread.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_lToesSpread.dsf"
+  ],
+  "Legs Spread": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_LegsSpread.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_LegsSpread.dsf"
+  ],
+  "Legs Spread Left": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_LegsSpreadLeft.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_LegsSpreadLeft.dsf"
+  ],
+  "Legs Spread Right": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_LegsSpreadRight.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_LegsSpreadRight.dsf"
+  ],
+  "Load Head Splitter": [
+    "Daz 3D\\Utilities\\LoadHeadSplit.dsf"
+  ],
+  "Matt": [
+    "Daz 3D\\Base Characters 9\\Matt_figure_ctrl_Character.dsf"
+  ],
+  "Matt Head": [
+    "Daz 3D\\Base Characters 9\\Matt_head_bs_Head.dsf"
+  ],
+  "Mouth Back Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthBackLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthBackLowerLeft.dsf"
+  ],
+  "Mouth Back Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthBackLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthBackLowerRight.dsf"
+  ],
+  "Mouth Back Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthBackUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthBackUpperLeft.dsf"
+  ],
+  "Mouth Back Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthBackUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthBackUpperRight.dsf"
+  ],
+  "Mouth Cavity Fit Back": [
+    "Daz 3D\\Base\\head_bs_MouthCavityFitBack.dsf"
+  ],
+  "Mouth Cavity Fit Front": [
+    "Daz 3D\\Base\\head_bs_MouthCavityFitFront.dsf"
+  ],
+  "Mouth Close": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthClose.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthClose.dsf"
+  ],
+  "Mouth Close Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCloseLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCloseLowerLeft.dsf"
+  ],
+  "Mouth Close Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCloseLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCloseLowerRight.dsf"
+  ],
+  "Mouth Close Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCloseUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCloseUpperLeft.dsf"
+  ],
+  "Mouth Close Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCloseUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCloseUpperRight.dsf"
+  ],
+  "Mouth Compress": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthCompress.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthCompress.dsf"
+  ],
+  "Mouth Compress Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCompressLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCompressLowerLeft.dsf"
+  ],
+  "Mouth Compress Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCompressLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCompressLowerRight.dsf"
+  ],
+  "Mouth Compress Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCompressUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCompressUpperLeft.dsf"
+  ],
+  "Mouth Compress Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCompressUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCompressUpperRight.dsf"
+  ],
+  "Mouth Corner Gap Left": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthCornerGapLeft.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthCornerGapLeft.dsf"
+  ],
+  "Mouth Corner Gap Right": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthCornerGapRight.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthCornerGapRight.dsf"
+  ],
+  "Mouth Corner Move Forward-Back Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerMoveFwd-BackLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerMoveFwd-BackLeft.dsf"
+  ],
+  "Mouth Corner Move Forward-Back Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerMoveFwd-BackRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerMoveFwd-BackRight.dsf"
+  ],
+  "Mouth Corner Move Side-Side Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerMoveSide-SideLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerMoveSide-SideLeft.dsf"
+  ],
+  "Mouth Corner Move Side-Side Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerMoveSide-SideRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerMoveSide-SideRight.dsf"
+  ],
+  "Mouth Corner Move Up-Down Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerMoveUp-DownLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerMoveUp-DownLeft.dsf"
+  ],
+  "Mouth Corner Move Up-Down Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerMoveUp-DownRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerMoveUp-DownRight.dsf"
+  ],
+  "Mouth Corner Tightness Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerTightnessLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerTightnessLowerLeft.dsf"
+  ],
+  "Mouth Corner Tightness Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerTightnessLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerTightnessLowerRight.dsf"
+  ],
+  "Mouth Corner Tightness Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerTightnessUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerTightnessUpperLeft.dsf"
+  ],
+  "Mouth Corner Tightness Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthCornerTightnessUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthCornerTightnessUpperRight.dsf"
+  ],
+  "Mouth Dimple": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthDimple.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthDimple.dsf"
+  ],
+  "Mouth Dimple Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthDimpleLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthDimpleLeft.dsf"
+  ],
+  "Mouth Dimple Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthDimpleRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthDimpleRight.dsf"
+  ],
+  "Mouth Forward Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthForwardLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthForwardLowerLeft.dsf"
+  ],
+  "Mouth Forward Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthForwardLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthForwardLowerRight.dsf"
+  ],
+  "Mouth Forward Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthForwardUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthForwardUpperLeft.dsf"
+  ],
+  "Mouth Forward Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthForwardUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthForwardUpperRight.dsf"
+  ],
+  "Mouth Forward-Back": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthForward-Back.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthForward-Back.dsf"
+  ],
+  "Mouth Forward-Back Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthForward-BackLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthForward-BackLowerLeft.dsf"
+  ],
+  "Mouth Forward-Back Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthForward-BackLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthForward-BackLowerRight.dsf"
+  ],
+  "Mouth Forward-Back Middle Lower": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthForward-BackMiddleLower.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthForward-BackMiddleLower.dsf"
+  ],
+  "Mouth Forward-Back Middle Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthForward-BackMiddleUpper.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthForward-BackMiddleUpper.dsf"
+  ],
+  "Mouth Forward-Back Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthForward-BackUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthForward-BackUpperLeft.dsf"
+  ],
+  "Mouth Forward-Back Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthForward-BackUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthForward-BackUpperRight.dsf"
+  ],
+  "Mouth Frown": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthFrown.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthFrown.dsf"
+  ],
+  "Mouth Frown Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthFrownLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthFrownLeft.dsf"
+  ],
+  "Mouth Frown Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthFrownRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthFrownRight.dsf"
+  ],
+  "Mouth Funnel": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthFunnel.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthFunnel.dsf"
+  ],
+  "Mouth Funnel Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthFunnelLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthFunnelLowerLeft.dsf"
+  ],
+  "Mouth Funnel Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthFunnelLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthFunnelLowerRight.dsf"
+  ],
+  "Mouth Funnel Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthFunnelUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthFunnelUpperLeft.dsf"
+  ],
+  "Mouth Funnel Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthFunnelUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthFunnelUpperRight.dsf"
+  ],
+  "Mouth Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLeft.dsf"
+  ],
+  "Mouth Left-Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthLeft-Right.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthLeft-Right.dsf"
+  ],
+  "Mouth Lips Cat": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthLipsCat.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLipsCat.dsf"
+  ],
+  "Mouth Lips Part": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_MouthLipsPart.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_MouthLipsPart.dsf"
+  ],
+  "Mouth Lips Part Center": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthLipsPartCenter.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLipsPartCenter.dsf"
+  ],
+  "Mouth Lips Part Left": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthLipsPartLeft.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLipsPartLeft.dsf"
+  ],
+  "Mouth Lips Part Right": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthLipsPartRight.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLipsPartRight.dsf"
+  ],
+  "Mouth Lips Side-Side Lower": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLipsSide-SideLower.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLipsSide-SideLower.dsf"
+  ],
+  "Mouth Lips Side-Side Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLipsSide-SideUpper.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLipsSide-SideUpper.dsf"
+  ],
+  "Mouth Lips Volume Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLipsVolumeLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLipsVolumeLowerLeft.dsf"
+  ],
+  "Mouth Lips Volume Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLipsVolumeLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLipsVolumeLowerRight.dsf"
+  ],
+  "Mouth Lips Volume Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLipsVolumeUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLipsVolumeUpperLeft.dsf"
+  ],
+  "Mouth Lips Volume Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLipsVolumeUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLipsVolumeUpperRight.dsf"
+  ],
+  "Mouth Lips Warble": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_MouthLipsWarble.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_MouthLipsWarble.dsf"
+  ],
+  "Mouth Lips Warble Left": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthLipsWarbleLeft.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLipsWarbleLeft.dsf"
+  ],
+  "Mouth Lips Warble Right": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthLipsWarbleRight.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLipsWarbleRight.dsf"
+  ],
+  "Mouth Lower Down": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthLowerDown.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthLowerDown.dsf"
+  ],
+  "Mouth Lower Down Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLowerDownLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLowerDownLeft.dsf"
+  ],
+  "Mouth Lower Down Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthLowerDownRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthLowerDownRight.dsf"
+  ],
+  "Mouth Press": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthPress.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthPress.dsf"
+  ],
+  "Mouth Press Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthPressLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthPressLeft.dsf"
+  ],
+  "Mouth Press Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPressLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPressLowerLeft.dsf"
+  ],
+  "Mouth Press Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPressLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPressLowerRight.dsf"
+  ],
+  "Mouth Press Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthPressRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthPressRight.dsf"
+  ],
+  "Mouth Press Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPressUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPressUpperLeft.dsf"
+  ],
+  "Mouth Press Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPressUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPressUpperRight.dsf"
+  ],
+  "Mouth Pucker": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthPucker.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthPucker.dsf"
+  ],
+  "Mouth Purse": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthPurse.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthPurse.dsf"
+  ],
+  "Mouth Purse Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPurseLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPurseLowerLeft.dsf"
+  ],
+  "Mouth Purse Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPurseLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPurseLowerRight.dsf"
+  ],
+  "Mouth Purse Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPurseUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPurseUpperLeft.dsf"
+  ],
+  "Mouth Purse Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthPurseUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthPurseUpperRight.dsf"
+  ],
+  "Mouth Realism": [
+    "Daz 3D\\Base\\head_bs_MouthRealism_HD3.dsf"
+  ],
+  "Mouth Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthRight.dsf"
+  ],
+  "Mouth Roll Lower": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthRollLower.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthRollLower.dsf"
+  ],
+  "Mouth Roll Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthRollLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthRollLowerLeft.dsf"
+  ],
+  "Mouth Roll Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthRollLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthRollLowerRight.dsf"
+  ],
+  "Mouth Roll Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthRollUpper.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthRollUpper.dsf"
+  ],
+  "Mouth Roll Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthRollUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthRollUpperLeft.dsf"
+  ],
+  "Mouth Roll Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthRollUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthRollUpperRight.dsf"
+  ],
+  "Mouth Shrug Lower": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthShrugLower.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthShrugLower.dsf"
+  ],
+  "Mouth Shrug Lower Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthShrugLowerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthShrugLowerLeft.dsf"
+  ],
+  "Mouth Shrug Lower Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthShrugLowerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthShrugLowerRight.dsf"
+  ],
+  "Mouth Shrug Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthShrugUpper.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthShrugUpper.dsf"
+  ],
+  "Mouth Shrug Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthShrugUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthShrugUpperLeft.dsf"
+  ],
+  "Mouth Shrug Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthShrugUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthShrugUpperRight.dsf"
+  ],
+  "Mouth Smile": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthSmile.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthSmile.dsf"
+  ],
+  "Mouth Smile Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthSmileLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthSmileLeft.dsf"
+  ],
+  "Mouth Smile Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthSmileRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthSmileRight.dsf"
+  ],
+  "Mouth Smile Widen": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthSmileWiden.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthSmileWiden.dsf"
+  ],
+  "Mouth Smile Widen Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthSmileWidenLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthSmileWidenLeft.dsf"
+  ],
+  "Mouth Smile Widen Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthSmileWidenRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthSmileWidenRight.dsf"
+  ],
+  "Mouth Sticky Control Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthStickyControlLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthStickyControlLeft.dsf"
+  ],
+  "Mouth Sticky Control Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthStickyControlRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthStickyControlRight.dsf"
+  ],
+  "Mouth Sticky Lower Center": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyLowerCenter.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyLowerCenter.dsf"
+  ],
+  "Mouth Sticky Lower Inner Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyLowerInnerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyLowerInnerLeft.dsf"
+  ],
+  "Mouth Sticky Lower Inner Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyLowerInnerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyLowerInnerRight.dsf"
+  ],
+  "Mouth Sticky Lower Outer Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyLowerOuterLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyLowerOuterLeft.dsf"
+  ],
+  "Mouth Sticky Lower Outer Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyLowerOuterRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyLowerOuterRight.dsf"
+  ],
+  "Mouth Sticky Power": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthStickyPower.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthStickyPower.dsf"
+  ],
+  "Mouth Sticky Upper Center": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyUpperCenter.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyUpperCenter.dsf"
+  ],
+  "Mouth Sticky Upper Inner Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyUpperInnerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyUpperInnerLeft.dsf"
+  ],
+  "Mouth Sticky Upper Inner Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyUpperInnerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyUpperInnerRight.dsf"
+  ],
+  "Mouth Sticky Upper Outer Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyUpperOuterLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyUpperOuterLeft.dsf"
+  ],
+  "Mouth Sticky Upper Outer Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStickyUpperOuterRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStickyUpperOuterRight.dsf"
+  ],
+  "Mouth Stretch": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthStretch.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthStretch.dsf"
+  ],
+  "Mouth Stretch Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStretchLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStretchLeft.dsf"
+  ],
+  "Mouth Stretch Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthStretchRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthStretchRight.dsf"
+  ],
+  "Mouth Up-Down": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthUp-Down.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthUp-Down.dsf"
+  ],
+  "Mouth Up-Down Middle Lower": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthUp-DownMiddleLower.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthUp-DownMiddleLower.dsf"
+  ],
+  "Mouth Up-Down Middle Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthUp-DownMiddleUpper.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthUp-DownMiddleUpper.dsf"
+  ],
+  "Mouth Upper Up": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_MouthUpperUp.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_MouthUpperUp.dsf"
+  ],
+  "Mouth Upper Up Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthUpperUpLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthUpperUpLeft.dsf"
+  ],
+  "Mouth Upper Up Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_MouthUpperUpRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_MouthUpperUpRight.dsf"
+  ],
+  "Mouth Widen": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_MouthWiden.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_MouthWiden.dsf"
+  ],
+  "Mouth Widen Left": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthWidenLeft.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthWidenLeft.dsf"
+  ],
+  "Mouth Widen Right": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_bs_MouthWidenRight.dsf",
+    "Daz 3D\\FACS Plus\\facs_bs_MouthWidenRight.dsf"
+  ],
+  "Nasal Compress": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NasalCompress.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NasalCompress.dsf"
+  ],
+  "Nasal Compress Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalCompressLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalCompressLeft.dsf"
+  ],
+  "Nasal Compress Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalCompressRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalCompressRight.dsf"
+  ],
+  "Nasal Crease Flex": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NasalCreaseFlex.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NasalCreaseFlex.dsf"
+  ],
+  "Nasal Crease Flex Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalCreaseFlexLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalCreaseFlexLeft.dsf"
+  ],
+  "Nasal Crease Flex Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalCreaseFlexRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalCreaseFlexRight.dsf"
+  ],
+  "Nasal Flare": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NasalFlare.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NasalFlare.dsf"
+  ],
+  "Nasal Flare Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalFlareLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalFlareLeft.dsf"
+  ],
+  "Nasal Flare Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalFlareRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalFlareRight.dsf"
+  ],
+  "Nasal Stretch": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NasalStretch.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NasalStretch.dsf"
+  ],
+  "Nasal Stretch Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalStretchLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalStretchLeft.dsf"
+  ],
+  "Nasal Stretch Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NasalStretchRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NasalStretchRight.dsf"
+  ],
+  "Navel HD": [
+    "Daz 3D\\Base\\body_bs_Navel_HD3.dsf"
+  ],
+  "Neck Flex": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NeckFlex.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NeckFlex.dsf"
+  ],
+  "Neck Flex Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NeckFlexLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NeckFlexLeft.dsf"
+  ],
+  "Neck Flex Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NeckFlexRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NeckFlexRight.dsf"
+  ],
+  "Neck Larynx Up": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NeckLarynxUp.dsf",
+    "Daz 3D\\FACS\\facs_bs_NeckLarynxUp.dsf"
+  ],
+  "Neck Mastoid Flex Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NeckMastoidFlexLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NeckMastoidFlexLeft.dsf"
+  ],
+  "Neck Mastoid Flex Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NeckMastoidFlexRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NeckMastoidFlexRight.dsf"
+  ],
+  "Neck Swallow": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NeckSwallow.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NeckSwallow.dsf"
+  ],
+  "Neck Under Chin Flex": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NeckUnderChinFlex.dsf",
+    "Daz 3D\\FACS\\facs_bs_NeckUnderChinFlex.dsf"
+  ],
+  "Neck-Head Bend": [
+    "Daz 3D\\Base Pose\\alias_head_body_ctrl_NeckHeadBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_NeckHeadBend.dsf"
+  ],
+  "Neck-Head Side-Side": [
+    "Daz 3D\\Base Pose\\alias_head_body_ctrl_NeckHeadSide-Side.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_NeckHeadSide-Side.dsf"
+  ],
+  "Neck-Head Twist": [
+    "Daz 3D\\Base Pose\\alias_head_body_ctrl_NeckHeadTwist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_NeckHeadTwist.dsf"
+  ],
+  "Nipples Feminine HD": [
+    "Daz 3D\\Base\\body_bs_NipplesFeminine_HD3.dsf"
+  ],
+  "Nipples Masculine HD": [
+    "Daz 3D\\Base\\body_bs_NipplesMasculine_HD3.dsf"
+  ],
+  "Nipples Tips Feminine Large HD": [
+    "Daz 3D\\Base\\body_bs_NipplesTipsFeminineLarge_HD3.dsf"
+  ],
+  "Nipples Tips Masculine Large HD": [
+    "Daz 3D\\Base\\body_bs_NipplesTipsMasculineLarge_HD3.dsf"
+  ],
+  "Nose Sneer": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NoseSneer.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NoseSneer.dsf"
+  ],
+  "Nose Sneer Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NoseSneerLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NoseSneerLeft.dsf"
+  ],
+  "Nose Sneer Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NoseSneerRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NoseSneerRight.dsf"
+  ],
+  "Nose Sneer Upper": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_NoseSneerUpper.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_NoseSneerUpper.dsf"
+  ],
+  "Nose Sneer Upper Left": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NoseSneerUpperLeft.dsf",
+    "Daz 3D\\FACS\\facs_bs_NoseSneerUpperLeft.dsf"
+  ],
+  "Nose Sneer Upper Right": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_NoseSneerUpperRight.dsf",
+    "Daz 3D\\FACS\\facs_bs_NoseSneerUpperRight.dsf"
+  ],
+  "PoseDetails_body_cbs_foot_x45n_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_foot_x45n_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_foot_x45n_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_foot_x45n_r_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_foot_x65p_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_foot_x65p_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_foot_x65p_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_foot_x65p_r_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_hand_z70n_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_hand_z70n_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_hand_z70p_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_hand_z70p_r_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_hand_z80n_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_hand_z80n_r_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_hand_z80p_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_hand_z80p_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_metatarals_x15n_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_metatarals_x15n_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_metatarals_x15n_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_metatarals_x15n_r_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_toes_x40p_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_toes_x40p_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_toes_x40p_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_toes_x40p_r_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_toes_x60n_l_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_toes_x60n_l_HD3.dsf"
+  ],
+  "PoseDetails_body_cbs_toes_x60n_r_HD3": [
+    "Daz 3D\\Base Pose Details\\PoseDetails_body_cbs_toes_x60n_r_HD3.dsf"
+  ],
+  "Preview Follower Template": [
+    "Daz 3D\\Utilities\\Preview Clothing Template.dsf"
+  ],
+  "Proportion Arms Length": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionArmsLength.dsf"
+  ],
+  "Proportion Chest Depth": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionChestDepth.dsf"
+  ],
+  "Proportion Chest Size": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionChestSize_scl.dsf"
+  ],
+  "Proportion Chest Width": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionChestWidth.dsf"
+  ],
+  "Proportion Fingers Length": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionFingersLength.dsf"
+  ],
+  "Proportion Foot Length": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionFootLength.dsf"
+  ],
+  "Proportion Foot Size": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionFootSize.dsf"
+  ],
+  "Proportion Foot Size Left": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionFootSizeL_scl.dsf"
+  ],
+  "Proportion Foot Size Right": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionFootSizeR_scl.dsf"
+  ],
+  "Proportion Hand Size": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionHandSize.dsf"
+  ],
+  "Proportion Hand Size Left": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionHandSizeL_scl.dsf"
+  ],
+  "Proportion Hand Size Right": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionHandSizeR_scl.dsf"
+  ],
+  "Proportion Head Size": [
+    "Daz 3D\\Base Proportion\\head_ctrl_ProportionHeadSize_scl.dsf"
+  ],
+  "Proportion Legs Length": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionLegsLength.dsf"
+  ],
+  "Proportion Neck Length": [
+    "Daz 3D\\Base Proportion\\head_bs_ProportionNeckLength.dsf"
+  ],
+  "Proportion Palm Size": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionPalmSize_scl.dsf"
+  ],
+  "Proportion Shoulder Width": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionShoulderWidth.dsf"
+  ],
+  "Proportion Toes Length": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionToesLength.dsf"
+  ],
+  "Proportion Torso Length": [
+    "Daz 3D\\Base Proportion\\body_bs_ProportionTorsoLength.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine1_x35p": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine1_x35p.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine1_z15n_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine1_z15n_l.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine1_z15p_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine1_z15p_r.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine2_x40p": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine2_x40p.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine2_z24n_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine2_z24n_l.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine2_z24p_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine2_z24p_r.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine3_x35p": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine3_x35p.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine3_z20n_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine3_z20n_l.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_spine3_z20p_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_spine3_z20p_r.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_thigh_z90n_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_thigh_z90n_r.dsf"
+  ],
+  "ProportionSmallerBO_body_cbs_thigh_z90p_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmallerBO_body_cbs_thigh_z90p_l.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine1_x35p": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine1_x35p.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine1_z15n_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine1_z15n_l.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine1_z15p_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine1_z15p_r.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine2_x40p": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine2_x40p.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine2_z24n_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine2_z24n_l.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine2_z24p_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine2_z24p_r.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine3_x35p": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine3_x35p.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine3_z20n_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine3_z20n_l.dsf"
+  ],
+  "ProportionSmaller_body_cbs_spine3_z20p_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_spine3_z20p_r.dsf"
+  ],
+  "ProportionSmaller_body_cbs_thigh_z90n_r": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_thigh_z90n_r.dsf"
+  ],
+  "ProportionSmaller_body_cbs_thigh_z90p_l": [
+    "Daz 3D\\Base Proportion\\ProportionSmaller_body_cbs_thigh_z90p_l.dsf"
+  ],
+  "Right Big Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rBigToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rBigToeBend.dsf"
+  ],
+  "Right Fingers Fist": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rFingersFist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFingersFist.dsf"
+  ],
+  "Right Fingers Grasp": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rFingersGrasp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFingersGrasp.dsf"
+  ],
+  "Right Fingers In-Out": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rFingersInOut.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFingersInOut.dsf"
+  ],
+  "Right Foot Heeled Shoe": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rFootHeeledShoe.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFootHeeledShoe.dsf"
+  ],
+  "Right Foot Roll": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rFootRoll.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFootRoll.dsf"
+  ],
+  "Right Foot Tip Toes": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rFootTipToes.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFootTipToes.dsf"
+  ],
+  "Right Foot Twist": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rFootTwist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rFootTwist.dsf"
+  ],
+  "Right Hand Chop": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rHandChop.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rHandChop.dsf"
+  ],
+  "Right Hand Fist": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rHandFist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rHandFist.dsf"
+  ],
+  "Right Hand Grasp": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rHandGrasp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rHandGrasp.dsf"
+  ],
+  "Right Hand Relax": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rHandRelax.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rHandRelax.dsf"
+  ],
+  "Right Hand Spread": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rHandSpread.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rHandSpread.dsf"
+  ],
+  "Right Index Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rIndexBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rIndexBend.dsf"
+  ],
+  "Right Index Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rIndexToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rIndexToeBend.dsf"
+  ],
+  "Right Mid Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rMidBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rMidBend.dsf"
+  ],
+  "Right Mid Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rMidToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rMidToeBend.dsf"
+  ],
+  "Right Pinky Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rPinkyBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rPinkyBend.dsf"
+  ],
+  "Right Pinky Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rPinkyToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rPinkyToeBend.dsf"
+  ],
+  "Right Ring Finger Bend": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rRingBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rRingBend.dsf"
+  ],
+  "Right Ring Toe Bend": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rRingToeBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rRingToeBend.dsf"
+  ],
+  "Right Thumb Bend": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rThumbBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rThumbBend.dsf"
+  ],
+  "Right Thumb Fist": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rThumbFist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rThumbFist.dsf"
+  ],
+  "Right Thumb Grasp": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rThumbGrasp.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rThumbGrasp.dsf"
+  ],
+  "Right Thumb In-Out": [
+    "Daz 3D\\Base Pose\\alias_r_hand_body_ctrl_rThumbInOut.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rThumbInOut.dsf"
+  ],
+  "Right Toes Fan Down": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rToesFanDown.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rToesFanDown.dsf"
+  ],
+  "Right Toes Small Curl": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rToesSmallCurl.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rToesSmallCurl.dsf"
+  ],
+  "Right Toes Spread": [
+    "Daz 3D\\Base Pose\\alias_r_foot_body_ctrl_rToesSpread.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_rToesSpread.dsf"
+  ],
+  "Shoulders Front-Back": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ShldrsFrntBck.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ShldrsFrntBck.dsf"
+  ],
+  "Shoulders Shrug": [
+    "Daz 3D\\Base Pose\\alias_spine4_body_ctrl_ShouldersShrug.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_ShouldersShrug.dsf"
+  ],
+  "Teeth Lower Forward-Back": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_TeethLowerForward-Back.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_TeethLowerForward-Back.dsf"
+  ],
+  "Teeth Lower Side-Side": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_TeethLowerSide-Side.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_TeethLowerSide-Side.dsf"
+  ],
+  "Teeth Lower Up-Down": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_TeethLowerUp-Down.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_TeethLowerUp-Down.dsf"
+  ],
+  "Teeth Upper Forward-Back": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_TeethUpperForward-Back.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_TeethUpperForward-Back.dsf"
+  ],
+  "Teeth Upper Side-Side": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_TeethUpperSide-Side.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_TeethUpperSide-Side.dsf"
+  ],
+  "Teeth Upper Up-Down": [
+    "Daz 3D\\FACS Plus\\alias_head_facs_ctrl_TeethUpperUp-Down.dsf",
+    "Daz 3D\\FACS Plus\\facs_ctrl_TeethUpperUp-Down.dsf"
+  ],
+  "Tongue In": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_TongueIn.dsf",
+    "Daz 3D\\FACS\\facs_bs_TongueIn.dsf"
+  ],
+  "Tongue Left": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_TongueLeft.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_TongueLeft.dsf"
+  ],
+  "Tongue Narrow": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_TongueNarrow.dsf",
+    "Daz 3D\\FACS\\facs_bs_TongueNarrow.dsf"
+  ],
+  "Tongue Out": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_TongueOut.dsf",
+    "Daz 3D\\FACS\\facs_bs_TongueOut.dsf"
+  ],
+  "Tongue Right": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_TongueRight.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_TongueRight.dsf"
+  ],
+  "Tongue Roll": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_TongueRoll.dsf",
+    "Daz 3D\\FACS\\facs_bs_TongueRoll.dsf"
+  ],
+  "Tongue Tip Bend": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_TongueTipBend.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_TongueTipBend.dsf"
+  ],
+  "Tongue Tip Narrow": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_TongueTipNarrow.dsf",
+    "Daz 3D\\FACS\\facs_bs_TongueTipNarrow.dsf"
+  ],
+  "Tongue Tip Wide": [
+    "Daz 3D\\FACS\\alias_head_facs_bs_TongueTipWide.dsf",
+    "Daz 3D\\FACS\\facs_bs_TongueTipWide.dsf"
+  ],
+  "Tongue Twist": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_TongueTwist.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_TongueTwist.dsf"
+  ],
+  "Tongue Up": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_TongueUp.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_TongueUp.dsf"
+  ],
+  "Toon Eyelashes Rim Offset": [
+    "Daz 3D\\Toon Eyelashes\\head_bs_ToonEyelashesRimOffset.dsf"
+  ],
+  "Toon Iris Depth Left": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisDepthLeft.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisDepthLeft.dsf"
+  ],
+  "Toon Iris Depth Right": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisDepthRight.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisDepthRight.dsf"
+  ],
+  "Toon Iris Dilate": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisDilate.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisDilate.dsf"
+  ],
+  "Toon Iris Highlight Depth Left": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightDepthLeft.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightDepthLeft.dsf"
+  ],
+  "Toon Iris Highlight Depth Right": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightDepthRight.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightDepthRight.dsf"
+  ],
+  "Toon Iris Highlight Lag Strength": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightLagStr.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightLagStr.dsf"
+  ],
+  "Toon Iris Highlight Rotate Lower": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightRotateLower.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightRotateLower.dsf"
+  ],
+  "Toon Iris Highlight Rotate Upper": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightRotateUpper.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightRotateUpper.dsf"
+  ],
+  "Toon Iris Highlight Side-Side": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightSide-Side.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightSide-Side.dsf"
+  ],
+  "Toon Iris Highlight Size Lower": [
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightSizeLower.dsf"
+  ],
+  "Toon Iris Highlight Size Upper": [
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightSizeUpper.dsf"
+  ],
+  "Toon Iris Highlight Spread": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisHighlightSpread.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightSpread.dsf"
+  ],
+  "Toon Iris Highlight Stretch Lower": [
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightStretchLower.dsf"
+  ],
+  "Toon Iris Highlight Stretch Upper": [
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisHighlightStretchUpper.dsf"
+  ],
+  "Toon Iris Link Power": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisLinkPower.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisLinkPower.dsf"
+  ],
+  "Toon Iris Oval": [
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisOval.dsf"
+  ],
+  "Toon Iris Stretch": [
+    "Daz 3D\\Toon Iris\\alias_head_head_ctrl_ToonIrisStretch.dsf",
+    "Daz 3D\\Toon Iris\\head_ctrl_ToonIrisStretch.dsf"
+  ],
+  "Toon Teeth Canines Lower": [
+    "Daz 3D\\Base Anime\\BaseAnime_head_bs_ToonTeethCaninesLower.dsf"
+  ],
+  "Toon Teeth Canines Upper": [
+    "Daz 3D\\Base Anime\\BaseAnime_head_bs_ToonTeethCaninesUpper.dsf"
+  ],
+  "Toon Teeth Fill Lower": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_bs_ToonTeethFillLower.dsf",
+    "Daz 3D\\Base Anime FACS\\alias_head_BaseAnime_facs_bs_ToonTeethFillLower.dsf"
+  ],
+  "Toon Teeth Fill Upper": [
+    "Daz 3D\\Base Anime FACS\\BaseAnime_facs_bs_ToonTeethFillUpper.dsf",
+    "Daz 3D\\Base Anime FACS\\alias_head_BaseAnime_facs_bs_ToonTeethFillUpper.dsf"
+  ],
+  "ToonShellOffset": [
+    "Daz 3D\\Base Anime\\ToonShellOffset.dsf"
+  ],
+  "Torso Slump": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_TorsoSlump.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_TorsoSlump.dsf"
+  ],
+  "Ty Head": [
+    "Daz 3D\\Base Characters 9\\Ty_head_bs_Head.dsf"
+  ],
+  "UV Prep Pose": [
+    "Daz 3D\\Utilities\\LoadUVPrepPose.dsf"
+  ],
+  "Vis AA": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vAA.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vAA.dsf"
+  ],
+  "Vis EE": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vEE.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vEE.dsf"
+  ],
+  "Vis EH": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vEH.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vEH.dsf"
+  ],
+  "Vis ER": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vER.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vER.dsf"
+  ],
+  "Vis F": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vF.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vF.dsf"
+  ],
+  "Vis IH": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vIH.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vIH.dsf"
+  ],
+  "Vis IY": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vIY.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vIY.dsf"
+  ],
+  "Vis K": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vK.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vK.dsf"
+  ],
+  "Vis L": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vL.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vL.dsf"
+  ],
+  "Vis M": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vM.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vM.dsf"
+  ],
+  "Vis OW": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vOW.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vOW.dsf"
+  ],
+  "Vis S": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vS.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vS.dsf"
+  ],
+  "Vis SH": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vSH.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vSH.dsf"
+  ],
+  "Vis T": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vT.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vT.dsf"
+  ],
+  "Vis TH": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vTH.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vTH.dsf"
+  ],
+  "Vis UW": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vUW.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vUW.dsf"
+  ],
+  "Vis W": [
+    "Daz 3D\\FACS\\alias_head_facs_ctrl_vW.dsf",
+    "Daz 3D\\FACS\\facs_ctrl_vW.dsf"
+  ],
+  "Waist Bend": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_WaistBend.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_WaistBend.dsf"
+  ],
+  "Waist Side-Side": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_WaistSide.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_WaistSide.dsf"
+  ],
+  "Waist Twist": [
+    "Daz 3D\\Base Pose\\alias_pelvis_body_ctrl_WaistTwist.dsf",
+    "Daz 3D\\Base Pose\\body_ctrl_WaistTwist.dsf"
+  ],
+  "body_cbs_foot_x45n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_foot_x45n_l.dsf"
+  ],
+  "body_cbs_foot_x45n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_foot_x45n_r.dsf"
+  ],
+  "body_cbs_foot_x65p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_foot_x65p_l.dsf"
+  ],
+  "body_cbs_foot_x65p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_foot_x65p_r.dsf"
+  ],
+  "body_cbs_foot_z45n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_foot_z45n_l.dsf"
+  ],
+  "body_cbs_foot_z45p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_foot_z45p_r.dsf"
+  ],
+  "body_cbs_forearm_y135n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_forearm_y135n_l.dsf"
+  ],
+  "body_cbs_forearm_y135p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_forearm_y135p_r.dsf"
+  ],
+  "body_cbs_forearm_y75n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_forearm_y75n_l.dsf"
+  ],
+  "body_cbs_forearm_y75p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_forearm_y75p_r.dsf"
+  ],
+  "body_cbs_hand_y28n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_hand_y28n_l.dsf"
+  ],
+  "body_cbs_hand_y28p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_hand_y28p_r.dsf"
+  ],
+  "body_cbs_hand_z70n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_hand_z70n_l.dsf"
+  ],
+  "body_cbs_hand_z70p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_hand_z70p_r.dsf"
+  ],
+  "body_cbs_hand_z80n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_hand_z80n_r.dsf"
+  ],
+  "body_cbs_hand_z80p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_hand_z80p_l.dsf"
+  ],
+  "body_cbs_head_x25p": [
+    "Daz 3D\\Base Correctives\\body_cbs_head_x25p.dsf"
+  ],
+  "body_cbs_head_x30n": [
+    "Daz 3D\\Base Correctives\\body_cbs_head_x30n.dsf"
+  ],
+  "body_cbs_index1_z90n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_index1_z90n_l.dsf"
+  ],
+  "body_cbs_index1_z90p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_index1_z90p_r.dsf"
+  ],
+  "body_cbs_index2_z105n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_index2_z105n_l.dsf"
+  ],
+  "body_cbs_index2_z105p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_index2_z105p_r.dsf"
+  ],
+  "body_cbs_index3_z90n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_index3_z90n_l.dsf"
+  ],
+  "body_cbs_index3_z90p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_index3_z90p_r.dsf"
+  ],
+  "body_cbs_mid1_z95n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_mid1_z95n_l.dsf"
+  ],
+  "body_cbs_mid1_z95p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_mid1_z95p_r.dsf"
+  ],
+  "body_cbs_mid2_z105n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_mid2_z105n_l.dsf"
+  ],
+  "body_cbs_mid2_z105p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_mid2_z105p_r.dsf"
+  ],
+  "body_cbs_mid3_z90n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_mid3_z90n_l.dsf"
+  ],
+  "body_cbs_mid3_z90p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_mid3_z90p_r.dsf"
+  ],
+  "body_cbs_neck1_x25n": [
+    "Daz 3D\\Base Correctives\\body_cbs_neck1_x25n.dsf"
+  ],
+  "body_cbs_neck1_x40p": [
+    "Daz 3D\\Base Correctives\\body_cbs_neck1_x40p.dsf"
+  ],
+  "body_cbs_neck1_y22n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_neck1_y22n_r.dsf"
+  ],
+  "body_cbs_neck1_y22p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_neck1_y22p_l.dsf"
+  ],
+  "body_cbs_neck1_z40n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_neck1_z40n_l.dsf"
+  ],
+  "body_cbs_neck1_z40p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_neck1_z40p_r.dsf"
+  ],
+  "body_cbs_pelvis_x25n": [
+    "Daz 3D\\Base Correctives\\body_cbs_pelvis_x25n.dsf"
+  ],
+  "body_cbs_pelvis_x25p": [
+    "Daz 3D\\Base Correctives\\body_cbs_pelvis_x25p.dsf"
+  ],
+  "body_cbs_pinky1_z95n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_pinky1_z95n_l.dsf"
+  ],
+  "body_cbs_pinky1_z95p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_pinky1_z95p_r.dsf"
+  ],
+  "body_cbs_pinky2_z105n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_pinky2_z105n_l.dsf"
+  ],
+  "body_cbs_pinky2_z105p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_pinky2_z105p_r.dsf"
+  ],
+  "body_cbs_pinky3_z90n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_pinky3_z90n_l.dsf"
+  ],
+  "body_cbs_pinky3_z90p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_pinky3_z90p_r.dsf"
+  ],
+  "body_cbs_ring1_z95n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_ring1_z95n_l.dsf"
+  ],
+  "body_cbs_ring1_z95p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_ring1_z95p_r.dsf"
+  ],
+  "body_cbs_ring2_z105n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_ring2_z105n_l.dsf"
+  ],
+  "body_cbs_ring2_z105p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_ring2_z105p_r.dsf"
+  ],
+  "body_cbs_ring3_z90n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_ring3_z90n_l.dsf"
+  ],
+  "body_cbs_ring3_z90p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_ring3_z90p_r.dsf"
+  ],
+  "body_cbs_shin_x155p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_shin_x155p_l.dsf"
+  ],
+  "body_cbs_shin_x155p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_shin_x155p_r.dsf"
+  ],
+  "body_cbs_shin_x90p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_shin_x90p_l.dsf"
+  ],
+  "body_cbs_shin_x90p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_shin_x90p_r.dsf"
+  ],
+  "body_cbs_shoulder_x30n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_shoulder_x30n_l.dsf"
+  ],
+  "body_cbs_shoulder_x30n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_shoulder_x30n_r.dsf"
+  ],
+  "body_cbs_shoulder_x30p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_shoulder_x30p_l.dsf"
+  ],
+  "body_cbs_shoulder_x30p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_shoulder_x30p_r.dsf"
+  ],
+  "body_cbs_shoulder_z55n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_shoulder_z55n_r.dsf"
+  ],
+  "body_cbs_shoulder_z55p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_shoulder_z55p_l.dsf"
+  ],
+  "body_cbs_spine1_x35p": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine1_x35p.dsf"
+  ],
+  "body_cbs_spine1_z15n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine1_z15n_l.dsf"
+  ],
+  "body_cbs_spine1_z15p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine1_z15p_r.dsf"
+  ],
+  "body_cbs_spine2_x40p": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine2_x40p.dsf"
+  ],
+  "body_cbs_spine2_z24n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine2_z24n_l.dsf"
+  ],
+  "body_cbs_spine2_z24p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine2_z24p_r.dsf"
+  ],
+  "body_cbs_spine3_x35p": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine3_x35p.dsf"
+  ],
+  "body_cbs_spine3_z20n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine3_z20n_l.dsf"
+  ],
+  "body_cbs_spine3_z20p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_spine3_z20p_r.dsf"
+  ],
+  "body_cbs_thigh_x115n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x115n_l.dsf"
+  ],
+  "body_cbs_thigh_x115n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x115n_r.dsf"
+  ],
+  "body_cbs_thigh_x115n_z90n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x115n_z90n_r.dsf"
+  ],
+  "body_cbs_thigh_x115n_z90p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x115n_z90p_l.dsf"
+  ],
+  "body_cbs_thigh_x35p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x35p_l.dsf"
+  ],
+  "body_cbs_thigh_x35p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x35p_r.dsf"
+  ],
+  "body_cbs_thigh_x90n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x90n_l.dsf"
+  ],
+  "body_cbs_thigh_x90n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_x90n_r.dsf"
+  ],
+  "body_cbs_thigh_z90n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_z90n_r.dsf"
+  ],
+  "body_cbs_thigh_z90p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thigh_z90p_l.dsf"
+  ],
+  "body_cbs_thumb1_y40n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb1_y40n_r.dsf"
+  ],
+  "body_cbs_thumb1_y40p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb1_y40p_l.dsf"
+  ],
+  "body_cbs_thumb1_z20n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb1_z20n_r.dsf"
+  ],
+  "body_cbs_thumb1_z20p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb1_z20p_l.dsf"
+  ],
+  "body_cbs_thumb2_y65n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb2_y65n_r.dsf"
+  ],
+  "body_cbs_thumb2_y65p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb2_y65p_l.dsf"
+  ],
+  "body_cbs_thumb3_y90n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb3_y90n_r.dsf"
+  ],
+  "body_cbs_thumb3_y90p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_thumb3_y90p_l.dsf"
+  ],
+  "body_cbs_toes_x40p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_toes_x40p_l.dsf"
+  ],
+  "body_cbs_toes_x40p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_toes_x40p_r.dsf"
+  ],
+  "body_cbs_toes_x60n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_toes_x60n_l.dsf"
+  ],
+  "body_cbs_toes_x60n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_toes_x60n_r.dsf"
+  ],
+  "body_cbs_upperarm_x95n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_x95n_l.dsf"
+  ],
+  "body_cbs_upperarm_x95n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_x95n_r.dsf"
+  ],
+  "body_cbs_upperarm_y110n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_y110n_l.dsf"
+  ],
+  "body_cbs_upperarm_y110n_z40n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_y110n_z40n_l.dsf"
+  ],
+  "body_cbs_upperarm_y110n_z90p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_y110n_z90p_l.dsf"
+  ],
+  "body_cbs_upperarm_y110p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_y110p_r.dsf"
+  ],
+  "body_cbs_upperarm_y110p_z40p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_y110p_z40p_r.dsf"
+  ],
+  "body_cbs_upperarm_y110p_z90n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_y110p_z90n_r.dsf"
+  ],
+  "body_cbs_upperarm_z40n_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_z40n_l.dsf"
+  ],
+  "body_cbs_upperarm_z40p_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_z40p_r.dsf"
+  ],
+  "body_cbs_upperarm_z90n_r": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_z90n_r.dsf"
+  ],
+  "body_cbs_upperarm_z90p_l": [
+    "Daz 3D\\Base Correctives\\body_cbs_upperarm_z90p_l.dsf"
+  ],
+  "body_ctrl_ArmsDownLeft": [
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsDownLeft.dsf"
+  ],
+  "body_ctrl_ArmsDownRight": [
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsDownRight.dsf"
+  ],
+  "body_ctrl_ArmsUpLeft": [
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsUpLeft.dsf"
+  ],
+  "body_ctrl_ArmsUpRight": [
+    "Daz 3D\\Base Pose\\body_ctrl_ArmsUpRight.dsf"
+  ],
+  "body_ctrl_FlexBicepsL": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexBicepsL.dsf"
+  ],
+  "body_ctrl_FlexBicepsR": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexBicepsR.dsf"
+  ],
+  "body_ctrl_FlexBiceps_TwistL": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexBiceps_TwistL.dsf"
+  ],
+  "body_ctrl_FlexBiceps_TwistR": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexBiceps_TwistR.dsf"
+  ],
+  "body_ctrl_FlexCalfL": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexCalfL.dsf"
+  ],
+  "body_ctrl_FlexCalfR": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexCalfR.dsf"
+  ],
+  "body_ctrl_FlexHamstringL": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexHamstringL.dsf"
+  ],
+  "body_ctrl_FlexHamstringR": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexHamstringR.dsf"
+  ],
+  "body_ctrl_FlexShoulderUpperBackL": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexShoulderUpperBackL.dsf"
+  ],
+  "body_ctrl_FlexShoulderUpperBackR": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexShoulderUpperBackR.dsf"
+  ],
+  "body_ctrl_FlexTricepsL": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexTricepsL.dsf"
+  ],
+  "body_ctrl_FlexTricepsR": [
+    "Daz 3D\\Base Flexions\\body_ctrl_FlexTricepsR.dsf"
+  ],
+  "body_ctrl_ProportionHeightScaleNeg": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionHeightScaleNeg.dsf"
+  ],
+  "body_ctrl_ProportionHeightScalePos": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionHeightScalePos.dsf"
+  ],
+  "body_ctrl_ProportionLargerScale": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionLargerScale.dsf"
+  ],
+  "body_ctrl_ProportionSmallerScale": [
+    "Daz 3D\\Base Proportion\\body_ctrl_ProportionSmallerScale.dsf"
+  ],
+  "body_ctrl_lFingersIn": [
+    "Daz 3D\\Base Pose\\body_ctrl_lFingersIn.dsf"
+  ],
+  "body_ctrl_lFingersOut": [
+    "Daz 3D\\Base Pose\\body_ctrl_lFingersOut.dsf"
+  ],
+  "body_ctrl_pecmovement_l": [
+    "Daz 3D\\Base Correctives\\body_ctrl_pecmovement_l.dsf"
+  ],
+  "body_ctrl_pecmovement_r": [
+    "Daz 3D\\Base Correctives\\body_ctrl_pecmovement_r.dsf"
+  ],
+  "body_ctrl_rFingersIn": [
+    "Daz 3D\\Base Pose\\body_ctrl_rFingersIn.dsf"
+  ],
+  "body_ctrl_rFingersOut": [
+    "Daz 3D\\Base Pose\\body_ctrl_rFingersOut.dsf"
+  ],
+  "facs_bs_EyeBlinkCrescentLeft": [
+    "Daz 3D\\FACS Plus\\facs_bs_EyeBlinkCrescentLeft.dsf"
+  ],
+  "facs_bs_EyeBlinkCrescentRight": [
+    "Daz 3D\\FACS Plus\\facs_bs_EyeBlinkCrescentRight.dsf"
+  ],
+  "facs_bs_JO_MF_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_JO_MF_NoJaw.dsf"
+  ],
+  "facs_bs_JO_ML_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_JO_ML_NoJaw.dsf"
+  ],
+  "facs_bs_JO_MR_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_JO_MR_NoJaw.dsf"
+  ],
+  "facs_bs_JawOpenCounter": [
+    "Daz 3D\\FACS Plus\\facs_bs_JawOpenCounter.dsf"
+  ],
+  "facs_bs_JawOpen_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_JawOpen_NoJaw.dsf"
+  ],
+  "facs_bs_MouthCloseLowerLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthCloseLowerLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthCloseLowerRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthCloseLowerRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthCloseUpperLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthCloseUpperLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthCloseUpperRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthCloseUpperRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthDimpleLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthDimpleLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthDimpleRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthDimpleRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthLowerDownLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLowerDownLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthLowerDownRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthLowerDownRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthPressLowerLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthPressLowerLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthPressLowerRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthPressLowerRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthRollLowerLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthRollLowerLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthRollLowerRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthRollLowerRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthShrugLowerLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthShrugLowerLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthShrugLowerRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthShrugLowerRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthShrugUpperLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthShrugUpperLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthShrugUpperRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthShrugUpperRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthSmileLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthSmileLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthSmileRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthSmileRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthStretchLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthStretchLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthStretchRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthStretchRight_NoJaw.dsf"
+  ],
+  "facs_bs_MouthUpperUpLeft_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthUpperUpLeft_NoJaw.dsf"
+  ],
+  "facs_bs_MouthUpperUpRight_NoJaw": [
+    "Daz 3D\\FACS Plus\\facs_bs_MouthUpperUpRight_NoJaw.dsf"
+  ],
+  "facs_cbs_BIUL_BDL": [
+    "Daz 3D\\FACS\\facs_cbs_BIUL_BDL.dsf"
+  ],
+  "facs_cbs_BIUR_BDR": [
+    "Daz 3D\\FACS\\facs_cbs_BIUR_BDR.dsf"
+  ],
+  "facs_cbs_EBL_BIUL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_BIUL.dsf"
+  ],
+  "facs_cbs_EBL_BOUL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_BOUL.dsf"
+  ],
+  "facs_cbs_EBL_CSL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_CSL.dsf"
+  ],
+  "facs_cbs_EBL_ELIL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_ELIL.dsf"
+  ],
+  "facs_cbs_EBL_ELOL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_ELOL.dsf"
+  ],
+  "facs_cbs_EBL_ESL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_ESL.dsf"
+  ],
+  "facs_cbs_EBL_NSL": [
+    "Daz 3D\\FACS\\facs_cbs_EBL_NSL.dsf"
+  ],
+  "facs_cbs_EBR_BIUR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_BIUR.dsf"
+  ],
+  "facs_cbs_EBR_BOUR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_BOUR.dsf"
+  ],
+  "facs_cbs_EBR_CSR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_CSR.dsf"
+  ],
+  "facs_cbs_EBR_ELIR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_ELIR.dsf"
+  ],
+  "facs_cbs_EBR_ELOR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_ELOR.dsf"
+  ],
+  "facs_cbs_EBR_ESR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_ESR.dsf"
+  ],
+  "facs_cbs_EBR_NSR": [
+    "Daz 3D\\FACS\\facs_cbs_EBR_NSR.dsf"
+  ],
+  "facs_cbs_EyeFullCompressionLeft": [
+    "Daz 3D\\FACS\\facs_cbs_EyeFullCompressionLeft.dsf"
+  ],
+  "facs_cbs_EyeFullCompressionRight": [
+    "Daz 3D\\FACS\\facs_cbs_EyeFullCompressionRight.dsf"
+  ],
+  "facs_cbs_JO_MF": [
+    "Daz 3D\\FACS\\facs_cbs_JO_MF.dsf"
+  ],
+  "facs_cbs_JO_ML": [
+    "Daz 3D\\FACS\\facs_cbs_JO_ML.dsf"
+  ],
+  "facs_cbs_JO_MR": [
+    "Daz 3D\\FACS\\facs_cbs_JO_MR.dsf"
+  ],
+  "facs_cbs_MP_CPL": [
+    "Daz 3D\\FACS\\facs_cbs_MP_CPL.dsf"
+  ],
+  "facs_cbs_MP_CPR": [
+    "Daz 3D\\FACS\\facs_cbs_MP_CPR.dsf"
+  ],
+  "facs_cbs_MP_MC": [
+    "Daz 3D\\FACS\\facs_cbs_MP_MC.dsf"
+  ],
+  "facs_cbs_MP_MF": [
+    "Daz 3D\\FACS\\facs_cbs_MP_MF.dsf"
+  ],
+  "facs_ctrl_EyeLookDownLeft": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookDownLeft.dsf"
+  ],
+  "facs_ctrl_EyeLookDownRight": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookDownRight.dsf"
+  ],
+  "facs_ctrl_EyeLookInLeft": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookInLeft.dsf"
+  ],
+  "facs_ctrl_EyeLookInRight": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookInRight.dsf"
+  ],
+  "facs_ctrl_EyeLookOutLeft": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookOutLeft.dsf"
+  ],
+  "facs_ctrl_EyeLookOutRight": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookOutRight.dsf"
+  ],
+  "facs_ctrl_EyeLookUpLeft": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookUpLeft.dsf"
+  ],
+  "facs_ctrl_EyeLookUpRight": [
+    "Daz 3D\\FACS\\facs_ctrl_EyeLookUpRight.dsf"
+  ],
+  "head_cbs_AsymmetryEyelidsLowerRelaxLeft": [
+    "Daz 3D\\Head Asymmetry\\head_cbs_AsymmetryEyelidsLowerRelaxLeft.dsf"
+  ],
+  "head_cbs_AsymmetryEyelidsLowerRelaxRight": [
+    "Daz 3D\\Head Asymmetry\\head_cbs_AsymmetryEyelidsLowerRelaxRight.dsf"
+  ],
+  "head_cbs_AsymmetryEyelidsUpperRelaxLeft": [
+    "Daz 3D\\Head Asymmetry\\head_cbs_AsymmetryEyelidsUpperRelaxLeft.dsf"
+  ],
+  "head_cbs_AsymmetryEyelidsUpperRelaxRight": [
+    "Daz 3D\\Head Asymmetry\\head_cbs_AsymmetryEyelidsUpperRelaxRight.dsf"
+  ],
+  "powerpose_ctrl_BareTeeth": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_BareTeeth.dsf"
+  ],
+  "powerpose_ctrl_BrowOuterUp": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_BrowOuterUp.dsf"
+  ],
+  "powerpose_ctrl_BrowUp-Down": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_BrowUp-Down.dsf"
+  ],
+  "powerpose_ctrl_BrowUp-DownL": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_BrowUp-DownL.dsf"
+  ],
+  "powerpose_ctrl_BrowUp-DownR": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_BrowUp-DownR.dsf"
+  ],
+  "powerpose_ctrl_CheeksPuff-Hollow": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_CheeksPuff-Hollow.dsf"
+  ],
+  "powerpose_ctrl_CornerForward-Back": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_CornerForward-Back.dsf"
+  ],
+  "powerpose_ctrl_CornerUp-Down": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_CornerUp-Down.dsf"
+  ],
+  "powerpose_ctrl_EyesSquint-Widen": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_EyesSquint-Widen.dsf"
+  ],
+  "powerpose_ctrl_EyesSquint-WidenL": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_EyesSquint-WidenL.dsf"
+  ],
+  "powerpose_ctrl_EyesSquint-WidenR": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_EyesSquint-WidenR.dsf"
+  ],
+  "powerpose_ctrl_LipsClose": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_LipsClose.dsf"
+  ],
+  "powerpose_ctrl_LipsPucker-Press": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_LipsPucker-Press.dsf"
+  ],
+  "powerpose_ctrl_NoseSneer": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_NoseSneer.dsf"
+  ],
+  "powerpose_ctrl_Wide-Narrow": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_Wide-Narrow.dsf"
+  ],
+  "powerpose_ctrl_Wide-NarrowL": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_Wide-NarrowL.dsf"
+  ],
+  "powerpose_ctrl_Wide-NarrowR": [
+    "Daz 3D\\PowerPose\\powerpose_ctrl_Wide-NarrowR.dsf"
+  ]
+}

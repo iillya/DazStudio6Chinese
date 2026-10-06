@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "dazstudio6.ico": "icon/dazstudio6.ico",
+    "DazStudio6ChineseHook.dll": "build/out/DazStudio6ChineseHook.dll",
+    "DazStudio6ChineseLauncher.exe": "build/out/DazStudio6ChineseLauncher.exe",
+    "translations/dictionary_ui_zh.json": "source/translations/dictionary_ui_zh.json",
+    "translations/dictionary_qm_zh.json": "source/translations/dictionary_qm_zh.json"
+  },
+  "id": "DazStudio6Chinese"
+}

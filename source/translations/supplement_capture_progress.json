@@ -1,0 +1,18 @@
+{
+  "Clearing the scene...": "正在清空场景...",
+  "Click here to cancel the current operation": "点击此处取消当前操作",
+  "Click here to enter \"What's This?\" mode, for interactive help": "点击此处进入“这是什么？”交互式帮助模式",
+  "Click here to toggle between showing more/less information": "点击此处切换显示更多或更少信息",
+  "Click to minimize the application interface": "点击将应用程序界面最小化",
+  "Constraints": "约束",
+  "Deleting objects...": "正在删除对象...",
+  "General/Transforms/Rotation": "常规/变换/旋转",
+  "General/Transforms/Translation": "常规/变换/位移",
+  "Left Arm": "左臂",
+  "Loaded file: ChineseDemo.duf": "已加载文件：ChineseDemo.duf",
+  "Right Arm": "右臂",
+  "Shows progress of the operation being tracked at this depth": "显示当前层级所跟踪操作的进度",
+  "The amount of time that has transpired since the progress tracking operation began": "自开始跟踪操作进度以来已用的时间",
+  "Undo Zoom Camera": "撤销摄像机缩放",
+  "Undo Zoom Camera (Ctrl+Z)": "撤销摄像机缩放（Ctrl+Z）"
+}

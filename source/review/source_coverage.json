@@ -1,0 +1,877 @@
+{
+  "scope": "All inventory origins, including nested plugin DLLs. Remaining binary candidates include API names, code, diagnostics, product names and untranslated UI; they are not a count of missing UI labels.",
+  "sources": {
+    "DAZStudio.exe": {
+      "translated_literals": 5,
+      "unclassified_candidates": 152
+    },
+    "DzCore.dll": {
+      "translated_literals": 4381,
+      "unclassified_candidates": 29990
+    },
+    "docs\\DAZ Studio\\DAZStudioHelp.dsx": {
+      "translated_literals": 24,
+      "unclassified_candidates": 1
+    },
+    "docs\\Plugins\\LayeredImageEditor\\LayeredImageEditor.dsx": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "docs\\helpindex.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 1
+    },
+    "docs\\links.dsx": {
+      "translated_literals": 9,
+      "unclassified_candidates": 0
+    },
+    "plugins\\DzDrawStyles\\dsp_dzdrawstyles.dll": {
+      "translated_literals": 15,
+      "unclassified_candidates": 129
+    },
+    "plugins\\PowerPose\\dsp_dzpowerpose.dll": {
+      "translated_literals": 390,
+      "unclassified_candidates": 1091
+    },
+    "plugins\\dsp_dazscriptide.dll": {
+      "translated_literals": 327,
+      "unclassified_candidates": 724
+    },
+    "plugins\\dsp_dzaichatpane.dll": {
+      "translated_literals": 35,
+      "unclassified_candidates": 123
+    },
+    "plugins\\dsp_dzalignace.dll": {
+      "translated_literals": 53,
+      "unclassified_candidates": 144
+    },
+    "plugins\\dsp_dzassetiofilters.dll": {
+      "translated_literals": 339,
+      "unclassified_candidates": 862
+    },
+    "plugins\\dsp_dzautofit.dll": {
+      "translated_literals": 5,
+      "unclassified_candidates": 68
+    },
+    "plugins\\dsp_dzbrycebridge.dll": {
+      "translated_literals": 20,
+      "unclassified_candidates": 117
+    },
+    "plugins\\dsp_dzbvh.dll": {
+      "translated_literals": 40,
+      "unclassified_candidates": 200
+    },
+    "plugins\\dsp_dzcomponents.dll": {
+      "translated_literals": 113,
+      "unclassified_candidates": 488
+    },
+    "plugins\\dsp_dzcontentlibrarypane.dll": {
+      "translated_literals": 243,
+      "unclassified_candidates": 496
+    },
+    "plugins\\dsp_dzcr2exporter.dll": {
+      "translated_literals": 150,
+      "unclassified_candidates": 659
+    },
+    "plugins\\dsp_dzcustomizedlg.dll": {
+      "translated_literals": 372,
+      "unclassified_candidates": 1659
+    },
+    "plugins\\dsp_dzdformeditor.dll": {
+      "translated_literals": 294,
+      "unclassified_candidates": 707
+    },
+    "plugins\\dsp_dzdynamics.dll": {
+      "translated_literals": 460,
+      "unclassified_candidates": 3530
+    },
+    "plugins\\dsp_dzeasyloader.dll": {
+      "translated_literals": 10,
+      "unclassified_candidates": 134
+    },
+    "plugins\\dsp_dzexpexporter.dll": {
+      "translated_literals": 76,
+      "unclassified_candidates": 397
+    },
+    "plugins\\dsp_dzfacetransfer.dll": {
+      "translated_literals": 322,
+      "unclassified_candidates": 965
+    },
+    "plugins\\dsp_dzfacetransfer2.dll": {
+      "translated_literals": 9,
+      "unclassified_candidates": 89
+    },
+    "plugins\\dsp_dzfbxexporter.dll": {
+      "translated_literals": 408,
+      "unclassified_candidates": 998
+    },
+    "plugins\\dsp_dzfbximporter.dll": {
+      "translated_literals": 48,
+      "unclassified_candidates": 193
+    },
+    "plugins\\dsp_dzfiguresetup.dll": {
+      "translated_literals": 408,
+      "unclassified_candidates": 853
+    },
+    "plugins\\dsp_dzfilamentdrawstyle.dll": {
+      "translated_literals": 373,
+      "unclassified_candidates": 838
+    },
+    "plugins\\dsp_dzgeometryeditortool.dll": {
+      "translated_literals": 355,
+      "unclassified_candidates": 700
+    },
+    "plugins\\dsp_dzhexagonbridge.dll": {
+      "translated_literals": 77,
+      "unclassified_candidates": 174
+    },
+    "plugins\\dsp_dzimageio.dll": {
+      "translated_literals": 14,
+      "unclassified_candidates": 84
+    },
+    "plugins\\dsp_dzirayrenderer.dll": {
+      "translated_literals": 1024,
+      "unclassified_candidates": 3751
+    },
+    "plugins\\dsp_dzjointeditor.dll": {
+      "translated_literals": 242,
+      "unclassified_candidates": 584
+    },
+    "plugins\\dsp_dzlayerededitor.dll": {
+      "translated_literals": 80,
+      "unclassified_candidates": 178
+    },
+    "plugins\\dsp_dzlayerfilter.dll": {
+      "translated_literals": 240,
+      "unclassified_candidates": 605
+    },
+    "plugins\\dsp_dzmaptransfer.dll": {
+      "translated_literals": 40,
+      "unclassified_candidates": 171
+    },
+    "plugins\\dsp_dzmorphfollower.dll": {
+      "translated_literals": 13,
+      "unclassified_candidates": 88
+    },
+    "plugins\\dsp_dzmorphloader.dll": {
+      "translated_literals": 67,
+      "unclassified_candidates": 197
+    },
+    "plugins\\dsp_dzmorphloaderpro.dll": {
+      "translated_literals": 58,
+      "unclassified_candidates": 128
+    },
+    "plugins\\dsp_dzobjexporter.dll": {
+      "translated_literals": 25,
+      "unclassified_candidates": 174
+    },
+    "plugins\\dsp_dzprimitives.dll": {
+      "translated_literals": 49,
+      "unclassified_candidates": 238
+    },
+    "plugins\\dsp_dzpropertyhierarchyeditor.dll": {
+      "translated_literals": 111,
+      "unclassified_candidates": 226
+    },
+    "plugins\\dsp_dzpuppeteer.dll": {
+      "translated_literals": 294,
+      "unclassified_candidates": 744
+    },
+    "plugins\\dsp_dzpz3importer.dll": {
+      "translated_literals": 218,
+      "unclassified_candidates": 748
+    },
+    "plugins\\dsp_dzrenderlibrary.dll": {
+      "translated_literals": 37,
+      "unclassified_candidates": 146
+    },
+    "plugins\\dsp_dzsavefilters.dll": {
+      "translated_literals": 358,
+      "unclassified_candidates": 917
+    },
+    "plugins\\dsp_dzscriptedsteps.dll": {
+      "translated_literals": 190,
+      "unclassified_candidates": 1015
+    },
+    "plugins\\dsp_dzshadermixerbase.dll": {
+      "translated_literals": 1487,
+      "unclassified_candidates": 9122
+    },
+    "plugins\\dsp_dzshadermixergui.dll": {
+      "translated_literals": 416,
+      "unclassified_candidates": 933
+    },
+    "plugins\\dsp_dzsmartcontentpane.dll": {
+      "translated_literals": 59,
+      "unclassified_candidates": 230
+    },
+    "plugins\\dsp_dzspotrendertool.dll": {
+      "translated_literals": 21,
+      "unclassified_candidates": 146
+    },
+    "plugins\\dsp_dzstrandbasedhaireditor.dll": {
+      "translated_literals": 439,
+      "unclassified_candidates": 2320
+    },
+    "plugins\\dsp_dztextureatlas.dll": {
+      "translated_literals": 97,
+      "unclassified_candidates": 239
+    },
+    "plugins\\dsp_dztimeline.dll": {
+      "translated_literals": 191,
+      "unclassified_candidates": 456
+    },
+    "plugins\\dsp_dztransferutility.dll": {
+      "translated_literals": 11,
+      "unclassified_candidates": 116
+    },
+    "plugins\\dsp_dzweightmapbrush.dll": {
+      "translated_literals": 375,
+      "unclassified_candidates": 606
+    },
+    "plugins\\dsp_sdk_sceneinfopane.dll": {
+      "translated_literals": 17,
+      "unclassified_candidates": 39
+    },
+    "resources\\Lesson Strips\\Common\\Interactive.dsa": {
+      "translated_literals": 24,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\Common\\Popup.dsa": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\2\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\3\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\4\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\5\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\6\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\7\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\8\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\I - View Controls\\9\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\II - View Selection\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\II - View Selection\\2\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\II - View Selection\\3\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\2\\Popup.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\3\\Popup.ui": {
+      "translated_literals": 9,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\4\\Popup.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\5\\Popup.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\6\\Popup.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\I - User Interface (UI)\\I - Viewport\\III - Draw Styles\\7\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\I - Finding Your Content\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\I - Finding Your Content\\2\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\I - Finding Your Content\\3\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\I - Finding Your Content\\4\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\I - Finding Your Content\\5\\Popup.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\I - Finding Your Content\\6\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\II - Loading Your Content\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\II - Loading Your Content\\2\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\II - Loading Your Content\\3\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\II - Loading Your Content\\4\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\II - Content\\II - Loading Your Content\\5\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\2\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\3\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\4\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\5\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\6\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\7\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\III - Registration\\II - Registering Plug-ins\\8\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\1\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\2\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\3\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\4\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\5\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\6\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\Lesson Strips\\General\\IV - Premier\\I - Introduction\\7\\Popup.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\Common\\GuidePage.dsa": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\Common\\PanePage.dsa": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzAssociatedAssetsView\\Default.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzCamerasPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 2
+    },
+    "resources\\guide pages\\DzCamerasPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 2
+    },
+    "resources\\guide pages\\DzDrawSettingsPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzFaceTransferPane\\Default2\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzFaceTransferPane\\Default\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzFaceTransferPane\\Generate2\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzFaceTransferPane\\Generate\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzFaceTransferPane\\Save2\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzFaceTransferPane\\Save\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\guide pages\\DzInstallPane\\Products\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzLightsPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 2
+    },
+    "resources\\guide pages\\DzLightsPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 2
+    },
+    "resources\\guide pages\\DzParametersPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzPosingPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzPosingPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzPowerPosePane\\Default\\GuidePage.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzProductAssetsView\\Default.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzRenderSettingsPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzRenderSettingsPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzShapingPane\\Editor Simple\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 3
+    },
+    "resources\\guide pages\\DzShapingPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzShapingPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzSimulationSettingsPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzSimulationSettingsPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzSmartContentPane\\Files\\GuidePage.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 2
+    },
+    "resources\\guide pages\\DzSmartContentPane\\Products\\GuidePage.ui": {
+      "translated_literals": 7,
+      "unclassified_candidates": 2
+    },
+    "resources\\guide pages\\DzSurfacesPane\\Editor\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\guide pages\\DzSurfacesPane\\Presets\\GuidePage.ui": {
+      "translated_literals": 6,
+      "unclassified_candidates": 1
+    },
+    "resources\\layouts\\3D Bridge.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\Avatar Builder.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\City Limits Lite.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\City Limits.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\DCC\\3ds Max.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\DCC\\Blender.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\DCC\\Maya.dsx": {
+      "translated_literals": 4,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\DCC\\Unity.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\DCC\\Unreal.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\Full Service [Beta].dsx": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\Hollywood Blvd.dsx": {
+      "translated_literals": 4,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\Open Road.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\layouts\\Self Serve.dsx": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\menus\\Default Advanced.dsx": {
+      "translated_literals": 83,
+      "unclassified_candidates": 0
+    },
+    "resources\\menus\\Default Simple.dsx": {
+      "translated_literals": 19,
+      "unclassified_candidates": 0
+    },
+    "resources\\stores\\default.dsa": {
+      "translated_literals": 12,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\Common\\Back.dsa": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\Common\\Next.dsa": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\Common\\PanePage.dsa": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\Common\\TipPage.dsa": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzCamerasPane\\Editor\\TipPage.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 2
+    },
+    "resources\\tip pages\\DzCamerasPane\\Presets\\TipPage.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 2
+    },
+    "resources\\tip pages\\DzContentLibraryPane\\Manage\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzDrawSettingsPane\\Advanced\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzDrawSettingsPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzEnvironmentPane\\Default\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzFaceTransferPane\\Generate2\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzFaceTransferPane\\Generate\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzFaceTransferPane\\Save2\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzFaceTransferPane\\Save\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzHierarchyPane\\Info\\TipPage.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzHierarchyPane\\Outline\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzInstallPane\\Products\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzLightsPane\\Editor\\TipPage.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 2
+    },
+    "resources\\tip pages\\DzLightsPane\\Presets\\TipPage.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 2
+    },
+    "resources\\tip pages\\DzParametersPane\\Default\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzParametersPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzPosingPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzPosingPane\\Presets\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzPowerPosePane\\Default\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderLibraryPane\\Manage\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Advanced\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Bridge\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Canvases\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Hardware\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Presets\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzRenderSettingsPane\\Queue\\TipPage.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzSceneInfoPane\\Info\\TipPage.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzShapingPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzShapingPane\\Modifiers\\TipPage.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzShapingPane\\Presets\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSimulationSettingsPane\\Advanced\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSimulationSettingsPane\\Default\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSimulationSettingsPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSimulationSettingsPane\\Editor\\Tips\\DzDForceEngine\\Tip 1.dsa": {
+      "translated_literals": 34,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzSimulationSettingsPane\\Manage\\TipPage.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\tip pages\\DzSimulationSettingsPane\\Presets\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSmartContentPane\\Files\\TipPage.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 2
+    },
+    "resources\\tip pages\\DzSmartContentPane\\Products\\TipPage.ui": {
+      "translated_literals": 4,
+      "unclassified_candidates": 2
+    },
+    "resources\\tip pages\\DzSurfacesPane\\Editor\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSurfacesPane\\Presets\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\DzSurfacesPane\\Shader Baker\\TipPage.ui": {
+      "translated_literals": 3,
+      "unclassified_candidates": 1
+    },
+    "resources\\tip pages\\Template\\Default\\TipPage.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\Avatar Builder.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\City Limits Lite.dsx": {
+      "translated_literals": 1,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\City Limits.dsx": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\DCC\\3ds Max.dsx": {
+      "translated_literals": 6,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\DCC\\Blender.dsx": {
+      "translated_literals": 6,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\DCC\\Maya.dsx": {
+      "translated_literals": 12,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\DCC\\Unity.dsx": {
+      "translated_literals": 6,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\DCC\\Unreal.dsx": {
+      "translated_literals": 7,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\Full Service [Beta].dsx": {
+      "translated_literals": 12,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\Hollywood Blvd.dsx": {
+      "translated_literals": 7,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\Open Road.dsx": {
+      "translated_literals": 2,
+      "unclassified_candidates": 0
+    },
+    "resources\\toolbars\\Self Serve.dsx": {
+      "translated_literals": 12,
+      "unclassified_candidates": 0
+    },
+    "resources\\wizard pages\\DzHomeWizardFrame\\HomePage - Lesson Strip.ui": {
+      "translated_literals": 5,
+      "unclassified_candidates": 0
+    },
+    "resources\\wizard pages\\DzHomeWizardFrame\\HomePage.dsa": {
+      "translated_literals": 3,
+      "unclassified_candidates": 0
+    },
+    "resources\\wizard pages\\DzHomeWizardFrame\\HomePage.ui": {
+      "translated_literals": 19,
+      "unclassified_candidates": 4
+    },
+    "resources\\wizard pages\\DzHomeWizardFrame\\HomePage_Basics_in_10_min.ui": {
+      "translated_literals": 2,
+      "unclassified_candidates": 1
+    },
+    "resources\\wizard pages\\DzHomeWizardFrame\\InteractiveLesson.dsa": {
+      "translated_literals": 4,
+      "unclassified_candidates": 0
+    },
+    "resources\\wizard pages\\DzHomeWizardFrame\\QuickStart.dsa": {
+      "translated_literals": 12,
+      "unclassified_candidates": 0
+    }
+  }
+}
