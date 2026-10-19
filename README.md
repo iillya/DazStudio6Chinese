@@ -1,4 +1,4 @@
-# DAZ Studio 6 中文补丁 v1.0.0
+# DAZ Studio 6 中文补丁 v1.0.1
 
 通过独立启动器为 DAZ Studio 6 提供中文界面，可在软件内切换中英文。补丁安装在软件目录下的 `ChineseLauncher` 文件夹，不替换 DAZ 主程序或原版 Qt 库。
 
