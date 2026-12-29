@@ -10,8 +10,10 @@
 #endif
 
 [Setup]
-AppId={#ProductId}
+AppId={code:InstallInstanceId}
+UsePreviousLanguage=no
 AppName={#ProductName}
+UninstallDisplayName={#ProductName}{code:ShortcutSuffix}
 AppVersion={#PackageVersion}
 VersionInfoVersion={#PackageVersion}
 VersionInfoProductVersion={#PackageVersion}
@@ -74,8 +76,8 @@ Source: "{#SupportDll}"; DestDir: "{app}\ChineseLauncher\.inno"; DestName: "supp
 
 [Icons]
 #ifndef TestMode
-Name: "{autodesktop}\DazStudio6 中文版"; Filename: "{app}\ChineseLauncher\DazStudio6ChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\dazstudio6.ico"; IconIndex: 0; Tasks: desktopicon
-Name: "{autoprograms}\DazStudio6 中文版"; Filename: "{app}\ChineseLauncher\DazStudio6ChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\dazstudio6.ico"; IconIndex: 0; Tasks: startmenuicon
+Name: "{autodesktop}\DazStudio6 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\DazStudio6ChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\dazstudio6.ico"; IconIndex: 0; Tasks: desktopicon
+Name: "{autoprograms}\DazStudio6 中文版{code:ShortcutSuffix}"; Filename: "{app}\ChineseLauncher\DazStudio6ChineseLauncher.exe"; WorkingDir: "{app}"; IconFilename: "{app}\ChineseLauncher\dazstudio6.ico"; IconIndex: 0; Tasks: startmenuicon
 #endif
 
 [Code]
@@ -120,6 +122,9 @@ begin
   else Result := Buffer;
 end;
 
+#include "install_instance.iss"
+#define ManagedPathLibrary "support.dll"
+#include "install_paths.iss"
 #include "install_policy.iss"
 
 function ValidateDirectory(Directory: String): String;
@@ -144,8 +149,7 @@ end;
 
 function PrepareToInstall(var NeedsRestart: Boolean): String;
 var
-  PreviousDir, ExistingOwner: String;
-  RegistryRoot: Integer;
+  ExistingOwner: String;
 begin
   InstallWarnings := '';
   AssociationReady := True;
@@ -157,19 +161,9 @@ begin
     Result := 'ChineseLauncher 的安装记录属于另一安装器，已停止覆盖。';
     Exit;
   end;
-  RegistryRoot := HKLM64;
-  #ifdef TestMode
-  RegistryRoot := HKCU;
-  #endif
-  if RegQueryStringValue(RegistryRoot,
-    'Software\Microsoft\Windows\CurrentVersion\Uninstall\{#ProductId}_is1',
-    'InstallLocation', PreviousDir) and
-    (CompareText(RemoveBackslashUnlessRoot(PreviousDir), RemoveBackslashUnlessRoot(ExpandConstant('{app}'))) <> 0) then begin
-    Result := '当前安装器一次只管理一个 DazStudio6 目录。请先卸载旧目录中的中文补丁，再更换安装位置。';
-    Exit;
-  end;
+  SelectInstallInstance;
 
-  Result := EnsureInstallStopped(ExpandConstant('{app}'));
+  Result := EnsureInstallReady(ExpandConstant('{app}'));
 end;
 
 procedure BackupExistingPayload;
@@ -190,6 +184,7 @@ begin
           Backup := Base + '-' + IntToStr(Suffix);
         end;
       end;
+      RequireInstallDirectory(Backup);
       Target := Backup + '\' + PayloadNames[I];
       if not ForceDirectories(ExtractFileDir(Target)) or not CopyFile(Source, Target, True) then
         RaiseException('无法完成升级前备份，未开始替换汉化文件：' + Source);
@@ -211,13 +206,12 @@ end;
 procedure CurStepChanged(CurStep: TSetupStep);
 begin
   if CurStep = ssInstall then begin
-    if EnsureInstallStopped(ExpandConstant('{app}')) <> '' then
-      RaiseException('尚未安全关闭目标软件，未开始替换汉化文件。');
+    RequireInstallReady(ExpandConstant('{app}'));
     #ifndef TestMode
-    if FileExists(ExpandConstant('{userdesktop}\DazStudio6 中文版.lnk')) and
+    if (InstallShortcutSuffix = '') and FileExists(ExpandConstant('{userdesktop}\DazStudio6 中文版.lnk')) and
       not DeleteFile(ExpandConstant('{userdesktop}\DazStudio6 中文版.lnk')) then
       AddInstallWarning('无法清理旧版当前用户桌面快捷方式，请关闭占用程序后重试。');
-    if FileExists(ExpandConstant('{userprograms}\DazStudio6 中文版.lnk')) and
+    if (InstallShortcutSuffix = '') and FileExists(ExpandConstant('{userprograms}\DazStudio6 中文版.lnk')) and
       not DeleteFile(ExpandConstant('{userprograms}\DazStudio6 中文版.lnk')) then
       AddInstallWarning('无法清理旧版当前用户开始菜单快捷方式，请关闭占用程序后重试。');
     #endif
@@ -228,16 +222,19 @@ begin
     if not SetIniString('Install', 'Owner', '{#ProductId}', StateFile) then
       RaiseException('文件已安装，但安装记录无法保存；请保留日志并重新运行安装器。');
     try
-      InstallFileAssociation;
+      if SharedAssociationAvailable then InstallFileAssociation;
     except
       AddInstallWarning(GetExceptionMessage);
     end;
     DeleteLegacyQtSourceIfUnmodified(InstallRoot);
     try
-      CleanupInstallerBackups;
+      if BackupCleanupAllowed(InstallRoot) then CleanupInstallerBackups
+      else AddInstallWarning('旧备份目录结构异常，已保留备份。');
     except
       AddInstallWarning(GetExceptionMessage);
     end;
+    if not SharedAssociationAvailable and WizardIsTaskSelected('fileassoc') then
+      AddInstallWarning('已保留其他安装目录的工程关联，可用此目录的中文快捷方式启动。');
     FinishInstallPolicy;
   end;
 end;
